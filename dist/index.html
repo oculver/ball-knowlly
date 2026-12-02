@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a201b">
+  <title>Touchline — Daily Football & Geography</title>
+  <meta name="description" content="Three football mysteries. Trace their teammates, explore the map, and find the player. A fresh challenge every midnight Central Time.">
+  <link rel="canonical" href="https://touchline-daily-ojc.inventiveatoll1.chatgpt.site/">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./map.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Touchline home"><img src="./favicon.svg" width="38" height="38" alt=""><span>touchline<span class="brand-dot">.</span></span></a>
+      <div class="header-right"><span class="daily-label">THE DAILY FOOTBALL GAME</span><button id="how-to" class="icon-button" aria-label="How to play">?</button></div>
+    </header>
+    <main>
+      <div class="day-heading"><div><p class="eyebrow" id="edition">TODAY’S CHALLENGE</p><h1>Know the player.<br><span>Find the connection.</span></h1></div><p class="intro">Three mysteries. Five guesses each.<br>A little football. A little geography.</p></div>
+      <div class="game-layout">
+        <section class="play-area" aria-label="Daily mystery players">
+          <div id="round-tabs" class="round-tabs" role="tablist" aria-label="Choose a difficulty"></div>
+          <div class="round-panel" id="round-panel" role="tabpanel">
+            <div class="round-top"><div><p class="eyebrow" id="round-caption">EASY · ROUND 1</p><h2 id="round-title">Who’s the missing player?</h2></div><div class="available"><strong id="potential">100</strong><span id="potential-label">points available</span><small id="base-points">100 base ×1</small></div></div>
+            <p id="puzzle-context" class="puzzle-context" hidden></p>
+            <p id="clue-lead" class="section-label">They were club teammates with…</p>
+            <div id="clues" class="clues"></div>
+            <section id="guess-section" class="guess-section" aria-label="Guess the mystery player">
+              <div class="guess-label"><label for="player-input">Your guess</label><span id="guesses-left">5 guesses left</span></div>
+              <form id="guess-form" autocomplete="off">
+                <div class="search-box"><span aria-hidden="true" class="search-symbol">⌕</span><input id="player-input" role="combobox" aria-autocomplete="list" aria-controls="suggestions" aria-expanded="false" placeholder="Search a footballer…" spellcheck="false" maxlength="100"><div id="suggestions" class="suggestions" role="listbox" hidden></div></div>
+                <button id="submit-guess" type="submit" class="button primary">Guess player</button>
+              </form>
+              <div id="guess-feedback" class="feedback" aria-live="polite"></div>
+            </section>
+            <div id="guess-history" class="guess-history" aria-label="Previous guesses"></div>
+            <section id="hint-section" class="hint-section" aria-label="More hints">
+              <div class="hint-heading"><h3>Need another angle?</h3><span>Costs are base points</span></div>
+              <div class="hint-options"><button id="birthplace-hint" class="hint-button"><span class="hint-icon" aria-hidden="true">◎</span><span><strong>Birthplace</strong><small>Pin where they were born</small></span><b>0–20</b></button><button id="extra-teammate" class="hint-button"><span class="hint-icon" aria-hidden="true">＋</span><span><strong>Fourth teammate</strong><small>Another piece of the puzzle</small></span><b>−20</b></button></div>
+              <p id="floor-note" class="floor-note" hidden>Your minimum solve score is protected. Hints won’t lower it further.</p>
+            </section>
+            <section id="answer-panel" class="answer-panel" hidden></section>
+            <div class="round-bottom"><span id="round-bottom-note">A correct solve is always worth at least 10 base points.</span><button id="give-up" class="text-button">Reveal answer</button></div>
+          </div>
+        </section>
+        <aside class="daily-sidebar" aria-label="Your daily score">
+          <section class="score-card"><p class="eyebrow">YOUR MATCHDAY</p><div class="total-score"><strong id="daily-score">0</strong><span>/ 600</span></div><p id="daily-status">Three chances to make your mark.</p><div id="score-breakdown" class="score-breakdown"></div><button id="share-score" class="button secondary">Share your score</button><p id="share-status" class="share-status" role="status"></p></section>
+          <section class="reset-card"><span class="clock-mark" aria-hidden="true">◷</span><div><p>Next challenge</p><strong id="reset-countdown">--:--:--</strong><small>Midnight Central Time</small></div></section>
+          <p class="save-note">Your progress is saved in this browser.<br>Everyone gets the same daily puzzles.</p>
+        </aside>
+      </div>
+    </main>
+    <footer><span>Football takes you places.</span><button id="about-data" class="text-button">Rules & sources</button></footer>
+  </div>
+  <dialog id="map-dialog" class="map-dialog" aria-labelledby="map-dialog-title"><div class="dialog-head"><div><p class="eyebrow" id="map-kicker">MAP HINT</p><h2 id="map-dialog-title">Where did they play together?</h2></div><button id="close-map" class="icon-button" aria-label="Close map">×</button></div><p id="map-context" class="map-context"></p><div id="map-container"></div><div class="map-explainer"><span id="map-multiplier"></span><button id="return-to-game" class="button secondary" hidden>Back to the player</button></div></dialog>
+  <dialog id="info-dialog" class="info-dialog" aria-labelledby="info-title"><div class="dialog-head"><h2 id="info-title">How to play</h2><button id="close-info" class="icon-button" aria-label="Close">×</button></div><div id="info-content"></div></dialog>
+  <dialog id="confirm-dialog" class="info-dialog small-dialog" aria-labelledby="confirm-title"><h2 id="confirm-title">Reveal this mystery player?</h2><p>This ends the round with 0 points. Your other daily puzzles will stay available.</p><div class="confirm-actions"><button id="keep-playing" class="button secondary">Keep playing</button><button id="confirm-reveal" class="button primary">Reveal answer</button></div></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript><p class="noscript">Touchline needs JavaScript to play and save your daily progress.</p></noscript>
+  <script src="./vendor/d3-array.min.js"></script><script src="./vendor/d3-geo.min.js"></script><script src="./vendor/topojson-client.min.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
