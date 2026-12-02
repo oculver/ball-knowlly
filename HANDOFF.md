@@ -3,11 +3,23 @@
 Prepared 2 December 2026 from the conversation, the checked-out source, and local verification. This document describes the implementation that exists, including its limits; it is not a proposed redesign.
 
 - **Project root:** this directory, `touchline/`, which contains `package.json` and `.openai/hosting.json`. On the original machine it is `C:\Users\ojculver\Documents\ChatGPT\Daily Game\touchline`. The parent `Daily Game` directory is a workspace, not the application root.
-- **Public site:** https://touchline-daily-ojc.inventiveatoll1.chatgpt.site/
+- **Public site:** https://oculver.github.io/ball-knowlly/ (moved from the retired Sites address https://touchline-daily-ojc.inventiveatoll1.chatgpt.site/; see the migration note below).
 - **Product name:** **Ball Knowlly**. Creator: **[@wustl_legends](https://www.instagram.com/wustl_legends/)**, including the underscore. The prominent header credit has an inline Instagram icon; the footer also links the profile.
 - **Baseline application revision reviewed:** `cf5b5661f65d15fe244f4042101ddef68302a0ba`, published as Sites version 4. This document also includes the subsequent 2 December 2026 sharing update described below; use Git history and Sites versions for the exact later release identifier.
 - **Current supply:** 183 dates, 2 December 2026–2 June 2027 inclusive; 549 puzzles with 549 different mystery players. Qualified reserve: easy 435, medium 437, hard 441, total 1,313. These counts are a snapshot, not permanent constants.
 - **First operational priority:** maintain the dated puzzle supply. The automatic check reports a shortage; it does not generate or publish replacements.
+
+## Migration note — December 2026 (supersedes the Sites/Codex instructions below)
+
+Development moved from Codex to Claude in December 2026. Where this note conflicts with later sections, this note wins; the Sites and Codex details below are kept as history.
+
+- **Source:** GitHub repository `oculver/ball-knowlly` (personal account), with the full prior Git history.
+- **Hosting:** GitHub Pages at https://oculver.github.io/ball-knowlly/. `.github/workflows/deploy.yml` runs the Node tests, release guard and syntax checks on every push and pull request, and deploys `dist/` only from `main` after they pass. `GAME_URL` in `dist/share.js` and the canonical link in `dist/index.html` point to this address.
+- **Old address:** retired with one final Sites deploy of `sites-redirect/index.html`, which forwards visitors to the new address. Browser saves are per origin, so only an in-progress day's rounds were left behind; each day's saves are separate anyway.
+- **Graph snapshot:** `data/graph.json.gz` is a gzip copy of the frozen `data/raw/graph.json` (sha256 of the uncompressed file is recorded in the commit that added it). `scripts/build-schedule.mjs` uses `data/raw/graph.json` when present and otherwise this snapshot, so calendar extensions no longer need the ignored raw caches. A dry run extended the calendar to 2029-06-02 with pools unchanged (435/437/441).
+- **Raw data backup:** the full `data/raw/` folder (~694 MB) is copied to `F:\ojculver\Ball Knowlly\raw-data` on the owner's PC. It is only needed for a source refresh (new players or corrected facts), which requires network access to Wikipedia/Wikidata.
+- **Supply check:** the Codex heartbeat is replaced by a scheduled Claude task that runs every two months (2nd of Feb/Apr/Jun/Aug/Oct/Dec). It extends the calendar to keep about eight months of puzzles, runs every check, and pushes to `main` (which deploys). It stops and notifies the owner instead of publishing if any check fails or the pools run short.
+- **Not changed:** the `touchline:v2:` storage keys, package name and generation seed stay as they are (see section 5).
 
 ## 1. What the project does and how it is used
 

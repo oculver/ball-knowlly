@@ -1,6 +1,6 @@
 import { DIFFICULTY_MULTIPLIERS, MAX_BASE_POINTS, getRoundScore } from './core.js';
 
-export const GAME_URL = 'https://touchline-daily-ojc.inventiveatoll1.chatgpt.site/';
+export const GAME_URL = 'https://oculver.github.io/ball-knowlly/';
 
 const LEVELS = ['easy', 'medium', 'hard'];
 

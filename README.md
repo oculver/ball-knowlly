@@ -9,7 +9,7 @@ node server.mjs
 node --test tests/*.test.mjs
 ```
 
-Open `http://localhost:4173`. The server binds only to loopback. The deployment directory is `dist/` and the Sites identity is retained in `.openai/hosting.json`.
+Open `http://localhost:4173`. The server binds only to loopback. The deployment directory is `dist/`. Live site: https://oculver.github.io/ball-knowlly/ — every push to `main` that passes the tests deploys automatically via GitHub Actions (`.github/workflows/deploy.yml`).
 
 ## Rules
 
@@ -36,7 +36,7 @@ See `dist/data-README.md` and `data/raw/README.md` for provenance and evidence l
 1. Update the editorial candidate tiers in `data/player-tiers.json`.
 2. Run the Python ingestion and enrichment commands documented in `data/raw/README.md`. They cache public Wikipedia/Wikidata responses and back off when throttled.
 3. Run `node scripts/build-schedule.mjs`. It rejects insufficient pools, ambiguous opening triples and reused hints. Set `TOUCHLINE_THROUGH` to a later ISO date to extend coverage; existing dates remain fixed.
-4. Run `node --test tests/*.test.mjs` and `node scripts/verify-release.mjs`, review the generated eligibility report, then publish through the existing Sites project.
+4. Run `node --test tests/*.test.mjs` and `node scripts/verify-release.mjs`, review the generated eligibility report, then merge to `main`; GitHub Actions tests and deploys `dist/`.
 
 The publication ledger uses canonical player identities. The browser bundle interns club locations and hydrates only the selected day's three puzzles. Raw article caches are excluded from the deployment. No daily Wikipedia request or hosted cron is needed to serve the prepared schedule.
 
@@ -58,4 +58,4 @@ One **Share your score** button in Your Matchday opens a scorecard with each rou
 - `dist/vendor/`: locally served D3, TopoJSON, Natural Earth geometry, and licenses.
 - `tests/`: scoring, DST, actual-bank, and data integration checks.
 
-Fonts use Google Fonts with system-font fallbacks. Maps and game logic load from local assets. Deployment source is synchronized through Sites; do not replace the project ID when publishing edits.
+Fonts use Google Fonts with system-font fallbacks. Maps and game logic load from local assets. Deployment is GitHub Pages from `main`. `data/graph.json.gz` is a tracked compressed copy of the frozen raw graph so the calendar can be extended without the ignored raw caches; the full raw snapshot is backed up outside Git (see HANDOFF.md).

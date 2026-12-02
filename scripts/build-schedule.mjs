@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { validateCalendar } from '../dist/core.js';
 
@@ -109,8 +110,12 @@ export function hydratePuzzle(graph, date, difficulty, row) {
 }
 
 async function main() {
-  const graphFile=process.argv[2] || path.join(ROOT,'data/raw/graph.json');
-  const raw=JSON.parse(await fs.readFile(graphFile,'utf8'));
+  // Prefer the full raw graph when present; otherwise use the tracked compressed snapshot.
+  const rawGraph=path.join(ROOT,'data/raw/graph.json');
+  const graphFile=process.argv[2] || await fs.access(rawGraph).then(()=>rawGraph,()=>path.join(ROOT,'data/graph.json.gz'));
+  const graphBytes=await fs.readFile(graphFile);
+  const raw=JSON.parse((graphFile.endsWith('.gz')?zlib.gunzipSync(graphBytes):graphBytes).toString('utf8'));
+  console.log(`graph: ${path.relative(ROOT,graphFile)}`);
   const launch=JSON.parse(await fs.readFile(path.join(ROOT,'data/launch-day.json'),'utf8'));
   const graph=prepareGraph(raw), through=process.env.TOUCHLINE_THROUGH || END;
   const identities=new Map();
