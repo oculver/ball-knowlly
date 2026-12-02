@@ -1,0 +1,1645 @@
+{
+  "date": "2026-12-02",
+  "puzzles": [
+    {
+      "id": "easy-ronaldinho",
+      "difficulty": "easy",
+      "answer": {
+        "id": "ronaldinho",
+        "name": "Ronaldinho",
+        "aliases": [
+          "Ronaldo de Assis Moreira"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ronaldinho",
+          "https://en.wikipedia.org/wiki/Porto_Alegre"
+        ],
+        "birthplace": {
+          "name": "Porto Alegre",
+          "country": "Brazil",
+          "lat": -30.03306,
+          "lng": -51.23,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Porto_Alegre"
+          ]
+        }
+      },
+      "clues": [
+        {
+          "id": "mauricio-pochettino",
+          "name": "Mauricio Pochettino",
+          "clubs": [
+            {
+              "id": "psg",
+              "name": "Paris Saint-Germain",
+              "city": "Paris",
+              "country": "France",
+              "lat": 48.8567,
+              "lng": 2.3522,
+              "years": "2001–2003",
+              "sources": [
+                "https://en.wikipedia.org/wiki/Paris_Saint-Germain_F.C.",
+                "https://en.wikipedia.org/wiki/Paris"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ronaldinho",
+            "https://en.wikipedia.org/wiki/Mauricio_Pochettino"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        },
+        {
+          "id": "alexandre-pato",
+          "name": "Alexandre Pato",
+          "clubs": [
+            {
+              "id": "milan",
+              "name": "AC Milan",
+              "city": "Milan",
+              "country": "Italy",
+              "lat": 45.46694,
+              "lng": 9.19,
+              "years": "2008–2011",
+              "sources": [
+                "https://en.wikipedia.org/wiki/AC_Milan",
+                "https://en.wikipedia.org/wiki/Milan"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ronaldinho",
+            "https://en.wikipedia.org/wiki/Alexandre_Pato"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        },
+        {
+          "id": "deco",
+          "name": "Deco",
+          "clubs": [
+            {
+              "id": "barca",
+              "name": "Barcelona",
+              "city": "Barcelona",
+              "country": "Spain",
+              "lat": 41.38278,
+              "lng": 2.17694,
+              "years": "2004–2008",
+              "sources": [
+                "https://en.wikipedia.org/wiki/FC_Barcelona",
+                "https://en.wikipedia.org/wiki/Barcelona"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ronaldinho",
+            "https://en.wikipedia.org/wiki/Deco"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        },
+        {
+          "id": "lionel-messi",
+          "name": "Lionel Messi",
+          "clubs": [
+            {
+              "id": "barca",
+              "name": "Barcelona",
+              "city": "Barcelona",
+              "country": "Spain",
+              "lat": 41.38278,
+              "lng": 2.17694,
+              "years": "2004–2008",
+              "sources": [
+                "https://en.wikipedia.org/wiki/FC_Barcelona",
+                "https://en.wikipedia.org/wiki/Barcelona"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ronaldinho",
+            "https://en.wikipedia.org/wiki/Lionel_Messi"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        },
+        {
+          "id": "zlatan-ibrahimovic",
+          "name": "Zlatan Ibrahimović",
+          "clubs": [
+            {
+              "id": "milan",
+              "name": "AC Milan",
+              "city": "Milan",
+              "country": "Italy",
+              "lat": 45.46694,
+              "lng": 9.19,
+              "years": "2010–2011",
+              "sources": [
+                "https://en.wikipedia.org/wiki/AC_Milan",
+                "https://en.wikipedia.org/wiki/Milan"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ronaldinho",
+            "https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        }
+      ],
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "id": "medium-demba-ba",
+      "difficulty": "medium",
+      "answer": {
+        "id": "demba-ba",
+        "name": "Demba Ba",
+        "aliases": [],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Demba_Ba",
+          "https://en.wikipedia.org/wiki/S%C3%A8vres"
+        ],
+        "birthplace": {
+          "name": "Sèvres",
+          "country": "France",
+          "lat": 48.8239,
+          "lng": 2.2117,
+          "sources": [
+            "https://en.wikipedia.org/wiki/S%C3%A8vres"
+          ]
+        }
+      },
+      "clues": [
+        {
+          "id": "juan-mata",
+          "name": "Juan Mata",
+          "clubs": [
+            {
+              "id": "chelsea",
+              "name": "Chelsea",
+              "city": "London",
+              "country": "England",
+              "lat": 51.50722,
+              "lng": -0.1275,
+              "years": "2013–2014",
+              "sources": [
+                "https://en.wikipedia.org/wiki/Chelsea_F.C.",
+                "https://en.wikipedia.org/wiki/London"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Demba_Ba",
+            "https://en.wikipedia.org/wiki/Juan_Mata"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        },
+        {
+          "id": "hatem-ben-arfa",
+          "name": "Hatem Ben Arfa",
+          "clubs": [
+            {
+              "id": "newcastle",
+              "name": "Newcastle United",
+              "city": "Newcastle upon Tyne",
+              "country": "England",
+              "lat": 54.97389,
+              "lng": -1.61333,
+              "years": "2011–2013",
+              "sources": [
+                "https://en.wikipedia.org/wiki/Newcastle_United_F.C.",
+                "https://en.wikipedia.org/wiki/Newcastle_upon_Tyne"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Demba_Ba",
+            "https://en.wikipedia.org/wiki/Hatem_Ben_Arfa"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        },
+        {
+          "id": "eljero-elia",
+          "name": "Eljero Elia",
+          "clubs": [
+            {
+              "id": "basaksehir",
+              "name": "İstanbul Başakşehir",
+              "city": "Istanbul",
+              "country": "Turkey",
+              "lat": 41.01361,
+              "lng": 28.955,
+              "years": "2019–2020",
+              "sources": [
+                "https://en.wikipedia.org/wiki/%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_F.K.",
+                "https://en.wikipedia.org/wiki/Istanbul"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Demba_Ba",
+            "https://en.wikipedia.org/wiki/Eljero_Elia"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        },
+        {
+          "id": "obafemi-martins",
+          "name": "Obafemi Martins",
+          "clubs": [
+            {
+              "id": "shanghai",
+              "name": "Shanghai Shenhua",
+              "city": "Shanghai",
+              "country": "China",
+              "lat": 31.2325,
+              "lng": 121.46917,
+              "years": "2016; 2018",
+              "sources": [
+                "https://en.wikipedia.org/wiki/Shanghai_Shenhua_F.C.",
+                "https://en.wikipedia.org/wiki/Shanghai"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Demba_Ba",
+            "https://en.wikipedia.org/wiki/Obafemi_Martins"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        },
+        {
+          "id": "papiss-cisse",
+          "name": "Papiss Cissé",
+          "clubs": [
+            {
+              "id": "newcastle",
+              "name": "Newcastle United",
+              "city": "Newcastle upon Tyne",
+              "country": "England",
+              "lat": 54.97389,
+              "lng": -1.61333,
+              "years": "2012",
+              "sources": [
+                "https://en.wikipedia.org/wiki/Newcastle_United_F.C.",
+                "https://en.wikipedia.org/wiki/Newcastle_upon_Tyne"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Demba_Ba",
+            "https://en.wikipedia.org/wiki/Papiss_Ciss%C3%A9"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        }
+      ],
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "id": "hard-nicklas-bendtner",
+      "difficulty": "hard",
+      "answer": {
+        "id": "nicklas-bendtner",
+        "name": "Nicklas Bendtner",
+        "aliases": [
+          "Nicolas Bendtner",
+          "Lord Bendtner"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nicklas_Bendtner",
+          "https://en.wikipedia.org/wiki/Copenhagen"
+        ],
+        "birthplace": {
+          "name": "Copenhagen",
+          "country": "Denmark",
+          "lat": 55.67611,
+          "lng": 12.56833,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Copenhagen"
+          ]
+        }
+      },
+      "clues": [
+        {
+          "id": "gianluigi-buffon",
+          "name": "Gianluigi Buffon",
+          "clubs": [
+            {
+              "id": "juventus",
+              "name": "Juventus",
+              "city": "Turin",
+              "country": "Italy",
+              "lat": 45.07917,
+              "lng": 7.67611,
+              "years": "2012–2013",
+              "sources": [
+                "https://en.wikipedia.org/wiki/Juventus_FC",
+                "https://en.wikipedia.org/wiki/Turin"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Nicklas_Bendtner",
+            "https://en.wikipedia.org/wiki/Gianluigi_Buffon"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        },
+        {
+          "id": "stephane-sessegnon",
+          "name": "Stéphane Sessègnon",
+          "clubs": [
+            {
+              "id": "sunderland",
+              "name": "Sunderland",
+              "city": "Sunderland",
+              "country": "England",
+              "lat": 54.90444,
+              "lng": -1.38111,
+              "years": "2011–2012",
+              "sources": [
+                "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+                "https://en.wikipedia.org/wiki/Sunderland"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Nicklas_Bendtner",
+            "https://en.wikipedia.org/wiki/St%C3%A9phane_Sess%C3%A8gnon"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        },
+        {
+          "id": "kevin-de-bruyne",
+          "name": "Kevin De Bruyne",
+          "clubs": [
+            {
+              "id": "wolfsburg",
+              "name": "Wolfsburg",
+              "city": "Wolfsburg",
+              "country": "Germany",
+              "lat": 52.42306,
+              "lng": 10.78722,
+              "years": "2014–2015",
+              "sources": [
+                "https://en.wikipedia.org/wiki/VfL_Wolfsburg",
+                "https://en.wikipedia.org/wiki/Wolfsburg"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Nicklas_Bendtner",
+            "https://en.wikipedia.org/wiki/Kevin_De_Bruyne"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        },
+        {
+          "id": "andrey-arshavin",
+          "name": "Andrey Arshavin",
+          "clubs": [
+            {
+              "id": "arsenal",
+              "name": "Arsenal",
+              "city": "London",
+              "country": "England",
+              "lat": 51.50722,
+              "lng": -0.1275,
+              "years": "2009–2011",
+              "sources": [
+                "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+                "https://en.wikipedia.org/wiki/London"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Nicklas_Bendtner",
+            "https://en.wikipedia.org/wiki/Andrey_Arshavin"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        },
+        {
+          "id": "robin-van-persie",
+          "name": "Robin van Persie",
+          "clubs": [
+            {
+              "id": "arsenal",
+              "name": "Arsenal",
+              "city": "London",
+              "country": "England",
+              "lat": 51.50722,
+              "lng": -0.1275,
+              "years": "2007–2011",
+              "sources": [
+                "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+                "https://en.wikipedia.org/wiki/London"
+              ]
+            }
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Nicklas_Bendtner",
+            "https://en.wikipedia.org/wiki/Robin_van_Persie"
+          ],
+          "evidenceBasis": "documented_senior_club_overlap",
+          "evidenceNote": "Senior club careers overlap in the listed periods. This record has not been checked against a particular shared competitive match."
+        }
+      ],
+      "reviewedAt": "2026-12-02"
+    }
+  ],
+  "playerOptions": [
+    {
+      "id": "aaron-ramsey",
+      "name": "Aaron Ramsey",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aaron_Ramsey"
+      ]
+    },
+    {
+      "id": "adel-taarabt",
+      "name": "Adel Taarabt",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Adel_Taarabt"
+      ]
+    },
+    {
+      "id": "alessandro-del-piero",
+      "name": "Alessandro Del Piero",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alessandro_Del_Piero"
+      ]
+    },
+    {
+      "id": "alexandre-pato",
+      "name": "Alexandre Pato",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alexandre_Pato"
+      ]
+    },
+    {
+      "id": "alexis-sanchez",
+      "name": "Alexis Sánchez",
+      "aliases": [
+        "Alexis Sanchez",
+        "Alexis"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alexis_S%C3%A1nchez"
+      ]
+    },
+    {
+      "id": "alisson-becker",
+      "name": "Alisson Becker",
+      "aliases": [
+        "Alisson"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alisson_Becker"
+      ]
+    },
+    {
+      "id": "andrea-pirlo",
+      "name": "Andrea Pirlo",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andrea_Pirlo"
+      ]
+    },
+    {
+      "id": "andres-iniesta",
+      "name": "Andrés Iniesta",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
+      ]
+    },
+    {
+      "id": "andrey-arshavin",
+      "name": "Andrey Arshavin",
+      "aliases": [
+        "Andrei Arshavin"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andrey_Arshavin"
+      ]
+    },
+    {
+      "id": "andriy-shevchenko",
+      "name": "Andriy Shevchenko",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andriy_Shevchenko"
+      ]
+    },
+    {
+      "id": "angel-di-maria",
+      "name": "Ángel Di María",
+      "aliases": [
+        "Angel Di Maria",
+        "Di Maria"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/%C3%81ngel_Di_Mar%C3%ADa"
+      ]
+    },
+    {
+      "id": "ante-rebic",
+      "name": "Ante Rebić",
+      "aliases": [
+        "Ante Rebic"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ante_Rebi%C4%87"
+      ]
+    },
+    {
+      "id": "antoine-griezmann",
+      "name": "Antoine Griezmann",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Antoine_Griezmann"
+      ]
+    },
+    {
+      "id": "antonio-di-natale",
+      "name": "Antonio Di Natale",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Antonio_Di_Natale"
+      ]
+    },
+    {
+      "id": "arjen-robben",
+      "name": "Arjen Robben",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arjen_Robben"
+      ]
+    },
+    {
+      "id": "bobby-zamora",
+      "name": "Bobby Zamora",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bobby_Zamora"
+      ]
+    },
+    {
+      "id": "bojan-krkic",
+      "name": "Bojan Krkić",
+      "aliases": [
+        "Bojan",
+        "Bojan Krkic"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bojan_Krki%C4%87"
+      ]
+    },
+    {
+      "id": "brad-friedel",
+      "name": "Brad Friedel",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brad_Friedel"
+      ]
+    },
+    {
+      "id": "carlos-tevez",
+      "name": "Carlos Tevez",
+      "aliases": [
+        "Carlos Tévez"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carlos_Tevez"
+      ]
+    },
+    {
+      "id": "carlton-cole",
+      "name": "Carlton Cole",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carlton_Cole"
+      ]
+    },
+    {
+      "id": "cesc-fabregas",
+      "name": "Cesc Fàbregas",
+      "aliases": [
+        "Cesc Fabregas",
+        "Francesc Fabregas"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cesc_F%C3%A0bregas"
+      ]
+    },
+    {
+      "id": "christian-eriksen",
+      "name": "Christian Eriksen",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Christian_Eriksen"
+      ]
+    },
+    {
+      "id": "clint-dempsey",
+      "name": "Clint Dempsey",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Clint_Dempsey"
+      ]
+    },
+    {
+      "id": "cristiano-ronaldo",
+      "name": "Cristiano Ronaldo",
+      "aliases": [
+        "Cristiano",
+        "CR7"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+      ]
+    },
+    {
+      "id": "danny-murphy",
+      "name": "Danny Murphy",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Danny_Murphy_(footballer%2C_born_1977)"
+      ]
+    },
+    {
+      "id": "darwin-nunez",
+      "name": "Darwin Núñez",
+      "aliases": [
+        "Darwin Nunez"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Darwin_N%C3%BA%C3%B1ez"
+      ]
+    },
+    {
+      "id": "david-beckham",
+      "name": "David Beckham",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/David_Beckham"
+      ]
+    },
+    {
+      "id": "david-silva",
+      "name": "David Silva",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/David_Silva"
+      ]
+    },
+    {
+      "id": "david-trezeguet",
+      "name": "David Trezeguet",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/David_Trezeguet"
+      ]
+    },
+    {
+      "id": "david-villa",
+      "name": "David Villa",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/David_Villa"
+      ]
+    },
+    {
+      "id": "deco",
+      "name": "Deco",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deco"
+      ]
+    },
+    {
+      "id": "demba-ba",
+      "name": "Demba Ba",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Demba_Ba"
+      ]
+    },
+    {
+      "id": "dennis-bergkamp",
+      "name": "Dennis Bergkamp",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dennis_Bergkamp"
+      ]
+    },
+    {
+      "id": "didier-drogba",
+      "name": "Didier Drogba",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Didier_Drogba"
+      ]
+    },
+    {
+      "id": "dirk-kuyt",
+      "name": "Dirk Kuyt",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dirk_Kuyt"
+      ]
+    },
+    {
+      "id": "eden-hazard",
+      "name": "Eden Hazard",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eden_Hazard"
+      ]
+    },
+    {
+      "id": "edgar-davids",
+      "name": "Edgar Davids",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Edgar_Davids"
+      ]
+    },
+    {
+      "id": "edin-dzeko",
+      "name": "Edin Džeko",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Edin_D%C5%BEeko"
+      ]
+    },
+    {
+      "id": "edinson-cavani",
+      "name": "Edinson Cavani",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Edinson_Cavani"
+      ]
+    },
+    {
+      "id": "eljero-elia",
+      "name": "Eljero Elia",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eljero_Elia"
+      ]
+    },
+    {
+      "id": "eran-zahavi",
+      "name": "Eran Zahavi",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eran_Zahavi"
+      ]
+    },
+    {
+      "id": "eric-maxim-choupo-moting",
+      "name": "Eric Maxim Choupo-Moting",
+      "aliases": [
+        "Choupo-Moting",
+        "Eric Choupo Moting"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eric_Maxim_Choupo-Moting"
+      ]
+    },
+    {
+      "id": "fernando-torres",
+      "name": "Fernando Torres",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fernando_Torres"
+      ]
+    },
+    {
+      "id": "filippo-inzaghi",
+      "name": "Filippo Inzaghi",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Filippo_Inzaghi"
+      ]
+    },
+    {
+      "id": "florent-malouda",
+      "name": "Florent Malouda",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florent_Malouda"
+      ]
+    },
+    {
+      "id": "franck-ribery",
+      "name": "Franck Ribéry",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Franck_Rib%C3%A9ry"
+      ]
+    },
+    {
+      "id": "frank-lampard",
+      "name": "Frank Lampard",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Frank_Lampard"
+      ]
+    },
+    {
+      "id": "gareth-bale",
+      "name": "Gareth Bale",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gareth_Bale"
+      ]
+    },
+    {
+      "id": "gavi",
+      "name": "Gavi",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gavi_(footballer)"
+      ]
+    },
+    {
+      "id": "gianluigi-buffon",
+      "name": "Gianluigi Buffon",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gianluigi_Buffon"
+      ]
+    },
+    {
+      "id": "harry-kane",
+      "name": "Harry Kane",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Harry_Kane"
+      ]
+    },
+    {
+      "id": "hatem-ben-arfa",
+      "name": "Hatem Ben Arfa",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hatem_Ben_Arfa"
+      ]
+    },
+    {
+      "id": "ibrahim-afellay",
+      "name": "Ibrahim Afellay",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ibrahim_Afellay"
+      ]
+    },
+    {
+      "id": "ivan-rakitic",
+      "name": "Ivan Rakitić",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ivan_Rakiti%C4%87"
+      ]
+    },
+    {
+      "id": "jan-vertonghen",
+      "name": "Jan Vertonghen",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jan_Vertonghen"
+      ]
+    },
+    {
+      "id": "jermain-defoe",
+      "name": "Jermain Defoe",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jermain_Defoe"
+      ]
+    },
+    {
+      "id": "joe-allen",
+      "name": "Joe Allen",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Joe_Allen"
+      ]
+    },
+    {
+      "id": "joey-barton",
+      "name": "Joey Barton",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Joey_Barton"
+      ]
+    },
+    {
+      "id": "john-terry",
+      "name": "John Terry",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Terry"
+      ]
+    },
+    {
+      "id": "jonathan-bornstein",
+      "name": "Jonathan Bornstein",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jonathan_Bornstein"
+      ]
+    },
+    {
+      "id": "jordan-henderson",
+      "name": "Jordan Henderson",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jordan_Henderson"
+      ]
+    },
+    {
+      "id": "juan-mata",
+      "name": "Juan Mata",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Juan_Mata"
+      ]
+    },
+    {
+      "id": "julio-baptista",
+      "name": "Julio Baptista",
+      "aliases": [
+        "Júlio Baptista"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Julio_Baptista"
+      ]
+    },
+    {
+      "id": "kaka",
+      "name": "Kaká",
+      "aliases": [
+        "Kaka",
+        "Ricardo Kaka"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kak%C3%A1"
+      ]
+    },
+    {
+      "id": "karim-benzema",
+      "name": "Karim Benzema",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Karim_Benzema"
+      ]
+    },
+    {
+      "id": "keisuke-honda",
+      "name": "Keisuke Honda",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Keisuke_Honda"
+      ]
+    },
+    {
+      "id": "kevin-de-bruyne",
+      "name": "Kevin De Bruyne",
+      "aliases": [
+        "KDB"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kevin_De_Bruyne"
+      ]
+    },
+    {
+      "id": "kevin-prince-boateng",
+      "name": "Kevin-Prince Boateng",
+      "aliases": [
+        "Kevin Prince Boateng",
+        "KPB"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kevin-Prince_Boateng"
+      ]
+    },
+    {
+      "id": "klaas-jan-huntelaar",
+      "name": "Klaas-Jan Huntelaar",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Klaas-Jan_Huntelaar"
+      ]
+    },
+    {
+      "id": "koke",
+      "name": "Koke",
+      "aliases": [
+        "Jorge Resurrección"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Koke_(footballer%2C_born_1992)"
+      ]
+    },
+    {
+      "id": "kylian-mbappe",
+      "name": "Kylian Mbappé",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
+      ]
+    },
+    {
+      "id": "leon-britton",
+      "name": "Leon Britton",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leon_Britton"
+      ]
+    },
+    {
+      "id": "lionel-messi",
+      "name": "Lionel Messi",
+      "aliases": [
+        "Leo Messi",
+        "Messi"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lionel_Messi"
+      ]
+    },
+    {
+      "id": "luis-suarez",
+      "name": "Luis Suárez",
+      "aliases": [
+        "Luis Suarez"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Luis_Su%C3%A1rez_(Uruguayan_footballer)"
+      ]
+    },
+    {
+      "id": "luka-modric",
+      "name": "Luka Modrić",
+      "aliases": [
+        "Luka Modric"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Luka_Modri%C4%87"
+      ]
+    },
+    {
+      "id": "manuel-neuer",
+      "name": "Manuel Neuer",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manuel_Neuer"
+      ]
+    },
+    {
+      "id": "marcelo",
+      "name": "Marcelo",
+      "aliases": [
+        "Marcelo Vieira"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marcelo_Vieira"
+      ]
+    },
+    {
+      "id": "marco-reus",
+      "name": "Marco Reus",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marco_Reus"
+      ]
+    },
+    {
+      "id": "mario-balotelli",
+      "name": "Mario Balotelli",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mario_Balotelli"
+      ]
+    },
+    {
+      "id": "mark-noble",
+      "name": "Mark Noble",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mark_Noble"
+      ]
+    },
+    {
+      "id": "mark-van-bommel",
+      "name": "Mark van Bommel",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mark_van_Bommel"
+      ]
+    },
+    {
+      "id": "mauricio-pochettino",
+      "name": "Mauricio Pochettino",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mauricio_Pochettino"
+      ]
+    },
+    {
+      "id": "mauro-icardi",
+      "name": "Mauro Icardi",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mauro_Icardi"
+      ]
+    },
+    {
+      "id": "mesut-ozil",
+      "name": "Mesut Özil",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mesut_%C3%96zil"
+      ]
+    },
+    {
+      "id": "mikel-oyarzabal",
+      "name": "Mikel Oyarzabal",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mikel_Oyarzabal"
+      ]
+    },
+    {
+      "id": "mohamed-salah",
+      "name": "Mohamed Salah",
+      "aliases": [
+        "Mo Salah",
+        "Salah"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mohamed_Salah"
+      ]
+    },
+    {
+      "id": "mousa-dembele",
+      "name": "Mousa Dembélé",
+      "aliases": [
+        "Mousa Dembele"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mousa_Demb%C3%A9l%C3%A9_(Belgian_footballer)"
+      ]
+    },
+    {
+      "id": "nani",
+      "name": "Nani",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nani_(footballer)"
+      ]
+    },
+    {
+      "id": "nemanja-vidic",
+      "name": "Nemanja Vidić",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nemanja_Vidi%C4%87"
+      ]
+    },
+    {
+      "id": "neymar",
+      "name": "Neymar",
+      "aliases": [
+        "Neymar Jr"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neymar"
+      ]
+    },
+    {
+      "id": "nicklas-bendtner",
+      "name": "Nicklas Bendtner",
+      "aliases": [
+        "Nicolas Bendtner",
+        "Lord Bendtner"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nicklas_Bendtner"
+      ]
+    },
+    {
+      "id": "nicolas-anelka",
+      "name": "Nicolas Anelka",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nicolas_Anelka"
+      ]
+    },
+    {
+      "id": "niko-kranjcar",
+      "name": "Niko Kranjčar",
+      "aliases": [
+        "Niko Kranjcar"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Niko_Kranj%C4%8Dar"
+      ]
+    },
+    {
+      "id": "obafemi-martins",
+      "name": "Obafemi Martins",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Obafemi_Martins"
+      ]
+    },
+    {
+      "id": "olivier-giroud",
+      "name": "Olivier Giroud",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Olivier_Giroud"
+      ]
+    },
+    {
+      "id": "pablo-aimar",
+      "name": "Pablo Aimar",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pablo_Aimar"
+      ]
+    },
+    {
+      "id": "papiss-cisse",
+      "name": "Papiss Cissé",
+      "aliases": [
+        "Papiss Cisse"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Papiss_Ciss%C3%A9"
+      ]
+    },
+    {
+      "id": "patrick-kluivert",
+      "name": "Patrick Kluivert",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Patrick_Kluivert"
+      ]
+    },
+    {
+      "id": "paul-pogba",
+      "name": "Paul Pogba",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Paul_Pogba"
+      ]
+    },
+    {
+      "id": "paulo-dybala",
+      "name": "Paulo Dybala",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Paulo_Dybala"
+      ]
+    },
+    {
+      "id": "peter-crouch",
+      "name": "Peter Crouch",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Peter_Crouch"
+      ]
+    },
+    {
+      "id": "philipp-lahm",
+      "name": "Philipp Lahm",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Philipp_Lahm"
+      ]
+    },
+    {
+      "id": "philippe-coutinho",
+      "name": "Philippe Coutinho",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Philippe_Coutinho"
+      ]
+    },
+    {
+      "id": "pierre-emerick-aubameyang",
+      "name": "Pierre-Emerick Aubameyang",
+      "aliases": [
+        "Aubameyang"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pierre-Emerick_Aubameyang"
+      ]
+    },
+    {
+      "id": "radja-nainggolan",
+      "name": "Radja Nainggolan",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Radja_Nainggolan"
+      ]
+    },
+    {
+      "id": "rafael-van-der-vaart",
+      "name": "Rafael van der Vaart",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rafael_van_der_Vaart"
+      ]
+    },
+    {
+      "id": "robbie-keane",
+      "name": "Robbie Keane",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Robbie_Keane"
+      ]
+    },
+    {
+      "id": "robert-lewandowski",
+      "name": "Robert Lewandowski",
+      "aliases": [
+        "Lewandowski"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Robert_Lewandowski"
+      ]
+    },
+    {
+      "id": "robert-pires",
+      "name": "Robert Pires",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Robert_Pires"
+      ]
+    },
+    {
+      "id": "robin-van-persie",
+      "name": "Robin van Persie",
+      "aliases": [
+        "Van Persie",
+        "RVP"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Robin_van_Persie"
+      ]
+    },
+    {
+      "id": "robinho",
+      "name": "Robinho",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Robinho"
+      ]
+    },
+    {
+      "id": "romelu-lukaku",
+      "name": "Romelu Lukaku",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+      ]
+    },
+    {
+      "id": "ronaldinho",
+      "name": "Ronaldinho",
+      "aliases": [
+        "Ronaldo de Assis Moreira"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ronaldinho"
+      ]
+    },
+    {
+      "id": "sadio-mane",
+      "name": "Sadio Mané",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sadio_Man%C3%A9"
+      ]
+    },
+    {
+      "id": "samuel-eto-o",
+      "name": "Samuel Eto'o",
+      "aliases": [
+        "Etoo",
+        "Eto'o"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Samuel_Eto'o"
+      ]
+    },
+    {
+      "id": "sergio-aguero",
+      "name": "Sergio Agüero",
+      "aliases": [
+        "Kun Aguero",
+        "Sergio Aguero"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sergio_Ag%C3%BCero"
+      ]
+    },
+    {
+      "id": "sergio-romero",
+      "name": "Sergio Romero",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sergio_Romero"
+      ]
+    },
+    {
+      "id": "sol-campbell",
+      "name": "Sol Campbell",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sol_Campbell"
+      ]
+    },
+    {
+      "id": "stephane-sessegnon",
+      "name": "Stéphane Sessègnon",
+      "aliases": [
+        "Stephane Sessegnon"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St%C3%A9phane_Sess%C3%A8gnon"
+      ]
+    },
+    {
+      "id": "steven-gerrard",
+      "name": "Steven Gerrard",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Steven_Gerrard"
+      ]
+    },
+    {
+      "id": "theo-walcott",
+      "name": "Theo Walcott",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Theo_Walcott"
+      ]
+    },
+    {
+      "id": "thiago-alcantara",
+      "name": "Thiago Alcântara",
+      "aliases": [
+        "Thiago Alcantara"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thiago_Alc%C3%A2ntara"
+      ]
+    },
+    {
+      "id": "thierry-henry",
+      "name": "Thierry Henry",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thierry_Henry"
+      ]
+    },
+    {
+      "id": "thomas-muller",
+      "name": "Thomas Müller",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thomas_M%C3%BCller"
+      ]
+    },
+    {
+      "id": "thorgan-hazard",
+      "name": "Thorgan Hazard",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thorgan_Hazard"
+      ]
+    },
+    {
+      "id": "tim-cahill",
+      "name": "Tim Cahill",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tim_Cahill"
+      ]
+    },
+    {
+      "id": "toby-alderweireld",
+      "name": "Toby Alderweireld",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Toby_Alderweireld"
+      ]
+    },
+    {
+      "id": "wayne-rooney",
+      "name": "Wayne Rooney",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wayne_Rooney"
+      ]
+    },
+    {
+      "id": "wesley-sneijder",
+      "name": "Wesley Sneijder",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wesley_Sneijder"
+      ]
+    },
+    {
+      "id": "wilfried-bony",
+      "name": "Wilfried Bony",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wilfried_Bony"
+      ]
+    },
+    {
+      "id": "wilfried-zaha",
+      "name": "Wilfried Zaha",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wilfried_Zaha"
+      ]
+    },
+    {
+      "id": "xabi-alonso",
+      "name": "Xabi Alonso",
+      "aliases": [
+        "Xabier Alonso"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Xabi_Alonso"
+      ]
+    },
+    {
+      "id": "xherdan-shaqiri",
+      "name": "Xherdan Shaqiri",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Xherdan_Shaqiri"
+      ]
+    },
+    {
+      "id": "yaya-toure",
+      "name": "Yaya Touré",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yaya_Tour%C3%A9"
+      ]
+    },
+    {
+      "id": "yossi-benayoun",
+      "name": "Yossi Benayoun",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yossi_Benayoun"
+      ]
+    },
+    {
+      "id": "zinedine-zidane",
+      "name": "Zinedine Zidane",
+      "aliases": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zinedine_Zidane"
+      ]
+    },
+    {
+      "id": "zlatan-ibrahimovic",
+      "name": "Zlatan Ibrahimović",
+      "aliases": [
+        "Zlatan",
+        "Ibrahimovic"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87"
+      ]
+    }
+  ]
+}

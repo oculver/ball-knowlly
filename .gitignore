@@ -3,3 +3,16 @@ node_modules/
 .preview/
 *.tar.gz
 *.log
+__pycache__/
+*.pyc
+data/raw/api-cache/
+data/raw/*.json
+!data/raw/graph-report.json
+!data/raw/roster-resolution.json
+data/raw/*.tmp
+data/raw/_vendor/
+data/raw/*.parquet
+data/raw/*.zip
+data/raw/*.gz
+data/raw/openfootballbase/**
+!data/raw/openfootballbase/provenance.json

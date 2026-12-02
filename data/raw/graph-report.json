@@ -1,0 +1,37 @@
+{
+  "players": 53442,
+  "directSourcePlayers": 1677,
+  "backgroundPlayers": 65289,
+  "safeUndirectedEdges": 32737,
+  "possibleUndirectedEdges": 699302,
+  "tiers": {
+    "easy": {
+      "candidates": 499,
+      "birthplace": 499,
+      "atLeast15Neighbors": 475,
+      "birthAnd15Neighbors": 475
+    },
+    "medium": {
+      "candidates": 530,
+      "birthplace": 530,
+      "atLeast15Neighbors": 468,
+      "birthAnd15Neighbors": 468
+    },
+    "hard": {
+      "candidates": 643,
+      "birthplace": 643,
+      "atLeast15Neighbors": 477,
+      "birthAnd15Neighbors": 477
+    }
+  },
+  "missingClubLocations": [
+    [
+      "Q48879",
+      7
+    ],
+    [
+      "Q5212954",
+      1
+    ]
+  ]
+}

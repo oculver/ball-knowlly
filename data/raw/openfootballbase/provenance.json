@@ -1,0 +1,31 @@
+{
+  "repository": "https://github.com/florentfougeres/OpenFootballBase-Data",
+  "release": "data-1.38.0",
+  "url": "https://github.com/florentfougeres/OpenFootballBase-Data/releases/download/data-1.38.0/openfootballbase-data.tar.gz",
+  "archiveSha256": "7a465f1b8623fbfd5f817c5efecd783d5c5116db0da703e2bae40718c15b22c5",
+  "githubAssetDigest": "sha256:7a465f1b8623fbfd5f817c5efecd783d5c5116db0da703e2bae40718c15b22c5",
+  "license": "CC BY-SA 4.0 (Wikipedia-derived data); Wikidata claims CC0",
+  "scope": "Possible-overlap ambiguity background only; not direct eligible clue evidence.",
+  "tables": {
+    "career": {
+      "path": "career/career.6da34221.parquet",
+      "rows": 511332,
+      "sha256": "6da34221a61e094c85784852d1916cdd9567d18d65896a03a9b166c7d8c5b74d"
+    },
+    "entity_wiki": {
+      "path": "entity_wiki/entity_wiki.35e6c9f3.parquet",
+      "rows": 109542,
+      "sha256": "35e6c9f31802684fe215dfe543d5b1b4d17e997968916375605d5a98b180808a"
+    },
+    "player_profile": {
+      "path": "player_profile/player_profile.6b4fad4e.parquet",
+      "rows": 65169,
+      "sha256": "6b4fad4edf2791e488eeffc7ee46e0d92d48dbe02c9cf2dd5676a80765b322b2"
+    },
+    "club": {
+      "path": "club/club.8388706e.parquet",
+      "rows": 43602,
+      "sha256": "8388706e564a94337509dbb4d4a2e3c7d52da99117652e0fde26638dff9607d0"
+    }
+  }
+}

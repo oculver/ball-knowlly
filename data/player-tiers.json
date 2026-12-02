@@ -1,0 +1,7845 @@
+{
+  "version": 1,
+  "updated": "2026-12-02",
+  "titleStatus": "Resolved titles and QIDs follow the MediaWiki ingestion cache; remaining candidate titles await verification.",
+  "difficultyBasis": "Editorial recognition for European-league football fans; difficulty is not a statistical ability ranking.",
+  "tiers": {
+    "easy": [
+      {
+        "name": "Lionel Messi",
+        "wikipediaTitle": "Lionel Messi",
+        "qid": "Q615"
+      },
+      {
+        "name": "Cristiano Ronaldo",
+        "wikipediaTitle": "Cristiano Ronaldo",
+        "qid": "Q11571"
+      },
+      {
+        "name": "Ronaldo",
+        "wikipediaTitle": "Ronaldo (Brazilian footballer)",
+        "qid": "Q529207"
+      },
+      {
+        "name": "Ronaldinho",
+        "wikipediaTitle": "Ronaldinho",
+        "qid": "Q39444"
+      },
+      {
+        "name": "Kaká",
+        "wikipediaTitle": "Kaká",
+        "qid": "Q531814"
+      },
+      {
+        "name": "Neymar",
+        "wikipediaTitle": "Neymar",
+        "qid": "Q142794"
+      },
+      {
+        "name": "Rivaldo",
+        "wikipediaTitle": "Rivaldo",
+        "qid": "Q483577"
+      },
+      {
+        "name": "Romário",
+        "wikipediaTitle": "Romário",
+        "qid": "Q178649"
+      },
+      {
+        "name": "Adriano",
+        "wikipediaTitle": "Adriano Leite Ribeiro"
+      },
+      {
+        "name": "Robinho",
+        "wikipediaTitle": "Robinho",
+        "qid": "Q58441"
+      },
+      {
+        "name": "Cafu",
+        "wikipediaTitle": "Cafu",
+        "qid": "Q178683"
+      },
+      {
+        "name": "Roberto Carlos",
+        "wikipediaTitle": "Roberto Carlos",
+        "qid": "Q429039"
+      },
+      {
+        "name": "Marcelo",
+        "wikipediaTitle": "Marcelo (footballer, born 1988)",
+        "qid": "Q38136"
+      },
+      {
+        "name": "Dani Alves",
+        "wikipediaTitle": "Dani Alves",
+        "qid": "Q172720"
+      },
+      {
+        "name": "Thiago Silva",
+        "wikipediaTitle": "Thiago Silva",
+        "qid": "Q210453"
+      },
+      {
+        "name": "David Luiz",
+        "wikipediaTitle": "David Luiz",
+        "qid": "Q193706"
+      },
+      {
+        "name": "Lúcio",
+        "wikipediaTitle": "Lúcio",
+        "qid": "Q156822"
+      },
+      {
+        "name": "Marquinhos",
+        "wikipediaTitle": "Marquinhos",
+        "qid": "Q39230"
+      },
+      {
+        "name": "Éder Militão",
+        "wikipediaTitle": "Éder Militão",
+        "qid": "Q29950055"
+      },
+      {
+        "name": "Willian",
+        "wikipediaTitle": "Willian (footballer, born 1988)",
+        "qid": "Q73480"
+      },
+      {
+        "name": "Fernandinho",
+        "wikipediaTitle": "Fernandinho (footballer, born May 1985)",
+        "qid": "Q459356"
+      },
+      {
+        "name": "Casemiro",
+        "wikipediaTitle": "Casemiro",
+        "qid": "Q616664"
+      },
+      {
+        "name": "Fabinho",
+        "wikipediaTitle": "Fabinho (footballer, born 1993)",
+        "qid": "Q641425"
+      },
+      {
+        "name": "Juninho Pernambucano",
+        "wikipediaTitle": "Juninho Pernambucano",
+        "qid": "Q203451"
+      },
+      {
+        "name": "Gilberto Silva",
+        "wikipediaTitle": "Gilberto Silva",
+        "qid": "Q190142"
+      },
+      {
+        "name": "Bebeto",
+        "wikipediaTitle": "Bebeto",
+        "qid": "Q204825"
+      },
+      {
+        "name": "Dunga",
+        "wikipediaTitle": "Dunga",
+        "qid": "Q215890"
+      },
+      {
+        "name": "Hulk",
+        "wikipediaTitle": "Hulk (footballer)",
+        "qid": "Q62786"
+      },
+      {
+        "name": "Philippe Coutinho",
+        "wikipediaTitle": "Philippe Coutinho",
+        "qid": "Q311872"
+      },
+      {
+        "name": "Roberto Firmino",
+        "wikipediaTitle": "Roberto Firmino",
+        "qid": "Q602525"
+      },
+      {
+        "name": "Gabriel Jesus",
+        "wikipediaTitle": "Gabriel Jesus",
+        "qid": "Q19708656"
+      },
+      {
+        "name": "Gabriel Martinelli",
+        "wikipediaTitle": "Gabriel Martinelli",
+        "qid": "Q61460651"
+      },
+      {
+        "name": "Vinícius Júnior",
+        "wikipediaTitle": "Vinícius Júnior",
+        "qid": "Q28973866"
+      },
+      {
+        "name": "Rodrygo",
+        "wikipediaTitle": "Rodrygo",
+        "qid": "Q42728914"
+      },
+      {
+        "name": "Raphinha",
+        "wikipediaTitle": "Raphinha",
+        "qid": "Q28861547"
+      },
+      {
+        "name": "Richarlison",
+        "wikipediaTitle": "Richarlison",
+        "qid": "Q20806743"
+      },
+      {
+        "name": "Alisson Becker",
+        "wikipediaTitle": "Alisson Becker",
+        "qid": "Q18237361"
+      },
+      {
+        "name": "Ederson",
+        "wikipediaTitle": "Ederson (footballer, born 1993)",
+        "qid": "Q17074511"
+      },
+      {
+        "name": "Júlio César",
+        "wikipediaTitle": "Júlio César (football goalkeeper, born 1979)"
+      },
+      {
+        "name": "Dida",
+        "wikipediaTitle": "Dida (footballer, born 1973)",
+        "qid": "Q188544"
+      },
+      {
+        "name": "Cláudio Taffarel",
+        "wikipediaTitle": "Cláudio Taffarel",
+        "qid": "Q295891"
+      },
+      {
+        "name": "Maicon",
+        "wikipediaTitle": "Maicon (footballer, born 1981)",
+        "qid": "Q177686"
+      },
+      {
+        "name": "Gabriel Magalhães",
+        "wikipediaTitle": "Gabriel Magalhães",
+        "qid": "Q25175970"
+      },
+      {
+        "name": "Diego Maradona",
+        "wikipediaTitle": "Diego Maradona",
+        "qid": "Q17515"
+      },
+      {
+        "name": "Gabriel Batistuta",
+        "wikipediaTitle": "Gabriel Batistuta",
+        "qid": "Q170376"
+      },
+      {
+        "name": "Hernán Crespo",
+        "wikipediaTitle": "Hernán Crespo",
+        "qid": "Q160206"
+      },
+      {
+        "name": "Claudio López",
+        "wikipediaTitle": "Claudio López (footballer)"
+      },
+      {
+        "name": "Ariel Ortega",
+        "wikipediaTitle": "Ariel Ortega",
+        "qid": "Q296965"
+      },
+      {
+        "name": "Pablo Aimar",
+        "wikipediaTitle": "Pablo Aimar",
+        "qid": "Q130215"
+      },
+      {
+        "name": "Juan Román Riquelme",
+        "wikipediaTitle": "Juan Román Riquelme",
+        "qid": "Q192965"
+      },
+      {
+        "name": "Juan Sebastián Verón",
+        "wikipediaTitle": "Juan Sebastián Verón",
+        "qid": "Q46502"
+      },
+      {
+        "name": "Fernando Redondo",
+        "wikipediaTitle": "Fernando Redondo",
+        "qid": "Q295456"
+      },
+      {
+        "name": "Diego Simeone",
+        "wikipediaTitle": "Diego Simeone",
+        "qid": "Q258115"
+      },
+      {
+        "name": "Javier Zanetti",
+        "wikipediaTitle": "Javier Zanetti",
+        "qid": "Q52876"
+      },
+      {
+        "name": "Roberto Ayala",
+        "wikipediaTitle": "Roberto Ayala",
+        "qid": "Q189535"
+      },
+      {
+        "name": "Walter Samuel",
+        "wikipediaTitle": "Walter Samuel",
+        "qid": "Q193702"
+      },
+      {
+        "name": "Javier Mascherano",
+        "wikipediaTitle": "Javier Mascherano",
+        "qid": "Q161571"
+      },
+      {
+        "name": "Esteban Cambiasso",
+        "wikipediaTitle": "Esteban Cambiasso",
+        "qid": "Q192122"
+      },
+      {
+        "name": "Diego Milito",
+        "wikipediaTitle": "Diego Milito",
+        "qid": "Q76089"
+      },
+      {
+        "name": "Nicolás Otamendi",
+        "wikipediaTitle": "Nicolás Otamendi",
+        "qid": "Q182063"
+      },
+      {
+        "name": "Pablo Zabaleta",
+        "wikipediaTitle": "Pablo Zabaleta",
+        "qid": "Q244790"
+      },
+      {
+        "name": "Ángel Di María",
+        "wikipediaTitle": "Ángel Di María",
+        "qid": "Q251683"
+      },
+      {
+        "name": "Sergio Agüero",
+        "wikipediaTitle": "Sergio Agüero",
+        "qid": "Q119562"
+      },
+      {
+        "name": "Carlos Tevez",
+        "wikipediaTitle": "Carlos Tevez",
+        "qid": "Q50600"
+      },
+      {
+        "name": "Gonzalo Higuaín",
+        "wikipediaTitle": "Gonzalo Higuaín",
+        "qid": "Q483846"
+      },
+      {
+        "name": "Paulo Dybala",
+        "wikipediaTitle": "Paulo Dybala",
+        "qid": "Q166317"
+      },
+      {
+        "name": "Lautaro Martínez",
+        "wikipediaTitle": "Lautaro Martínez",
+        "qid": "Q21484126"
+      },
+      {
+        "name": "Julián Álvarez",
+        "wikipediaTitle": "Julián Alvarez",
+        "qid": "Q59381180"
+      },
+      {
+        "name": "Enzo Fernández",
+        "wikipediaTitle": "Enzo Fernández",
+        "qid": "Q96105248"
+      },
+      {
+        "name": "Alexis Mac Allister",
+        "wikipediaTitle": "Alexis Mac Allister",
+        "qid": "Q33297140"
+      },
+      {
+        "name": "Lisandro Martínez",
+        "wikipediaTitle": "Lisandro Martínez",
+        "qid": "Q30881092"
+      },
+      {
+        "name": "Cristian Romero",
+        "wikipediaTitle": "Cristian Romero",
+        "qid": "Q28058687"
+      },
+      {
+        "name": "Rodrigo De Paul",
+        "wikipediaTitle": "Rodrigo De Paul",
+        "qid": "Q6110670"
+      },
+      {
+        "name": "Emiliano Martínez",
+        "wikipediaTitle": "Emiliano Martínez",
+        "qid": "Q3275904"
+      },
+      {
+        "name": "Ezequiel Lavezzi",
+        "wikipediaTitle": "Ezequiel Lavezzi",
+        "qid": "Q275415"
+      },
+      {
+        "name": "Javier Saviola",
+        "wikipediaTitle": "Javier Saviola",
+        "qid": "Q186071"
+      },
+      {
+        "name": "Fernando Torres",
+        "wikipediaTitle": "Fernando Torres",
+        "qid": "Q42731"
+      },
+      {
+        "name": "David Villa",
+        "wikipediaTitle": "David Villa",
+        "qid": "Q83006"
+      },
+      {
+        "name": "Raúl",
+        "wikipediaTitle": "Raúl González",
+        "qid": "Q11576"
+      },
+      {
+        "name": "Fernando Morientes",
+        "wikipediaTitle": "Fernando Morientes",
+        "qid": "Q45567"
+      },
+      {
+        "name": "Xavi",
+        "wikipediaTitle": "Xavi Hernández"
+      },
+      {
+        "name": "Andrés Iniesta",
+        "wikipediaTitle": "Andrés Iniesta",
+        "qid": "Q43729"
+      },
+      {
+        "name": "Sergio Busquets",
+        "wikipediaTitle": "Sergio Busquets",
+        "qid": "Q49704"
+      },
+      {
+        "name": "Xabi Alonso",
+        "wikipediaTitle": "Xabi Alonso",
+        "qid": "Q208104"
+      },
+      {
+        "name": "Cesc Fàbregas",
+        "wikipediaTitle": "Cesc Fàbregas",
+        "qid": "Q17499"
+      },
+      {
+        "name": "David Silva",
+        "wikipediaTitle": "David Silva",
+        "qid": "Q161069"
+      },
+      {
+        "name": "Juan Mata",
+        "wikipediaTitle": "Juan Mata",
+        "qid": "Q168740"
+      },
+      {
+        "name": "Santi Cazorla",
+        "wikipediaTitle": "Santi Cazorla",
+        "qid": "Q185225"
+      },
+      {
+        "name": "Isco",
+        "wikipediaTitle": "Isco",
+        "qid": "Q80892"
+      },
+      {
+        "name": "Guti",
+        "wikipediaTitle": "Guti",
+        "qid": "Q194461"
+      },
+      {
+        "name": "Pep Guardiola",
+        "wikipediaTitle": "Pep Guardiola",
+        "qid": "Q164038"
+      },
+      {
+        "name": "Luis Enrique",
+        "wikipediaTitle": "Luis Enrique",
+        "qid": "Q222789"
+      },
+      {
+        "name": "José Antonio Reyes",
+        "wikipediaTitle": "José Antonio Reyes",
+        "qid": "Q276399"
+      },
+      {
+        "name": "Joaquín",
+        "wikipediaTitle": "Joaquín (footballer, born 1981)",
+        "qid": "Q294204"
+      },
+      {
+        "name": "Sergio Ramos",
+        "wikipediaTitle": "Sergio Ramos",
+        "qid": "Q483309"
+      },
+      {
+        "name": "Gerard Piqué",
+        "wikipediaTitle": "Gerard Piqué",
+        "qid": "Q17507"
+      },
+      {
+        "name": "Carles Puyol",
+        "wikipediaTitle": "Carles Puyol",
+        "qid": "Q17158"
+      },
+      {
+        "name": "Jordi Alba",
+        "wikipediaTitle": "Jordi Alba",
+        "qid": "Q187159"
+      },
+      {
+        "name": "Dani Carvajal",
+        "wikipediaTitle": "Dani Carvajal",
+        "qid": "Q127452"
+      },
+      {
+        "name": "César Azpilicueta",
+        "wikipediaTitle": "César Azpilicueta",
+        "qid": "Q294806"
+      },
+      {
+        "name": "Javi Martínez",
+        "wikipediaTitle": "Javi Martínez",
+        "qid": "Q201752"
+      },
+      {
+        "name": "Thiago Alcântara",
+        "wikipediaTitle": "Thiago Alcântara",
+        "qid": "Q17493"
+      },
+      {
+        "name": "Koke",
+        "wikipediaTitle": "Koke (footballer, born 1992)",
+        "qid": "Q276091"
+      },
+      {
+        "name": "Saúl Ñíguez",
+        "wikipediaTitle": "Saúl (footballer, born 1994)",
+        "qid": "Q912172"
+      },
+      {
+        "name": "Rodri",
+        "wikipediaTitle": "Rodri",
+        "qid": "Q20994118"
+      },
+      {
+        "name": "Pedri",
+        "wikipediaTitle": "Pedri",
+        "qid": "Q66606355"
+      },
+      {
+        "name": "Gavi",
+        "wikipediaTitle": "Gavi (footballer)",
+        "qid": "Q108111889"
+      },
+      {
+        "name": "Lamine Yamal",
+        "wikipediaTitle": "Lamine Yamal",
+        "qid": "Q113704154"
+      },
+      {
+        "name": "Ferran Torres",
+        "wikipediaTitle": "Ferran Torres",
+        "qid": "Q44297797"
+      },
+      {
+        "name": "Ansu Fati",
+        "wikipediaTitle": "Ansu Fati",
+        "qid": "Q66743376"
+      },
+      {
+        "name": "Dani Olmo",
+        "wikipediaTitle": "Dani Olmo",
+        "qid": "Q19560313"
+      },
+      {
+        "name": "Marco Asensio",
+        "wikipediaTitle": "Marco Asensio",
+        "qid": "Q16148978"
+      },
+      {
+        "name": "Álvaro Morata",
+        "wikipediaTitle": "Álvaro Morata",
+        "qid": "Q48770"
+      },
+      {
+        "name": "Fernando Hierro",
+        "wikipediaTitle": "Fernando Hierro",
+        "qid": "Q205499"
+      },
+      {
+        "name": "Iago Aspas",
+        "wikipediaTitle": "Iago Aspas",
+        "qid": "Q26380"
+      },
+      {
+        "name": "Gerard Moreno",
+        "wikipediaTitle": "Gerard Moreno",
+        "qid": "Q5550103"
+      },
+      {
+        "name": "Iker Casillas",
+        "wikipediaTitle": "Iker Casillas",
+        "qid": "Q11584"
+      },
+      {
+        "name": "David de Gea",
+        "wikipediaTitle": "David de Gea",
+        "qid": "Q150268"
+      },
+      {
+        "name": "Pepe Reina",
+        "wikipediaTitle": "Pepe Reina",
+        "qid": "Q163666"
+      },
+      {
+        "name": "Víctor Valdés",
+        "wikipediaTitle": "Víctor Valdés",
+        "qid": "Q47548"
+      },
+      {
+        "name": "Santiago Cañizares",
+        "wikipediaTitle": "Santiago Cañizares",
+        "qid": "Q270311"
+      },
+      {
+        "name": "Andoni Zubizarreta",
+        "wikipediaTitle": "Andoni Zubizarreta",
+        "qid": "Q215963"
+      },
+      {
+        "name": "Unai Simón",
+        "wikipediaTitle": "Unai Simón",
+        "qid": "Q23908113"
+      },
+      {
+        "name": "Kepa Arrizabalaga",
+        "wikipediaTitle": "Kepa Arrizabalaga",
+        "qid": "Q3195361"
+      },
+      {
+        "name": "David Raya",
+        "wikipediaTitle": "David Raya",
+        "qid": "Q19665907"
+      },
+      {
+        "name": "Diego Costa",
+        "wikipediaTitle": "Diego Costa",
+        "qid": "Q459707"
+      },
+      {
+        "name": "Wayne Rooney",
+        "wikipediaTitle": "Wayne Rooney",
+        "qid": "Q266613"
+      },
+      {
+        "name": "David Beckham",
+        "wikipediaTitle": "David Beckham",
+        "qid": "Q10520"
+      },
+      {
+        "name": "Michael Owen",
+        "wikipediaTitle": "Michael Owen",
+        "qid": "Q128829"
+      },
+      {
+        "name": "Alan Shearer",
+        "wikipediaTitle": "Alan Shearer",
+        "qid": "Q483583"
+      },
+      {
+        "name": "Teddy Sheringham",
+        "wikipediaTitle": "Teddy Sheringham",
+        "qid": "Q234576"
+      },
+      {
+        "name": "Robbie Fowler",
+        "wikipediaTitle": "Robbie Fowler",
+        "qid": "Q206548"
+      },
+      {
+        "name": "Andy Cole",
+        "wikipediaTitle": "Andy Cole",
+        "qid": "Q216928"
+      },
+      {
+        "name": "Les Ferdinand",
+        "wikipediaTitle": "Les Ferdinand",
+        "qid": "Q311709"
+      },
+      {
+        "name": "Ian Wright",
+        "wikipediaTitle": "Ian Wright",
+        "qid": "Q312595"
+      },
+      {
+        "name": "Peter Crouch",
+        "wikipediaTitle": "Peter Crouch",
+        "qid": "Q180939"
+      },
+      {
+        "name": "Jermain Defoe",
+        "wikipediaTitle": "Jermain Defoe",
+        "qid": "Q188746"
+      },
+      {
+        "name": "Michael Carrick",
+        "wikipediaTitle": "Michael Carrick",
+        "qid": "Q29566"
+      },
+      {
+        "name": "Paul Scholes",
+        "wikipediaTitle": "Paul Scholes",
+        "qid": "Q45613"
+      },
+      {
+        "name": "Steven Gerrard",
+        "wikipediaTitle": "Steven Gerrard",
+        "qid": "Q459830"
+      },
+      {
+        "name": "Frank Lampard",
+        "wikipediaTitle": "Frank Lampard",
+        "qid": "Q41533"
+      },
+      {
+        "name": "Owen Hargreaves",
+        "wikipediaTitle": "Owen Hargreaves",
+        "qid": "Q437545"
+      },
+      {
+        "name": "Joe Cole",
+        "wikipediaTitle": "Joe Cole",
+        "qid": "Q184946"
+      },
+      {
+        "name": "Steve McManaman",
+        "wikipediaTitle": "Steve McManaman",
+        "qid": "Q294501"
+      },
+      {
+        "name": "Paul Gascoigne",
+        "wikipediaTitle": "Paul Gascoigne",
+        "qid": "Q13002"
+      },
+      {
+        "name": "David Platt",
+        "wikipediaTitle": "David Platt",
+        "qid": "Q312143"
+      },
+      {
+        "name": "Paul Ince",
+        "wikipediaTitle": "Paul Ince",
+        "qid": "Q311171"
+      },
+      {
+        "name": "Stuart Pearce",
+        "wikipediaTitle": "Stuart Pearce",
+        "qid": "Q356418"
+      },
+      {
+        "name": "Tony Adams",
+        "wikipediaTitle": "Tony Adams",
+        "qid": "Q299391"
+      },
+      {
+        "name": "Sol Campbell",
+        "wikipediaTitle": "Sol Campbell",
+        "qid": "Q214734"
+      },
+      {
+        "name": "Rio Ferdinand",
+        "wikipediaTitle": "Rio Ferdinand",
+        "qid": "Q483417"
+      },
+      {
+        "name": "John Terry",
+        "wikipediaTitle": "John Terry",
+        "qid": "Q83456"
+      },
+      {
+        "name": "Ledley King",
+        "wikipediaTitle": "Ledley King",
+        "qid": "Q207401"
+      },
+      {
+        "name": "Jamie Carragher",
+        "wikipediaTitle": "Jamie Carragher",
+        "qid": "Q172211"
+      },
+      {
+        "name": "Gary Neville",
+        "wikipediaTitle": "Gary Neville",
+        "qid": "Q348857"
+      },
+      {
+        "name": "David Seaman",
+        "wikipediaTitle": "David Seaman",
+        "qid": "Q214498"
+      },
+      {
+        "name": "David James",
+        "wikipediaTitle": "David James (footballer)"
+      },
+      {
+        "name": "Joe Hart",
+        "wikipediaTitle": "Joe Hart",
+        "qid": "Q187184"
+      },
+      {
+        "name": "Jordan Pickford",
+        "wikipediaTitle": "Jordan Pickford",
+        "qid": "Q13014035"
+      },
+      {
+        "name": "Aaron Ramsdale",
+        "wikipediaTitle": "Aaron Ramsdale",
+        "qid": "Q27967807"
+      },
+      {
+        "name": "Nick Pope",
+        "wikipediaTitle": "Nick Pope (footballer)"
+      },
+      {
+        "name": "Kyle Walker",
+        "wikipediaTitle": "Kyle Walker",
+        "qid": "Q59108"
+      },
+      {
+        "name": "Trent Alexander-Arnold",
+        "wikipediaTitle": "Trent Alexander-Arnold",
+        "qid": "Q27569376"
+      },
+      {
+        "name": "Kieran Trippier",
+        "wikipediaTitle": "Kieran Trippier",
+        "qid": "Q1083432"
+      },
+      {
+        "name": "Luke Shaw",
+        "wikipediaTitle": "Luke Shaw",
+        "qid": "Q93563"
+      },
+      {
+        "name": "Reece James",
+        "wikipediaTitle": "Reece James",
+        "qid": "Q39076401"
+      },
+      {
+        "name": "Ben Chilwell",
+        "wikipediaTitle": "Ben Chilwell",
+        "qid": "Q21621029"
+      },
+      {
+        "name": "Harry Maguire",
+        "wikipediaTitle": "Harry Maguire",
+        "qid": "Q165772"
+      },
+      {
+        "name": "John Stones",
+        "wikipediaTitle": "John Stones",
+        "qid": "Q2025900"
+      },
+      {
+        "name": "Declan Rice",
+        "wikipediaTitle": "Declan Rice",
+        "qid": "Q30007142"
+      },
+      {
+        "name": "Jordan Henderson",
+        "wikipediaTitle": "Jordan Henderson",
+        "qid": "Q273715"
+      },
+      {
+        "name": "Dele Alli",
+        "wikipediaTitle": "Dele Alli",
+        "qid": "Q10553748"
+      },
+      {
+        "name": "Raheem Sterling",
+        "wikipediaTitle": "Raheem Sterling",
+        "qid": "Q312157"
+      },
+      {
+        "name": "Marcus Rashford",
+        "wikipediaTitle": "Marcus Rashford",
+        "qid": "Q22951255"
+      },
+      {
+        "name": "Jadon Sancho",
+        "wikipediaTitle": "Jadon Sancho",
+        "qid": "Q30148558"
+      },
+      {
+        "name": "Jack Grealish",
+        "wikipediaTitle": "Jack Grealish",
+        "qid": "Q16056053"
+      },
+      {
+        "name": "Phil Foden",
+        "wikipediaTitle": "Phil Foden",
+        "qid": "Q30729096"
+      },
+      {
+        "name": "Mason Mount",
+        "wikipediaTitle": "Mason Mount",
+        "qid": "Q38000669"
+      },
+      {
+        "name": "James Maddison",
+        "wikipediaTitle": "James Maddison",
+        "qid": "Q17517177"
+      },
+      {
+        "name": "Jude Bellingham",
+        "wikipediaTitle": "Jude Bellingham",
+        "qid": "Q66241169"
+      },
+      {
+        "name": "Bukayo Saka",
+        "wikipediaTitle": "Bukayo Saka",
+        "qid": "Q59306386"
+      },
+      {
+        "name": "Cole Palmer",
+        "wikipediaTitle": "Cole Palmer",
+        "qid": "Q99760796"
+      },
+      {
+        "name": "Harry Kane",
+        "wikipediaTitle": "Harry Kane",
+        "qid": "Q969725"
+      },
+      {
+        "name": "Jamie Vardy",
+        "wikipediaTitle": "Jamie Vardy",
+        "qid": "Q6147586"
+      },
+      {
+        "name": "Danny Welbeck",
+        "wikipediaTitle": "Danny Welbeck",
+        "qid": "Q188457"
+      },
+      {
+        "name": "Ivan Toney",
+        "wikipediaTitle": "Ivan Toney",
+        "qid": "Q16239819"
+      },
+      {
+        "name": "Ollie Watkins",
+        "wikipediaTitle": "Ollie Watkins",
+        "qid": "Q16911979"
+      },
+      {
+        "name": "Zinedine Zidane",
+        "wikipediaTitle": "Zinedine Zidane",
+        "qid": "Q1835"
+      },
+      {
+        "name": "Thierry Henry",
+        "wikipediaTitle": "Thierry Henry",
+        "qid": "Q45901"
+      },
+      {
+        "name": "David Trezeguet",
+        "wikipediaTitle": "David Trezeguet",
+        "qid": "Q183967"
+      },
+      {
+        "name": "Nicolas Anelka",
+        "wikipediaTitle": "Nicolas Anelka",
+        "qid": "Q1939"
+      },
+      {
+        "name": "Louis Saha",
+        "wikipediaTitle": "Louis Saha",
+        "qid": "Q484968"
+      },
+      {
+        "name": "Robert Pires",
+        "wikipediaTitle": "Robert Pires",
+        "qid": "Q113156"
+      },
+      {
+        "name": "Patrick Vieira",
+        "wikipediaTitle": "Patrick Vieira",
+        "qid": "Q46347"
+      },
+      {
+        "name": "Emmanuel Petit",
+        "wikipediaTitle": "Emmanuel Petit",
+        "qid": "Q269883"
+      },
+      {
+        "name": "Didier Deschamps",
+        "wikipediaTitle": "Didier Deschamps",
+        "qid": "Q508711"
+      },
+      {
+        "name": "Claude Makélélé",
+        "wikipediaTitle": "Claude Makélélé",
+        "qid": "Q184362"
+      },
+      {
+        "name": "Marcel Desailly",
+        "wikipediaTitle": "Marcel Desailly",
+        "qid": "Q193625"
+      },
+      {
+        "name": "Laurent Blanc",
+        "wikipediaTitle": "Laurent Blanc",
+        "qid": "Q1839"
+      },
+      {
+        "name": "Lilian Thuram",
+        "wikipediaTitle": "Lilian Thuram",
+        "qid": "Q180326"
+      },
+      {
+        "name": "Bixente Lizarazu",
+        "wikipediaTitle": "Bixente Lizarazu",
+        "qid": "Q44073"
+      },
+      {
+        "name": "Eric Abidal",
+        "wikipediaTitle": "Eric Abidal",
+        "qid": "Q1935"
+      },
+      {
+        "name": "Patrice Evra",
+        "wikipediaTitle": "Patrice Evra",
+        "qid": "Q1916"
+      },
+      {
+        "name": "Youri Djorkaeff",
+        "wikipediaTitle": "Youri Djorkaeff",
+        "qid": "Q217482"
+      },
+      {
+        "name": "David Ginola",
+        "wikipediaTitle": "David Ginola",
+        "qid": "Q42601"
+      },
+      {
+        "name": "Eric Cantona",
+        "wikipediaTitle": "Eric Cantona",
+        "qid": "Q170328"
+      },
+      {
+        "name": "Jean-Pierre Papin",
+        "wikipediaTitle": "Jean-Pierre Papin",
+        "qid": "Q13494"
+      },
+      {
+        "name": "Karim Benzema",
+        "wikipediaTitle": "Karim Benzema",
+        "qid": "Q1912"
+      },
+      {
+        "name": "Kylian Mbappé",
+        "wikipediaTitle": "Kylian Mbappé",
+        "qid": "Q21621995"
+      },
+      {
+        "name": "Antoine Griezmann",
+        "wikipediaTitle": "Antoine Griezmann",
+        "qid": "Q455462"
+      },
+      {
+        "name": "Ousmane Dembélé",
+        "wikipediaTitle": "Ousmane Dembélé",
+        "qid": "Q20851003"
+      },
+      {
+        "name": "Kingsley Coman",
+        "wikipediaTitle": "Kingsley Coman",
+        "qid": "Q6413296"
+      },
+      {
+        "name": "Franck Ribéry",
+        "wikipediaTitle": "Franck Ribéry",
+        "qid": "Q1918"
+      },
+      {
+        "name": "Dimitri Payet",
+        "wikipediaTitle": "Dimitri Payet",
+        "qid": "Q376247"
+      },
+      {
+        "name": "Samir Nasri",
+        "wikipediaTitle": "Samir Nasri",
+        "qid": "Q1920"
+      },
+      {
+        "name": "Paul Pogba",
+        "wikipediaTitle": "Paul Pogba",
+        "qid": "Q129027"
+      },
+      {
+        "name": "N'Golo Kanté",
+        "wikipediaTitle": "N'Golo Kanté",
+        "qid": "Q16665941"
+      },
+      {
+        "name": "William Gallas",
+        "wikipediaTitle": "William Gallas",
+        "qid": "Q1937"
+      },
+      {
+        "name": "Laurent Koscielny",
+        "wikipediaTitle": "Laurent Koscielny",
+        "qid": "Q1915"
+      },
+      {
+        "name": "Raphaël Varane",
+        "wikipediaTitle": "Raphaël Varane",
+        "qid": "Q489039"
+      },
+      {
+        "name": "Samuel Umtiti",
+        "wikipediaTitle": "Samuel Umtiti",
+        "qid": "Q13308"
+      },
+      {
+        "name": "Jules Koundé",
+        "wikipediaTitle": "Jules Koundé",
+        "qid": "Q47170176"
+      },
+      {
+        "name": "William Saliba",
+        "wikipediaTitle": "William Saliba",
+        "qid": "Q56868118"
+      },
+      {
+        "name": "Dayot Upamecano",
+        "wikipediaTitle": "Dayot Upamecano",
+        "qid": "Q20723878"
+      },
+      {
+        "name": "Ibrahima Konaté",
+        "wikipediaTitle": "Ibrahima Konaté",
+        "qid": "Q30301454"
+      },
+      {
+        "name": "Benjamin Pavard",
+        "wikipediaTitle": "Benjamin Pavard",
+        "qid": "Q19599124"
+      },
+      {
+        "name": "Lucas Hernandez",
+        "wikipediaTitle": "Lucas Hernandez",
+        "qid": "Q18924954"
+      },
+      {
+        "name": "Theo Hernandez",
+        "wikipediaTitle": "Théo Hernandez",
+        "qid": "Q23703372"
+      },
+      {
+        "name": "Aurélien Tchouaméni",
+        "wikipediaTitle": "Aurélien Tchouaméni",
+        "qid": "Q46951844"
+      },
+      {
+        "name": "Eduardo Camavinga",
+        "wikipediaTitle": "Eduardo Camavinga",
+        "qid": "Q62960177"
+      },
+      {
+        "name": "Adrien Rabiot",
+        "wikipediaTitle": "Adrien Rabiot",
+        "qid": "Q18962"
+      },
+      {
+        "name": "Anthony Martial",
+        "wikipediaTitle": "Anthony Martial",
+        "qid": "Q2091463"
+      },
+      {
+        "name": "Christopher Nkunku",
+        "wikipediaTitle": "Christopher Nkunku",
+        "qid": "Q21693199"
+      },
+      {
+        "name": "Marcus Thuram",
+        "wikipediaTitle": "Marcus Thuram",
+        "qid": "Q19903718"
+      },
+      {
+        "name": "Randal Kolo Muani",
+        "wikipediaTitle": "Randal Kolo Muani",
+        "qid": "Q59655998"
+      },
+      {
+        "name": "Fabien Barthez",
+        "wikipediaTitle": "Fabien Barthez",
+        "qid": "Q191139"
+      },
+      {
+        "name": "Hugo Lloris",
+        "wikipediaTitle": "Hugo Lloris",
+        "qid": "Q1907"
+      },
+      {
+        "name": "Mike Maignan",
+        "wikipediaTitle": "Mike Maignan",
+        "qid": "Q17274709"
+      },
+      {
+        "name": "Roberto Baggio",
+        "wikipediaTitle": "Roberto Baggio",
+        "qid": "Q67964"
+      },
+      {
+        "name": "Alessandro Del Piero",
+        "wikipediaTitle": "Alessandro Del Piero",
+        "qid": "Q624"
+      },
+      {
+        "name": "Francesco Totti",
+        "wikipediaTitle": "Francesco Totti",
+        "qid": "Q20110"
+      },
+      {
+        "name": "Christian Vieri",
+        "wikipediaTitle": "Christian Vieri",
+        "qid": "Q188696"
+      },
+      {
+        "name": "Filippo Inzaghi",
+        "wikipediaTitle": "Filippo Inzaghi",
+        "qid": "Q126503"
+      },
+      {
+        "name": "Antonio Cassano",
+        "wikipediaTitle": "Antonio Cassano",
+        "qid": "Q180993"
+      },
+      {
+        "name": "Luca Toni",
+        "wikipediaTitle": "Luca Toni",
+        "qid": "Q186478"
+      },
+      {
+        "name": "Antonio Di Natale",
+        "wikipediaTitle": "Antonio Di Natale",
+        "qid": "Q167281"
+      },
+      {
+        "name": "Ciro Immobile",
+        "wikipediaTitle": "Ciro Immobile",
+        "qid": "Q458101"
+      },
+      {
+        "name": "Mario Balotelli",
+        "wikipediaTitle": "Mario Balotelli",
+        "qid": "Q129700"
+      },
+      {
+        "name": "Lorenzo Insigne",
+        "wikipediaTitle": "Lorenzo Insigne",
+        "qid": "Q1756086"
+      },
+      {
+        "name": "Federico Chiesa",
+        "wikipediaTitle": "Federico Chiesa",
+        "qid": "Q26704703"
+      },
+      {
+        "name": "Domenico Berardi",
+        "wikipediaTitle": "Domenico Berardi",
+        "qid": "Q348407"
+      },
+      {
+        "name": "Gianfranco Zola",
+        "wikipediaTitle": "Gianfranco Zola",
+        "qid": "Q9354"
+      },
+      {
+        "name": "Fabrizio Ravanelli",
+        "wikipediaTitle": "Fabrizio Ravanelli",
+        "qid": "Q299493"
+      },
+      {
+        "name": "Gianluca Vialli",
+        "wikipediaTitle": "Gianluca Vialli",
+        "qid": "Q239688"
+      },
+      {
+        "name": "Roberto Mancini",
+        "wikipediaTitle": "Roberto Mancini",
+        "qid": "Q48330"
+      },
+      {
+        "name": "Paolo Di Canio",
+        "wikipediaTitle": "Paolo Di Canio",
+        "qid": "Q44655"
+      },
+      {
+        "name": "Marco Verratti",
+        "wikipediaTitle": "Marco Verratti",
+        "qid": "Q337623"
+      },
+      {
+        "name": "Andrea Pirlo",
+        "wikipediaTitle": "Andrea Pirlo",
+        "qid": "Q43926"
+      },
+      {
+        "name": "Gennaro Gattuso",
+        "wikipediaTitle": "Gennaro Gattuso",
+        "qid": "Q116980"
+      },
+      {
+        "name": "Daniele De Rossi",
+        "wikipediaTitle": "Daniele De Rossi",
+        "qid": "Q168497"
+      },
+      {
+        "name": "Claudio Marchisio",
+        "wikipediaTitle": "Claudio Marchisio",
+        "qid": "Q179995"
+      },
+      {
+        "name": "Antonio Conte",
+        "wikipediaTitle": "Antonio Conte",
+        "qid": "Q26580"
+      },
+      {
+        "name": "Roberto Donadoni",
+        "wikipediaTitle": "Roberto Donadoni",
+        "qid": "Q294718"
+      },
+      {
+        "name": "Mauro Camoranesi",
+        "wikipediaTitle": "Mauro Camoranesi",
+        "qid": "Q189716"
+      },
+      {
+        "name": "Nicolò Barella",
+        "wikipediaTitle": "Nicolò Barella",
+        "qid": "Q20090225"
+      },
+      {
+        "name": "Jorginho",
+        "wikipediaTitle": "Jorginho (footballer, born December 1991)",
+        "qid": "Q3810078"
+      },
+      {
+        "name": "Sandro Tonali",
+        "wikipediaTitle": "Sandro Tonali",
+        "qid": "Q43402334"
+      },
+      {
+        "name": "Lorenzo Pellegrini",
+        "wikipediaTitle": "Lorenzo Pellegrini",
+        "qid": "Q19773058"
+      },
+      {
+        "name": "Leonardo Bonucci",
+        "wikipediaTitle": "Leonardo Bonucci",
+        "qid": "Q208050"
+      },
+      {
+        "name": "Giorgio Chiellini",
+        "wikipediaTitle": "Giorgio Chiellini",
+        "qid": "Q80306"
+      },
+      {
+        "name": "Andrea Barzagli",
+        "wikipediaTitle": "Andrea Barzagli",
+        "qid": "Q107051"
+      },
+      {
+        "name": "Paolo Maldini",
+        "wikipediaTitle": "Paolo Maldini",
+        "qid": "Q483027"
+      },
+      {
+        "name": "Alessandro Costacurta",
+        "wikipediaTitle": "Alessandro Costacurta",
+        "qid": "Q213828"
+      },
+      {
+        "name": "Franco Baresi",
+        "wikipediaTitle": "Franco Baresi",
+        "qid": "Q189984"
+      },
+      {
+        "name": "Alessandro Nesta",
+        "wikipediaTitle": "Alessandro Nesta",
+        "qid": "Q227892"
+      },
+      {
+        "name": "Fabio Cannavaro",
+        "wikipediaTitle": "Fabio Cannavaro",
+        "qid": "Q102027"
+      },
+      {
+        "name": "Gianluca Zambrotta",
+        "wikipediaTitle": "Gianluca Zambrotta",
+        "qid": "Q182907"
+      },
+      {
+        "name": "Marco Materazzi",
+        "wikipediaTitle": "Marco Materazzi",
+        "qid": "Q185081"
+      },
+      {
+        "name": "Gianluigi Buffon",
+        "wikipediaTitle": "Gianluigi Buffon",
+        "qid": "Q68060"
+      },
+      {
+        "name": "Francesco Toldo",
+        "wikipediaTitle": "Francesco Toldo",
+        "qid": "Q234532"
+      },
+      {
+        "name": "Angelo Peruzzi",
+        "wikipediaTitle": "Angelo Peruzzi",
+        "qid": "Q294565"
+      },
+      {
+        "name": "Gianluca Pagliuca",
+        "wikipediaTitle": "Gianluca Pagliuca",
+        "qid": "Q313480"
+      },
+      {
+        "name": "Gianluigi Donnarumma",
+        "wikipediaTitle": "Gianluigi Donnarumma",
+        "qid": "Q20830808"
+      },
+      {
+        "name": "Lothar Matthäus",
+        "wikipediaTitle": "Lothar Matthäus",
+        "qid": "Q36386"
+      },
+      {
+        "name": "Jürgen Klinsmann",
+        "wikipediaTitle": "Jürgen Klinsmann",
+        "qid": "Q57079"
+      },
+      {
+        "name": "Rudi Völler",
+        "wikipediaTitle": "Rudi Völler",
+        "qid": "Q44464"
+      },
+      {
+        "name": "Andreas Möller",
+        "wikipediaTitle": "Andreas Möller",
+        "qid": "Q155919"
+      },
+      {
+        "name": "Thomas Häßler",
+        "wikipediaTitle": "Thomas Häßler",
+        "qid": "Q155911"
+      },
+      {
+        "name": "Stefan Effenberg",
+        "wikipediaTitle": "Stefan Effenberg",
+        "qid": "Q44522"
+      },
+      {
+        "name": "Matthias Sammer",
+        "wikipediaTitle": "Matthias Sammer",
+        "qid": "Q57183"
+      },
+      {
+        "name": "Oliver Bierhoff",
+        "wikipediaTitle": "Oliver Bierhoff",
+        "qid": "Q152844"
+      },
+      {
+        "name": "Jürgen Kohler",
+        "wikipediaTitle": "Jürgen Kohler",
+        "qid": "Q308925"
+      },
+      {
+        "name": "Andreas Brehme",
+        "wikipediaTitle": "Andreas Brehme",
+        "qid": "Q159045"
+      },
+      {
+        "name": "Michael Ballack",
+        "wikipediaTitle": "Michael Ballack",
+        "qid": "Q11948"
+      },
+      {
+        "name": "Lukas Podolski",
+        "wikipediaTitle": "Lukas Podolski",
+        "qid": "Q134976"
+      },
+      {
+        "name": "Miroslav Klose",
+        "wikipediaTitle": "Miroslav Klose",
+        "qid": "Q80471"
+      },
+      {
+        "name": "Mario Gómez",
+        "wikipediaTitle": "Mario Gómez",
+        "qid": "Q45766"
+      },
+      {
+        "name": "Thomas Müller",
+        "wikipediaTitle": "Thomas Müller",
+        "qid": "Q43666"
+      },
+      {
+        "name": "Bastian Schweinsteiger",
+        "wikipediaTitle": "Bastian Schweinsteiger",
+        "qid": "Q44298"
+      },
+      {
+        "name": "Philipp Lahm",
+        "wikipediaTitle": "Philipp Lahm",
+        "qid": "Q43682"
+      },
+      {
+        "name": "Per Mertesacker",
+        "wikipediaTitle": "Per Mertesacker",
+        "qid": "Q70550"
+      },
+      {
+        "name": "Mats Hummels",
+        "wikipediaTitle": "Mats Hummels",
+        "qid": "Q110053"
+      },
+      {
+        "name": "Jérôme Boateng",
+        "wikipediaTitle": "Jérôme Boateng",
+        "qid": "Q151260"
+      },
+      {
+        "name": "İlkay Gündoğan",
+        "wikipediaTitle": "İlkay Gündoğan",
+        "qid": "Q161089"
+      },
+      {
+        "name": "Toni Kroos",
+        "wikipediaTitle": "Toni Kroos",
+        "qid": "Q131234"
+      },
+      {
+        "name": "Marco Reus",
+        "wikipediaTitle": "Marco Reus",
+        "qid": "Q152377"
+      },
+      {
+        "name": "Mario Götze",
+        "wikipediaTitle": "Mario Götze",
+        "qid": "Q104454"
+      },
+      {
+        "name": "Mesut Özil",
+        "wikipediaTitle": "Mesut Özil",
+        "qid": "Q83488"
+      },
+      {
+        "name": "Julian Draxler",
+        "wikipediaTitle": "Julian Draxler",
+        "qid": "Q315697"
+      },
+      {
+        "name": "Sami Khedira",
+        "wikipediaTitle": "Sami Khedira",
+        "qid": "Q54094"
+      },
+      {
+        "name": "Leroy Sané",
+        "wikipediaTitle": "Leroy Sané",
+        "qid": "Q16499882"
+      },
+      {
+        "name": "Serge Gnabry",
+        "wikipediaTitle": "Serge Gnabry",
+        "qid": "Q59490"
+      },
+      {
+        "name": "Julian Brandt",
+        "wikipediaTitle": "Julian Brandt",
+        "qid": "Q3189078"
+      },
+      {
+        "name": "Kai Havertz",
+        "wikipediaTitle": "Kai Havertz",
+        "qid": "Q27310755"
+      },
+      {
+        "name": "Florian Wirtz",
+        "wikipediaTitle": "Florian Wirtz",
+        "qid": "Q94699949"
+      },
+      {
+        "name": "Jamal Musiala",
+        "wikipediaTitle": "Jamal Musiala",
+        "qid": "Q96072055"
+      },
+      {
+        "name": "Joshua Kimmich",
+        "wikipediaTitle": "Joshua Kimmich",
+        "qid": "Q13865408"
+      },
+      {
+        "name": "Leon Goretzka",
+        "wikipediaTitle": "Leon Goretzka",
+        "qid": "Q520721"
+      },
+      {
+        "name": "Emre Can",
+        "wikipediaTitle": "Emre Can",
+        "qid": "Q27694"
+      },
+      {
+        "name": "Timo Werner",
+        "wikipediaTitle": "Timo Werner",
+        "qid": "Q3529022"
+      },
+      {
+        "name": "Niclas Füllkrug",
+        "wikipediaTitle": "Niclas Füllkrug",
+        "qid": "Q326159"
+      },
+      {
+        "name": "Oliver Kahn",
+        "wikipediaTitle": "Oliver Kahn",
+        "qid": "Q131261"
+      },
+      {
+        "name": "Jens Lehmann",
+        "wikipediaTitle": "Jens Lehmann",
+        "qid": "Q57114"
+      },
+      {
+        "name": "Manuel Neuer",
+        "wikipediaTitle": "Manuel Neuer",
+        "qid": "Q107365"
+      },
+      {
+        "name": "Marc-André ter Stegen",
+        "wikipediaTitle": "Marc-André ter Stegen",
+        "qid": "Q160472"
+      },
+      {
+        "name": "Antonio Rüdiger",
+        "wikipediaTitle": "Antonio Rüdiger",
+        "qid": "Q96755"
+      },
+      {
+        "name": "Ruud Gullit",
+        "wikipediaTitle": "Ruud Gullit",
+        "qid": "Q173972"
+      },
+      {
+        "name": "Marco van Basten",
+        "wikipediaTitle": "Marco van Basten",
+        "qid": "Q483629"
+      },
+      {
+        "name": "Frank Rijkaard",
+        "wikipediaTitle": "Frank Rijkaard",
+        "qid": "Q169098"
+      },
+      {
+        "name": "Ronald Koeman",
+        "wikipediaTitle": "Ronald Koeman",
+        "qid": "Q192635"
+      },
+      {
+        "name": "Dennis Bergkamp",
+        "wikipediaTitle": "Dennis Bergkamp",
+        "qid": "Q185389"
+      },
+      {
+        "name": "Patrick Kluivert",
+        "wikipediaTitle": "Patrick Kluivert",
+        "qid": "Q189686"
+      },
+      {
+        "name": "Ruud van Nistelrooy",
+        "wikipediaTitle": "Ruud van Nistelrooy",
+        "qid": "Q45626"
+      },
+      {
+        "name": "Robin van Persie",
+        "wikipediaTitle": "Robin van Persie",
+        "qid": "Q2339"
+      },
+      {
+        "name": "Arjen Robben",
+        "wikipediaTitle": "Arjen Robben",
+        "qid": "Q43913"
+      },
+      {
+        "name": "Wesley Sneijder",
+        "wikipediaTitle": "Wesley Sneijder",
+        "qid": "Q124086"
+      },
+      {
+        "name": "Rafael van der Vaart",
+        "wikipediaTitle": "Rafael van der Vaart",
+        "qid": "Q163974"
+      },
+      {
+        "name": "Clarence Seedorf",
+        "wikipediaTitle": "Clarence Seedorf",
+        "qid": "Q484909"
+      },
+      {
+        "name": "Edgar Davids",
+        "wikipediaTitle": "Edgar Davids",
+        "qid": "Q185115"
+      },
+      {
+        "name": "Mark van Bommel",
+        "wikipediaTitle": "Mark van Bommel",
+        "qid": "Q151853"
+      },
+      {
+        "name": "Georginio Wijnaldum",
+        "wikipediaTitle": "Georginio Wijnaldum",
+        "qid": "Q372379"
+      },
+      {
+        "name": "Virgil van Dijk",
+        "wikipediaTitle": "Virgil van Dijk",
+        "qid": "Q133903"
+      },
+      {
+        "name": "Matthijs de Ligt",
+        "wikipediaTitle": "Matthijs de Ligt",
+        "qid": "Q26259982"
+      },
+      {
+        "name": "Stefan de Vrij",
+        "wikipediaTitle": "Stefan de Vrij",
+        "qid": "Q195953"
+      },
+      {
+        "name": "Daley Blind",
+        "wikipediaTitle": "Daley Blind",
+        "qid": "Q128912"
+      },
+      {
+        "name": "Frank de Boer",
+        "wikipediaTitle": "Frank de Boer",
+        "qid": "Q219657"
+      },
+      {
+        "name": "Ronald de Boer",
+        "wikipediaTitle": "Ronald de Boer",
+        "qid": "Q270075"
+      },
+      {
+        "name": "Edwin van der Sar",
+        "wikipediaTitle": "Edwin van der Sar",
+        "qid": "Q482955"
+      },
+      {
+        "name": "Marc Overmars",
+        "wikipediaTitle": "Marc Overmars",
+        "qid": "Q219248"
+      },
+      {
+        "name": "Jimmy Floyd Hasselbaink",
+        "wikipediaTitle": "Jimmy Floyd Hasselbaink",
+        "qid": "Q223176"
+      },
+      {
+        "name": "Giovanni van Bronckhorst",
+        "wikipediaTitle": "Giovanni van Bronckhorst",
+        "qid": "Q173360"
+      },
+      {
+        "name": "Jaap Stam",
+        "wikipediaTitle": "Jaap Stam",
+        "qid": "Q216917"
+      },
+      {
+        "name": "Memphis Depay",
+        "wikipediaTitle": "Memphis Depay",
+        "qid": "Q1894"
+      },
+      {
+        "name": "Frenkie de Jong",
+        "wikipediaTitle": "Frenkie de Jong",
+        "qid": "Q19898898"
+      },
+      {
+        "name": "Cody Gakpo",
+        "wikipediaTitle": "Cody Gakpo",
+        "qid": "Q28801927"
+      },
+      {
+        "name": "Xavi Simons",
+        "wikipediaTitle": "Xavi Simons",
+        "qid": "Q65925174"
+      },
+      {
+        "name": "Denzel Dumfries",
+        "wikipediaTitle": "Denzel Dumfries",
+        "qid": "Q19882816"
+      },
+      {
+        "name": "Ryan Gravenberch",
+        "wikipediaTitle": "Ryan Gravenberch",
+        "qid": "Q56257870"
+      },
+      {
+        "name": "Nathan Aké",
+        "wikipediaTitle": "Nathan Aké",
+        "qid": "Q1755683"
+      },
+      {
+        "name": "Luís Figo",
+        "wikipediaTitle": "Luís Figo",
+        "qid": "Q483145"
+      },
+      {
+        "name": "Rui Costa",
+        "wikipediaTitle": "Rui Costa",
+        "qid": "Q190608"
+      },
+      {
+        "name": "Deco",
+        "wikipediaTitle": "Deco",
+        "qid": "Q659634"
+      },
+      {
+        "name": "Ricardo Carvalho",
+        "wikipediaTitle": "Ricardo Carvalho",
+        "qid": "Q570811"
+      },
+      {
+        "name": "Pepe",
+        "wikipediaTitle": "Pepe (footballer, born February 1983)",
+        "qid": "Q485697"
+      },
+      {
+        "name": "Rúben Dias",
+        "wikipediaTitle": "Rúben Dias",
+        "qid": "Q21621168"
+      },
+      {
+        "name": "João Cancelo",
+        "wikipediaTitle": "João Cancelo",
+        "qid": "Q6298063"
+      },
+      {
+        "name": "Nuno Mendes",
+        "wikipediaTitle": "Nuno Mendes (footballer, born 2002)"
+      },
+      {
+        "name": "Raphaël Guerreiro",
+        "wikipediaTitle": "Raphaël Guerreiro",
+        "qid": "Q4241680"
+      },
+      {
+        "name": "Rui Patrício",
+        "wikipediaTitle": "Rui Patrício",
+        "qid": "Q294980"
+      },
+      {
+        "name": "Diogo Costa",
+        "wikipediaTitle": "Diogo Costa",
+        "qid": "Q26255578"
+      },
+      {
+        "name": "João Moutinho",
+        "wikipediaTitle": "João Moutinho",
+        "qid": "Q222151"
+      },
+      {
+        "name": "Bernardo Silva",
+        "wikipediaTitle": "Bernardo Silva",
+        "qid": "Q15521306"
+      },
+      {
+        "name": "Bruno Fernandes",
+        "wikipediaTitle": "Bruno Fernandes",
+        "qid": "Q4979316"
+      },
+      {
+        "name": "João Félix",
+        "wikipediaTitle": "João Félix",
+        "qid": "Q27049064"
+      },
+      {
+        "name": "Diogo Jota",
+        "wikipediaTitle": "Diogo Jota",
+        "qid": "Q19518278"
+      },
+      {
+        "name": "Ricardo Quaresma",
+        "wikipediaTitle": "Ricardo Quaresma",
+        "qid": "Q188241"
+      },
+      {
+        "name": "Nani",
+        "wikipediaTitle": "Nani (footballer)",
+        "qid": "Q482947"
+      },
+      {
+        "name": "Simão",
+        "wikipediaTitle": "Simão Sabrosa",
+        "qid": "Q203665"
+      },
+      {
+        "name": "João Palhinha",
+        "wikipediaTitle": "João Palhinha",
+        "qid": "Q16236952"
+      },
+      {
+        "name": "Vitinha",
+        "wikipediaTitle": "Vitinha",
+        "qid": "Q66818509"
+      },
+      {
+        "name": "Pedro Neto",
+        "wikipediaTitle": "Pedro Neto",
+        "qid": "Q30036972"
+      },
+      {
+        "name": "Luka Modrić",
+        "wikipediaTitle": "Luka Modrić",
+        "qid": "Q483837"
+      },
+      {
+        "name": "Ivan Rakitić",
+        "wikipediaTitle": "Ivan Rakitić",
+        "qid": "Q115453"
+      },
+      {
+        "name": "Mario Mandžukić",
+        "wikipediaTitle": "Mario Mandžukić",
+        "qid": "Q187171"
+      },
+      {
+        "name": "Ivan Perišić",
+        "wikipediaTitle": "Ivan Perišić",
+        "qid": "Q161054"
+      },
+      {
+        "name": "Mateo Kovačić",
+        "wikipediaTitle": "Mateo Kovačić",
+        "qid": "Q701297"
+      },
+      {
+        "name": "Marcelo Brozović",
+        "wikipediaTitle": "Marcelo Brozović",
+        "qid": "Q3845710"
+      },
+      {
+        "name": "Joško Gvardiol",
+        "wikipediaTitle": "Joško Gvardiol",
+        "qid": "Q73400656"
+      },
+      {
+        "name": "Davor Šuker",
+        "wikipediaTitle": "Davor Šuker",
+        "qid": "Q189217"
+      },
+      {
+        "name": "Zvonimir Boban",
+        "wikipediaTitle": "Zvonimir Boban",
+        "qid": "Q231468"
+      },
+      {
+        "name": "Nemanja Vidić",
+        "wikipediaTitle": "Nemanja Vidić",
+        "qid": "Q163564"
+      },
+      {
+        "name": "Branislav Ivanović",
+        "wikipediaTitle": "Branislav Ivanović",
+        "qid": "Q181921"
+      },
+      {
+        "name": "Nemanja Matić",
+        "wikipediaTitle": "Nemanja Matić",
+        "qid": "Q297603"
+      },
+      {
+        "name": "Sergej Milinković-Savić",
+        "wikipediaTitle": "Sergej Milinković-Savić",
+        "qid": "Q15673000"
+      },
+      {
+        "name": "Aleksandar Mitrović",
+        "wikipediaTitle": "Aleksandar Mitrović",
+        "qid": "Q84086"
+      },
+      {
+        "name": "Dušan Tadić",
+        "wikipediaTitle": "Dušan Tadić",
+        "qid": "Q713895"
+      },
+      {
+        "name": "Dušan Vlahović",
+        "wikipediaTitle": "Dušan Vlahović",
+        "qid": "Q23762815"
+      },
+      {
+        "name": "Dejan Stanković",
+        "wikipediaTitle": "Dejan Stanković",
+        "qid": "Q192640"
+      },
+      {
+        "name": "Siniša Mihajlović",
+        "wikipediaTitle": "Siniša Mihajlović",
+        "qid": "Q294351"
+      },
+      {
+        "name": "Edin Džeko",
+        "wikipediaTitle": "Edin Džeko",
+        "qid": "Q153786"
+      },
+      {
+        "name": "Miralem Pjanić",
+        "wikipediaTitle": "Miralem Pjanić",
+        "qid": "Q146907"
+      },
+      {
+        "name": "Jan Oblak",
+        "wikipediaTitle": "Jan Oblak",
+        "qid": "Q2058682"
+      },
+      {
+        "name": "Samir Handanović",
+        "wikipediaTitle": "Samir Handanović",
+        "qid": "Q213002"
+      },
+      {
+        "name": "Marek Hamšík",
+        "wikipediaTitle": "Marek Hamšík",
+        "qid": "Q201825"
+      },
+      {
+        "name": "Martin Škrtel",
+        "wikipediaTitle": "Martin Škrtel",
+        "qid": "Q192913"
+      },
+      {
+        "name": "Milan Škriniar",
+        "wikipediaTitle": "Milan Škriniar",
+        "qid": "Q891520"
+      },
+      {
+        "name": "Petr Čech",
+        "wikipediaTitle": "Petr Čech",
+        "qid": "Q483137"
+      },
+      {
+        "name": "Tomáš Rosický",
+        "wikipediaTitle": "Tomáš Rosický",
+        "qid": "Q29162"
+      },
+      {
+        "name": "Pavel Nedvěd",
+        "wikipediaTitle": "Pavel Nedvěd",
+        "qid": "Q171295"
+      },
+      {
+        "name": "Gheorghe Hagi",
+        "wikipediaTitle": "Gheorghe Hagi",
+        "qid": "Q189892"
+      },
+      {
+        "name": "Adrian Mutu",
+        "wikipediaTitle": "Adrian Mutu",
+        "qid": "Q202645"
+      },
+      {
+        "name": "Cristian Chivu",
+        "wikipediaTitle": "Cristian Chivu",
+        "qid": "Q210491"
+      },
+      {
+        "name": "Hristo Stoichkov",
+        "wikipediaTitle": "Hristo Stoichkov",
+        "qid": "Q187125"
+      },
+      {
+        "name": "Dimitar Berbatov",
+        "wikipediaTitle": "Dimitar Berbatov",
+        "qid": "Q170235"
+      },
+      {
+        "name": "Zlatan Ibrahimović",
+        "wikipediaTitle": "Zlatan Ibrahimović",
+        "qid": "Q46896"
+      },
+      {
+        "name": "Henrik Larsson",
+        "wikipediaTitle": "Henrik Larsson",
+        "qid": "Q179334"
+      },
+      {
+        "name": "Freddie Ljungberg",
+        "wikipediaTitle": "Freddie Ljungberg",
+        "qid": "Q10560"
+      },
+      {
+        "name": "Alexander Isak",
+        "wikipediaTitle": "Alexander Isak",
+        "qid": "Q23759917"
+      },
+      {
+        "name": "Dejan Kulusevski",
+        "wikipediaTitle": "Dejan Kulusevski",
+        "qid": "Q59914139"
+      },
+      {
+        "name": "Michael Laudrup",
+        "wikipediaTitle": "Michael Laudrup",
+        "qid": "Q188720"
+      },
+      {
+        "name": "Brian Laudrup",
+        "wikipediaTitle": "Brian Laudrup",
+        "qid": "Q212854"
+      },
+      {
+        "name": "Christian Eriksen",
+        "wikipediaTitle": "Christian Eriksen",
+        "qid": "Q294951"
+      },
+      {
+        "name": "Peter Schmeichel",
+        "wikipediaTitle": "Peter Schmeichel",
+        "qid": "Q182314"
+      },
+      {
+        "name": "Kasper Schmeichel",
+        "wikipediaTitle": "Kasper Schmeichel",
+        "qid": "Q295797"
+      },
+      {
+        "name": "Jari Litmanen",
+        "wikipediaTitle": "Jari Litmanen",
+        "qid": "Q209650"
+      },
+      {
+        "name": "Sami Hyypiä",
+        "wikipediaTitle": "Sami Hyypiä",
+        "qid": "Q192840"
+      },
+      {
+        "name": "Ole Gunnar Solskjær",
+        "wikipediaTitle": "Ole Gunnar Solskjær",
+        "qid": "Q18976"
+      },
+      {
+        "name": "Erling Haaland",
+        "wikipediaTitle": "Erling Haaland",
+        "qid": "Q28967995"
+      },
+      {
+        "name": "Martin Ødegaard",
+        "wikipediaTitle": "Martin Ødegaard",
+        "qid": "Q16902219"
+      },
+      {
+        "name": "Ryan Giggs",
+        "wikipediaTitle": "Ryan Giggs",
+        "qid": "Q10524"
+      },
+      {
+        "name": "Gareth Bale",
+        "wikipediaTitle": "Gareth Bale",
+        "qid": "Q184586"
+      },
+      {
+        "name": "Aaron Ramsey",
+        "wikipediaTitle": "Aaron Ramsey",
+        "qid": "Q213427"
+      },
+      {
+        "name": "Roy Keane",
+        "wikipediaTitle": "Roy Keane",
+        "qid": "Q188632"
+      },
+      {
+        "name": "Robbie Keane",
+        "wikipediaTitle": "Robbie Keane",
+        "qid": "Q184612"
+      },
+      {
+        "name": "Eden Hazard",
+        "wikipediaTitle": "Eden Hazard",
+        "qid": "Q214204"
+      },
+      {
+        "name": "Kevin De Bruyne",
+        "wikipediaTitle": "Kevin De Bruyne",
+        "qid": "Q357984"
+      },
+      {
+        "name": "Romelu Lukaku",
+        "wikipediaTitle": "Romelu Lukaku",
+        "qid": "Q313316"
+      },
+      {
+        "name": "Dries Mertens",
+        "wikipediaTitle": "Dries Mertens",
+        "qid": "Q11954"
+      },
+      {
+        "name": "Radja Nainggolan",
+        "wikipediaTitle": "Radja Nainggolan",
+        "qid": "Q517192"
+      },
+      {
+        "name": "Vincent Kompany",
+        "wikipediaTitle": "Vincent Kompany",
+        "qid": "Q201381"
+      },
+      {
+        "name": "Thibaut Courtois",
+        "wikipediaTitle": "Thibaut Courtois",
+        "qid": "Q73360"
+      },
+      {
+        "name": "Hakan Çalhanoğlu",
+        "wikipediaTitle": "Hakan Çalhanoğlu",
+        "qid": "Q763465"
+      },
+      {
+        "name": "Arda Turan",
+        "wikipediaTitle": "Arda Turan",
+        "qid": "Q487459"
+      },
+      {
+        "name": "Luis Suárez",
+        "wikipediaTitle": "Luis Suárez (Uruguayan footballer)"
+      },
+      {
+        "name": "Edinson Cavani",
+        "wikipediaTitle": "Edinson Cavani",
+        "qid": "Q167790"
+      },
+      {
+        "name": "Diego Forlán",
+        "wikipediaTitle": "Diego Forlán",
+        "qid": "Q261534"
+      },
+      {
+        "name": "Álvaro Recoba",
+        "wikipediaTitle": "Álvaro Recoba",
+        "qid": "Q204108"
+      },
+      {
+        "name": "Enzo Francescoli",
+        "wikipediaTitle": "Enzo Francescoli",
+        "qid": "Q210083"
+      },
+      {
+        "name": "Diego Godín",
+        "wikipediaTitle": "Diego Godín",
+        "qid": "Q214903"
+      },
+      {
+        "name": "Federico Valverde",
+        "wikipediaTitle": "Federico Valverde",
+        "qid": "Q19509544"
+      },
+      {
+        "name": "Ronald Araújo",
+        "wikipediaTitle": "Ronald Araújo",
+        "qid": "Q56332606"
+      },
+      {
+        "name": "Alexis Sánchez",
+        "wikipediaTitle": "Alexis Sánchez",
+        "qid": "Q180553"
+      },
+      {
+        "name": "Arturo Vidal",
+        "wikipediaTitle": "Arturo Vidal",
+        "qid": "Q192671"
+      },
+      {
+        "name": "Claudio Bravo",
+        "wikipediaTitle": "Claudio Bravo",
+        "qid": "Q313161"
+      },
+      {
+        "name": "Iván Zamorano",
+        "wikipediaTitle": "Iván Zamorano",
+        "qid": "Q192035"
+      },
+      {
+        "name": "Marcelo Salas",
+        "wikipediaTitle": "Marcelo Salas",
+        "qid": "Q295438"
+      },
+      {
+        "name": "Carlos Valderrama",
+        "wikipediaTitle": "Carlos Valderrama",
+        "qid": "Q204089"
+      },
+      {
+        "name": "Faustino Asprilla",
+        "wikipediaTitle": "Faustino Asprilla",
+        "qid": "Q361409"
+      },
+      {
+        "name": "Radamel Falcao",
+        "wikipediaTitle": "Radamel Falcao",
+        "qid": "Q138172"
+      },
+      {
+        "name": "James Rodríguez",
+        "wikipediaTitle": "James Rodríguez",
+        "qid": "Q368441"
+      },
+      {
+        "name": "Luis Díaz",
+        "wikipediaTitle": "Luis Díaz (footballer, born 1997)",
+        "qid": "Q28531111"
+      },
+      {
+        "name": "Juan Cuadrado",
+        "wikipediaTitle": "Juan Cuadrado",
+        "qid": "Q509374"
+      },
+      {
+        "name": "Rafael Márquez",
+        "wikipediaTitle": "Rafael Márquez",
+        "qid": "Q186330"
+      },
+      {
+        "name": "Javier Hernández",
+        "wikipediaTitle": "Javier Hernández",
+        "qid": "Q165125"
+      },
+      {
+        "name": "Raúl Jiménez",
+        "wikipediaTitle": "Raúl Jiménez",
+        "qid": "Q1925465"
+      },
+      {
+        "name": "Clint Dempsey",
+        "wikipediaTitle": "Clint Dempsey",
+        "qid": "Q201860"
+      },
+      {
+        "name": "Landon Donovan",
+        "wikipediaTitle": "Landon Donovan",
+        "qid": "Q202237"
+      },
+      {
+        "name": "Tim Howard",
+        "wikipediaTitle": "Tim Howard",
+        "qid": "Q200785"
+      },
+      {
+        "name": "Christian Pulisic",
+        "wikipediaTitle": "Christian Pulisic",
+        "qid": "Q22279773"
+      },
+      {
+        "name": "Didier Drogba",
+        "wikipediaTitle": "Didier Drogba",
+        "qid": "Q48892"
+      },
+      {
+        "name": "Yaya Touré",
+        "wikipediaTitle": "Yaya Touré",
+        "qid": "Q184277"
+      },
+      {
+        "name": "Kolo Touré",
+        "wikipediaTitle": "Kolo Touré",
+        "qid": "Q147589"
+      },
+      {
+        "name": "Michael Essien",
+        "wikipediaTitle": "Michael Essien",
+        "qid": "Q969520"
+      },
+      {
+        "name": "Abedi Pele",
+        "wikipediaTitle": "Abedi Pele",
+        "qid": "Q336916"
+      },
+      {
+        "name": "Jay-Jay Okocha",
+        "wikipediaTitle": "Jay-Jay Okocha",
+        "qid": "Q605817"
+      },
+      {
+        "name": "Nwankwo Kanu",
+        "wikipediaTitle": "Nwankwo Kanu",
+        "qid": "Q599675"
+      },
+      {
+        "name": "Victor Osimhen",
+        "wikipediaTitle": "Victor Osimhen",
+        "qid": "Q25253293"
+      },
+      {
+        "name": "Ademola Lookman",
+        "wikipediaTitle": "Ademola Lookman",
+        "qid": "Q21484766"
+      },
+      {
+        "name": "Samuel Eto'o",
+        "wikipediaTitle": "Samuel Eto'o",
+        "qid": "Q1255625"
+      },
+      {
+        "name": "George Weah",
+        "wikipediaTitle": "George Weah",
+        "qid": "Q173139"
+      },
+      {
+        "name": "Sadio Mané",
+        "wikipediaTitle": "Sadio Mané",
+        "qid": "Q209942"
+      },
+      {
+        "name": "Mohamed Salah",
+        "wikipediaTitle": "Mohamed Salah",
+        "qid": "Q1354960"
+      },
+      {
+        "name": "Riyad Mahrez",
+        "wikipediaTitle": "Riyad Mahrez",
+        "qid": "Q8338725"
+      },
+      {
+        "name": "Achraf Hakimi",
+        "wikipediaTitle": "Achraf Hakimi",
+        "qid": "Q26932598"
+      },
+      {
+        "name": "Hakim Ziyech",
+        "wikipediaTitle": "Hakim Ziyech",
+        "qid": "Q327456"
+      },
+      {
+        "name": "Yassine Bounou",
+        "wikipediaTitle": "Yassine Bounou",
+        "qid": "Q3571952"
+      },
+      {
+        "name": "Wilfried Zaha",
+        "wikipediaTitle": "Wilfried Zaha",
+        "qid": "Q713711"
+      },
+      {
+        "name": "Pierre-Emerick Aubameyang",
+        "wikipediaTitle": "Pierre-Emerick Aubameyang",
+        "qid": "Q44977"
+      },
+      {
+        "name": "Hidetoshi Nakata",
+        "wikipediaTitle": "Hidetoshi Nakata",
+        "qid": "Q128725"
+      },
+      {
+        "name": "Park Ji-sung",
+        "wikipediaTitle": "Park Ji-sung",
+        "qid": "Q50603"
+      },
+      {
+        "name": "Son Heung-min",
+        "wikipediaTitle": "Son Heung-min",
+        "qid": "Q439722"
+      },
+      {
+        "name": "Shinji Kagawa",
+        "wikipediaTitle": "Shinji Kagawa",
+        "qid": "Q154708"
+      },
+      {
+        "name": "Keisuke Honda",
+        "wikipediaTitle": "Keisuke Honda",
+        "qid": "Q202054"
+      },
+      {
+        "name": "Kaoru Mitoma",
+        "wikipediaTitle": "Kaoru Mitoma",
+        "qid": "Q44395063"
+      },
+      {
+        "name": "Kim Min-jae",
+        "wikipediaTitle": "Kim Min-jae (footballer)",
+        "qid": "Q28699707"
+      },
+      {
+        "name": "Harry Kewell",
+        "wikipediaTitle": "Harry Kewell",
+        "qid": "Q204429"
+      },
+      {
+        "name": "Mark Viduka",
+        "wikipediaTitle": "Mark Viduka",
+        "qid": "Q239513"
+      },
+      {
+        "name": "Tim Cahill",
+        "wikipediaTitle": "Tim Cahill",
+        "qid": "Q187238"
+      },
+      {
+        "name": "Dwight Yorke",
+        "wikipediaTitle": "Dwight Yorke",
+        "qid": "Q192175"
+      },
+      {
+        "name": "Ian Rush",
+        "wikipediaTitle": "Ian Rush"
+      }
+    ],
+    "medium": [
+      {
+        "name": "Bremer",
+        "wikipediaTitle": "Gleison Bremer"
+      },
+      {
+        "name": "Alex Sandro",
+        "wikipediaTitle": "Alex Sandro",
+        "qid": "Q551192"
+      },
+      {
+        "name": "Danilo",
+        "wikipediaTitle": "Danilo (footballer, born July 1991)",
+        "qid": "Q437329"
+      },
+      {
+        "name": "Ramires",
+        "wikipediaTitle": "Ramires",
+        "qid": "Q204407"
+      },
+      {
+        "name": "Oscar",
+        "wikipediaTitle": "Oscar (footballer, born 1991)",
+        "qid": "Q19497"
+      },
+      {
+        "name": "Douglas Costa",
+        "wikipediaTitle": "Douglas Costa",
+        "qid": "Q391680"
+      },
+      {
+        "name": "Emerson",
+        "wikipediaTitle": "Emerson (footballer, born 1976)",
+        "qid": "Q215952"
+      },
+      {
+        "name": "Zé Roberto",
+        "wikipediaTitle": "Zé Roberto",
+        "qid": "Q57167"
+      },
+      {
+        "name": "Denílson",
+        "wikipediaTitle": "Denílson (footballer, born 1977)",
+        "qid": "Q311641"
+      },
+      {
+        "name": "Juninho Paulista",
+        "wikipediaTitle": "Juninho Paulista",
+        "qid": "Q318184"
+      },
+      {
+        "name": "Fred",
+        "wikipediaTitle": "Fred (footballer, born 1983)",
+        "qid": "Q312772"
+      },
+      {
+        "name": "Diego",
+        "wikipediaTitle": "Diego (footballer, born 1985)",
+        "qid": "Q109428"
+      },
+      {
+        "name": "Alex",
+        "wikipediaTitle": "Alex Rodrigo Dias da Costa"
+      },
+      {
+        "name": "Miranda",
+        "wikipediaTitle": "João Miranda"
+      },
+      {
+        "name": "Felipe Melo",
+        "wikipediaTitle": "Felipe Melo",
+        "qid": "Q204450"
+      },
+      {
+        "name": "Luís Fabiano",
+        "wikipediaTitle": "Luís Fabiano",
+        "qid": "Q192963"
+      },
+      {
+        "name": "Leonardo",
+        "wikipediaTitle": "Leonardo Araújo"
+      },
+      {
+        "name": "Gabriel Milito",
+        "wikipediaTitle": "Gabriel Milito",
+        "qid": "Q193221"
+      },
+      {
+        "name": "Gabriel Heinze",
+        "wikipediaTitle": "Gabriel Heinze",
+        "qid": "Q63659"
+      },
+      {
+        "name": "Juan Pablo Sorín",
+        "wikipediaTitle": "Juan Pablo Sorín",
+        "qid": "Q220746"
+      },
+      {
+        "name": "Erik Lamela",
+        "wikipediaTitle": "Erik Lamela",
+        "qid": "Q337617"
+      },
+      {
+        "name": "Maxi Rodríguez",
+        "wikipediaTitle": "Maxi Rodríguez",
+        "qid": "Q190929"
+      },
+      {
+        "name": "Rubén Baraja",
+        "wikipediaTitle": "Rubén Baraja",
+        "qid": "Q299488"
+      },
+      {
+        "name": "David Albelda",
+        "wikipediaTitle": "David Albelda",
+        "qid": "Q294852"
+      },
+      {
+        "name": "Gaizka Mendieta",
+        "wikipediaTitle": "Gaizka Mendieta",
+        "qid": "Q295410"
+      },
+      {
+        "name": "Iván de la Peña",
+        "wikipediaTitle": "Iván de la Peña",
+        "qid": "Q317004"
+      },
+      {
+        "name": "José Mari Bakero",
+        "wikipediaTitle": "José Mari Bakero",
+        "qid": "Q325950"
+      },
+      {
+        "name": "Julen Guerrero",
+        "wikipediaTitle": "Julen Guerrero",
+        "qid": "Q350851"
+      },
+      {
+        "name": "Juan Carlos Valerón",
+        "wikipediaTitle": "Juan Carlos Valerón",
+        "qid": "Q311089"
+      },
+      {
+        "name": "Carlos Marchena",
+        "wikipediaTitle": "Carlos Marchena",
+        "qid": "Q186415"
+      },
+      {
+        "name": "Álvaro Arbeloa",
+        "wikipediaTitle": "Álvaro Arbeloa",
+        "qid": "Q250901"
+      },
+      {
+        "name": "Raúl Albiol",
+        "wikipediaTitle": "Raúl Albiol",
+        "qid": "Q4599"
+      },
+      {
+        "name": "Joan Capdevila",
+        "wikipediaTitle": "Joan Capdevila",
+        "qid": "Q188793"
+      },
+      {
+        "name": "Nacho",
+        "wikipediaTitle": "Nacho (footballer, born 1990)",
+        "qid": "Q503137"
+      },
+      {
+        "name": "Ander Herrera",
+        "wikipediaTitle": "Ander Herrera",
+        "qid": "Q1639968"
+      },
+      {
+        "name": "Álvaro Negredo",
+        "wikipediaTitle": "Álvaro Negredo",
+        "qid": "Q210916"
+      },
+      {
+        "name": "Roberto Soldado",
+        "wikipediaTitle": "Roberto Soldado",
+        "qid": "Q218401"
+      },
+      {
+        "name": "Fernando Llorente",
+        "wikipediaTitle": "Fernando Llorente",
+        "qid": "Q187891"
+      },
+      {
+        "name": "Miguel Ángel Nadal",
+        "wikipediaTitle": "Miguel Ángel Nadal",
+        "qid": "Q311200"
+      },
+      {
+        "name": "Iván Helguera",
+        "wikipediaTitle": "Iván Helguera",
+        "qid": "Q296975"
+      },
+      {
+        "name": "Alfonso Pérez",
+        "wikipediaTitle": "Alfonso Pérez",
+        "qid": "Q317322"
+      },
+      {
+        "name": "Emile Heskey",
+        "wikipediaTitle": "Emile Heskey",
+        "qid": "Q191162"
+      },
+      {
+        "name": "Scott Parker",
+        "wikipediaTitle": "Scott Parker",
+        "qid": "Q213989"
+      },
+      {
+        "name": "Steve Bruce",
+        "wikipediaTitle": "Steve Bruce",
+        "qid": "Q331904"
+      },
+      {
+        "name": "Martin Keown",
+        "wikipediaTitle": "Martin Keown",
+        "qid": "Q314405"
+      },
+      {
+        "name": "Lee Dixon",
+        "wikipediaTitle": "Lee Dixon",
+        "qid": "Q353358"
+      },
+      {
+        "name": "Phil Neville",
+        "wikipediaTitle": "Phil Neville",
+        "qid": "Q218063"
+      },
+      {
+        "name": "Jamie Redknapp",
+        "wikipediaTitle": "Jamie Redknapp",
+        "qid": "Q317810"
+      },
+      {
+        "name": "Adam Lallana",
+        "wikipediaTitle": "Adam Lallana",
+        "qid": "Q59719"
+      },
+      {
+        "name": "Ross Barkley",
+        "wikipediaTitle": "Ross Barkley",
+        "qid": "Q326240"
+      },
+      {
+        "name": "Alex Oxlade-Chamberlain",
+        "wikipediaTitle": "Alex Oxlade-Chamberlain",
+        "qid": "Q194149"
+      },
+      {
+        "name": "Theo Walcott",
+        "wikipediaTitle": "Theo Walcott",
+        "qid": "Q29516"
+      },
+      {
+        "name": "Christian Karembeu",
+        "wikipediaTitle": "Christian Karembeu",
+        "qid": "Q286511"
+      },
+      {
+        "name": "Christophe Dugarry",
+        "wikipediaTitle": "Christophe Dugarry",
+        "qid": "Q176755"
+      },
+      {
+        "name": "Bacary Sagna",
+        "wikipediaTitle": "Bacary Sagna",
+        "qid": "Q1938"
+      },
+      {
+        "name": "Gaël Clichy",
+        "wikipediaTitle": "Gaël Clichy",
+        "qid": "Q1929"
+      },
+      {
+        "name": "Florent Malouda",
+        "wikipediaTitle": "Florent Malouda",
+        "qid": "Q1913"
+      },
+      {
+        "name": "Sidney Govou",
+        "wikipediaTitle": "Sidney Govou",
+        "qid": "Q1934"
+      },
+      {
+        "name": "Sylvain Wiltord",
+        "wikipediaTitle": "Sylvain Wiltord",
+        "qid": "Q217760"
+      },
+      {
+        "name": "Ludovic Giuly",
+        "wikipediaTitle": "Ludovic Giuly",
+        "qid": "Q219771"
+      },
+      {
+        "name": "Johan Micoud",
+        "wikipediaTitle": "Johan Micoud",
+        "qid": "Q169995"
+      },
+      {
+        "name": "Blaise Matuidi",
+        "wikipediaTitle": "Blaise Matuidi",
+        "qid": "Q1921"
+      },
+      {
+        "name": "Yohan Cabaye",
+        "wikipediaTitle": "Yohan Cabaye",
+        "qid": "Q1910"
+      },
+      {
+        "name": "Lassana Diarra",
+        "wikipediaTitle": "Lassana Diarra",
+        "qid": "Q485196"
+      },
+      {
+        "name": "Philippe Mexès",
+        "wikipediaTitle": "Philippe Mexès",
+        "qid": "Q1917"
+      },
+      {
+        "name": "Adil Rami",
+        "wikipediaTitle": "Adil Rami",
+        "qid": "Q1909"
+      },
+      {
+        "name": "Moussa Sissoko",
+        "wikipediaTitle": "Moussa Sissoko",
+        "qid": "Q60545"
+      },
+      {
+        "name": "Grégory Coupet",
+        "wikipediaTitle": "Grégory Coupet",
+        "qid": "Q13488"
+      },
+      {
+        "name": "Alphonse Areola",
+        "wikipediaTitle": "Alphonse Areola",
+        "qid": "Q2839693"
+      },
+      {
+        "name": "Vincenzo Montella",
+        "wikipediaTitle": "Vincenzo Montella",
+        "qid": "Q297768"
+      },
+      {
+        "name": "Alberto Gilardino",
+        "wikipediaTitle": "Alberto Gilardino",
+        "qid": "Q182451"
+      },
+      {
+        "name": "Giampaolo Pazzini",
+        "wikipediaTitle": "Giampaolo Pazzini",
+        "qid": "Q219389"
+      },
+      {
+        "name": "Marco Di Vaio",
+        "wikipediaTitle": "Marco Di Vaio",
+        "qid": "Q136940"
+      },
+      {
+        "name": "Manuel Locatelli",
+        "wikipediaTitle": "Manuel Locatelli",
+        "qid": "Q23899393"
+      },
+      {
+        "name": "Riccardo Montolivo",
+        "wikipediaTitle": "Riccardo Montolivo",
+        "qid": "Q153002"
+      },
+      {
+        "name": "Thiago Motta",
+        "wikipediaTitle": "Thiago Motta",
+        "qid": "Q191885"
+      },
+      {
+        "name": "Massimo Ambrosini",
+        "wikipediaTitle": "Massimo Ambrosini",
+        "qid": "Q188564"
+      },
+      {
+        "name": "Demetrio Albertini",
+        "wikipediaTitle": "Demetrio Albertini",
+        "qid": "Q245011"
+      },
+      {
+        "name": "Luigi Di Biagio",
+        "wikipediaTitle": "Luigi Di Biagio",
+        "qid": "Q314053"
+      },
+      {
+        "name": "Simone Perrotta",
+        "wikipediaTitle": "Simone Perrotta",
+        "qid": "Q232789"
+      },
+      {
+        "name": "Angelo Di Livio",
+        "wikipediaTitle": "Angelo Di Livio",
+        "qid": "Q122294"
+      },
+      {
+        "name": "Antonio Candreva",
+        "wikipediaTitle": "Antonio Candreva",
+        "qid": "Q32556"
+      },
+      {
+        "name": "Ciro Ferrara",
+        "wikipediaTitle": "Ciro Ferrara",
+        "qid": "Q314078"
+      },
+      {
+        "name": "Christian Panucci",
+        "wikipediaTitle": "Christian Panucci",
+        "qid": "Q168287"
+      },
+      {
+        "name": "Fabio Grosso",
+        "wikipediaTitle": "Fabio Grosso",
+        "qid": "Q230529"
+      },
+      {
+        "name": "Alessandro Florenzi",
+        "wikipediaTitle": "Alessandro Florenzi",
+        "qid": "Q1378371"
+      },
+      {
+        "name": "Salvatore Sirigu",
+        "wikipediaTitle": "Salvatore Sirigu",
+        "qid": "Q299779"
+      },
+      {
+        "name": "Thomas Helmer",
+        "wikipediaTitle": "Thomas Helmer",
+        "qid": "Q508467"
+      },
+      {
+        "name": "Stefan Reuter",
+        "wikipediaTitle": "Stefan Reuter",
+        "qid": "Q327285"
+      },
+      {
+        "name": "Guido Buchwald",
+        "wikipediaTitle": "Guido Buchwald",
+        "qid": "Q77305"
+      },
+      {
+        "name": "Karl-Heinz Riedle",
+        "wikipediaTitle": "Karl-Heinz Riedle",
+        "qid": "Q159951"
+      },
+      {
+        "name": "Bernd Schneider",
+        "wikipediaTitle": "Bernd Schneider (footballer)",
+        "qid": "Q152458"
+      },
+      {
+        "name": "Torsten Frings",
+        "wikipediaTitle": "Torsten Frings",
+        "qid": "Q107076"
+      },
+      {
+        "name": "Sebastian Deisler",
+        "wikipediaTitle": "Sebastian Deisler",
+        "qid": "Q160106"
+      },
+      {
+        "name": "Arne Friedrich",
+        "wikipediaTitle": "Arne Friedrich",
+        "qid": "Q63676"
+      },
+      {
+        "name": "Benedikt Höwedes",
+        "wikipediaTitle": "Benedikt Höwedes",
+        "qid": "Q152897"
+      },
+      {
+        "name": "Holger Badstuber",
+        "wikipediaTitle": "Holger Badstuber",
+        "qid": "Q151278"
+      },
+      {
+        "name": "Kevin Trapp",
+        "wikipediaTitle": "Kevin Trapp",
+        "qid": "Q118207"
+      },
+      {
+        "name": "Bernd Leno",
+        "wikipediaTitle": "Bernd Leno",
+        "qid": "Q309966"
+      },
+      {
+        "name": "Shkodran Mustafi",
+        "wikipediaTitle": "Shkodran Mustafi",
+        "qid": "Q694014"
+      },
+      {
+        "name": "Phillip Cocu",
+        "wikipediaTitle": "Phillip Cocu",
+        "qid": "Q11958"
+      },
+      {
+        "name": "Nigel de Jong",
+        "wikipediaTitle": "Nigel de Jong",
+        "qid": "Q185650"
+      },
+      {
+        "name": "Maarten Stekelenburg",
+        "wikipediaTitle": "Maarten Stekelenburg",
+        "qid": "Q182685"
+      },
+      {
+        "name": "Pierre van Hooijdonk",
+        "wikipediaTitle": "Pierre van Hooijdonk",
+        "qid": "Q312659"
+      },
+      {
+        "name": "Roy Makaay",
+        "wikipediaTitle": "Roy Makaay",
+        "qid": "Q152725"
+      },
+      {
+        "name": "Michael Reiziger",
+        "wikipediaTitle": "Michael Reiziger",
+        "qid": "Q34658"
+      },
+      {
+        "name": "John Heitinga",
+        "wikipediaTitle": "John Heitinga",
+        "qid": "Q946457"
+      },
+      {
+        "name": "Gregory van der Wiel",
+        "wikipediaTitle": "Gregory van der Wiel",
+        "qid": "Q201367"
+      },
+      {
+        "name": "Paulo Sousa",
+        "wikipediaTitle": "Paulo Sousa",
+        "qid": "Q314440"
+      },
+      {
+        "name": "Fernando Couto",
+        "wikipediaTitle": "Fernando Couto",
+        "qid": "Q313468"
+      },
+      {
+        "name": "Vítor Baía",
+        "wikipediaTitle": "Vítor Baía",
+        "qid": "Q295887"
+      },
+      {
+        "name": "Paulo Ferreira",
+        "wikipediaTitle": "Paulo Ferreira",
+        "qid": "Q184614"
+      },
+      {
+        "name": "Bruno Alves",
+        "wikipediaTitle": "Bruno Alves",
+        "qid": "Q193000"
+      },
+      {
+        "name": "José Fonte",
+        "wikipediaTitle": "José Fonte",
+        "qid": "Q2736254"
+      },
+      {
+        "name": "Nélson Semedo",
+        "wikipediaTitle": "Nélson Semedo",
+        "qid": "Q16235823"
+      },
+      {
+        "name": "Miguel Veloso",
+        "wikipediaTitle": "Miguel Veloso",
+        "qid": "Q244363"
+      },
+      {
+        "name": "Raul Meireles",
+        "wikipediaTitle": "Raul Meireles",
+        "qid": "Q175296"
+      },
+      {
+        "name": "William Carvalho",
+        "wikipediaTitle": "William Carvalho",
+        "qid": "Q304416"
+      },
+      {
+        "name": "João Mário",
+        "wikipediaTitle": "João Mário (footballer, born January 1993)",
+        "qid": "Q6298271"
+      },
+      {
+        "name": "Renato Sanches",
+        "wikipediaTitle": "Renato Sanches",
+        "qid": "Q18394009"
+      },
+      {
+        "name": "André Silva",
+        "wikipediaTitle": "André Silva (footballer, born 1995)",
+        "qid": "Q15113616"
+      },
+      {
+        "name": "Danny",
+        "wikipediaTitle": "Danny (footballer)",
+        "qid": "Q310817"
+      },
+      {
+        "name": "Pauleta",
+        "wikipediaTitle": "Pauleta",
+        "qid": "Q218165"
+      },
+      {
+        "name": "Nuno Gomes",
+        "wikipediaTitle": "Nuno Gomes",
+        "qid": "Q193568"
+      },
+      {
+        "name": "João Pinto",
+        "wikipediaTitle": "João Vieira Pinto"
+      },
+      {
+        "name": "Darijo Srna",
+        "wikipediaTitle": "Darijo Srna",
+        "qid": "Q184269"
+      },
+      {
+        "name": "Robert Prosinečki",
+        "wikipediaTitle": "Robert Prosinečki",
+        "qid": "Q298190"
+      },
+      {
+        "name": "Alen Bokšić",
+        "wikipediaTitle": "Alen Bokšić",
+        "qid": "Q313518"
+      },
+      {
+        "name": "Jan Koller",
+        "wikipediaTitle": "Jan Koller",
+        "qid": "Q152340"
+      },
+      {
+        "name": "Milan Baroš",
+        "wikipediaTitle": "Milan Baroš",
+        "qid": "Q180581"
+      },
+      {
+        "name": "Karel Poborský",
+        "wikipediaTitle": "Karel Poborský",
+        "qid": "Q224033"
+      },
+      {
+        "name": "Vladimír Šmicer",
+        "wikipediaTitle": "Vladimír Šmicer",
+        "qid": "Q311342"
+      },
+      {
+        "name": "Dan Petrescu",
+        "wikipediaTitle": "Dan Petrescu",
+        "qid": "Q1159141"
+      },
+      {
+        "name": "Tomas Brolin",
+        "wikipediaTitle": "Tomas Brolin",
+        "qid": "Q361435"
+      },
+      {
+        "name": "Simon Kjær",
+        "wikipediaTitle": "Simon Kjær",
+        "qid": "Q208638"
+      },
+      {
+        "name": "Daniel Agger",
+        "wikipediaTitle": "Daniel Agger",
+        "qid": "Q184205"
+      },
+      {
+        "name": "John Arne Riise",
+        "wikipediaTitle": "John Arne Riise",
+        "qid": "Q189827"
+      },
+      {
+        "name": "John Carew",
+        "wikipediaTitle": "John Carew",
+        "qid": "Q192986"
+      },
+      {
+        "name": "Gary McAllister",
+        "wikipediaTitle": "Gary McAllister",
+        "qid": "Q353678"
+      },
+      {
+        "name": "Gary Speed",
+        "wikipediaTitle": "Gary Speed",
+        "qid": "Q202153"
+      },
+      {
+        "name": "Damien Duff",
+        "wikipediaTitle": "Damien Duff",
+        "qid": "Q192971"
+      },
+      {
+        "name": "Shay Given",
+        "wikipediaTitle": "Shay Given",
+        "qid": "Q215812"
+      },
+      {
+        "name": "Marouane Fellaini",
+        "wikipediaTitle": "Marouane Fellaini",
+        "qid": "Q275169"
+      },
+      {
+        "name": "Thomas Vermaelen",
+        "wikipediaTitle": "Thomas Vermaelen",
+        "qid": "Q184177"
+      },
+      {
+        "name": "Hakan Şükür",
+        "wikipediaTitle": "Hakan Şükür",
+        "qid": "Q192974"
+      },
+      {
+        "name": "Emre Belözoğlu",
+        "wikipediaTitle": "Emre Belözoğlu",
+        "qid": "Q202569"
+      },
+      {
+        "name": "Hamit Altıntop",
+        "wikipediaTitle": "Hamit Altıntop",
+        "qid": "Q44118"
+      },
+      {
+        "name": "Nihat Kahveci",
+        "wikipediaTitle": "Nihat Kahveci",
+        "qid": "Q284359"
+      },
+      {
+        "name": "Tugay Kerimoğlu",
+        "wikipediaTitle": "Tugay Kerimoğlu",
+        "qid": "Q347045"
+      },
+      {
+        "name": "Giorgos Karagounis",
+        "wikipediaTitle": "Giorgos Karagounis",
+        "qid": "Q188983"
+      },
+      {
+        "name": "Rubén Sosa",
+        "wikipediaTitle": "Rubén Sosa",
+        "qid": "Q463979"
+      },
+      {
+        "name": "Fernando Muslera",
+        "wikipediaTitle": "Fernando Muslera",
+        "qid": "Q203749"
+      },
+      {
+        "name": "David Pizarro",
+        "wikipediaTitle": "David Pizarro",
+        "qid": "Q70567"
+      },
+      {
+        "name": "Andrés Guardado",
+        "wikipediaTitle": "Andrés Guardado",
+        "qid": "Q19364"
+      },
+      {
+        "name": "Giovani dos Santos",
+        "wikipediaTitle": "Giovani dos Santos",
+        "qid": "Q562337"
+      },
+      {
+        "name": "Carlos Vela",
+        "wikipediaTitle": "Carlos Vela",
+        "qid": "Q47950"
+      },
+      {
+        "name": "Brad Friedel",
+        "wikipediaTitle": "Brad Friedel",
+        "qid": "Q241378"
+      },
+      {
+        "name": "Weston McKennie",
+        "wikipediaTitle": "Weston McKennie",
+        "qid": "Q29998966"
+      },
+      {
+        "name": "Salomon Kalou",
+        "wikipediaTitle": "Salomon Kalou",
+        "qid": "Q180462"
+      },
+      {
+        "name": "Sulley Muntari",
+        "wikipediaTitle": "Sulley Muntari",
+        "qid": "Q193768"
+      },
+      {
+        "name": "Asamoah Gyan",
+        "wikipediaTitle": "Asamoah Gyan",
+        "qid": "Q222746"
+      },
+      {
+        "name": "Obafemi Martins",
+        "wikipediaTitle": "Obafemi Martins",
+        "qid": "Q207548"
+      },
+      {
+        "name": "Yakubu",
+        "wikipediaTitle": "Yakubu (footballer)",
+        "qid": "Q202410"
+      },
+      {
+        "name": "John Obi Mikel",
+        "wikipediaTitle": "Mikel John Obi",
+        "qid": "Q166984"
+      },
+      {
+        "name": "Victor Moses",
+        "wikipediaTitle": "Victor Moses",
+        "qid": "Q295637"
+      },
+      {
+        "name": "Alex Song",
+        "wikipediaTitle": "Alex Song",
+        "qid": "Q189012"
+      },
+      {
+        "name": "Geremi",
+        "wikipediaTitle": "Geremi",
+        "qid": "Q204230"
+      },
+      {
+        "name": "Frédéric Kanouté",
+        "wikipediaTitle": "Frédéric Kanouté",
+        "qid": "Q218394"
+      },
+      {
+        "name": "Mahamadou Diarra",
+        "wikipediaTitle": "Mahamadou Diarra",
+        "qid": "Q219768"
+      },
+      {
+        "name": "Seydou Keita",
+        "wikipediaTitle": "Seydou Keita",
+        "qid": "Q191080"
+      },
+      {
+        "name": "El Hadji Diouf",
+        "wikipediaTitle": "El Hadji Diouf",
+        "qid": "Q988626"
+      },
+      {
+        "name": "Papiss Cissé",
+        "wikipediaTitle": "Papiss Cissé",
+        "qid": "Q309628"
+      },
+      {
+        "name": "Demba Ba",
+        "wikipediaTitle": "Demba Ba",
+        "qid": "Q296341"
+      },
+      {
+        "name": "Medhi Benatia",
+        "wikipediaTitle": "Medhi Benatia",
+        "qid": "Q462779"
+      },
+      {
+        "name": "Youssef En-Nesyri",
+        "wikipediaTitle": "Youssef En-Nesyri",
+        "qid": "Q26262219"
+      },
+      {
+        "name": "Shunsuke Nakamura",
+        "wikipediaTitle": "Shunsuke Nakamura",
+        "qid": "Q191138"
+      },
+      {
+        "name": "Takumi Minamino",
+        "wikipediaTitle": "Takumi Minamino",
+        "qid": "Q776878"
+      },
+      {
+        "name": "Hwang Hee-chan",
+        "wikipediaTitle": "Hwang Hee-chan",
+        "qid": "Q18551518"
+      },
+      {
+        "name": "Yuto Nagatomo",
+        "wikipediaTitle": "Yūto Nagatomo",
+        "qid": "Q281734"
+      },
+      {
+        "name": "Mark Schwarzer",
+        "wikipediaTitle": "Mark Schwarzer",
+        "qid": "Q159057"
+      },
+      {
+        "name": "Mark Bresciano",
+        "wikipediaTitle": "Mark Bresciano",
+        "qid": "Q312510"
+      },
+      {
+        "name": "Antonio Valencia",
+        "wikipediaTitle": "Antonio Valencia",
+        "qid": "Q174486"
+      },
+      {
+        "name": "Jan Vertonghen",
+        "wikipediaTitle": "Jan Vertonghen",
+        "qid": "Q313170"
+      },
+      {
+        "name": "Toby Alderweireld",
+        "wikipediaTitle": "Toby Alderweireld",
+        "qid": "Q128840"
+      },
+      {
+        "name": "Mousa Dembélé",
+        "wikipediaTitle": "Mousa Dembélé (Belgian footballer)",
+        "qid": "Q59194"
+      },
+      {
+        "name": "Moussa Dembélé",
+        "wikipediaTitle": "Moussa Dembélé (French footballer)",
+        "qid": "Q15358470"
+      },
+      {
+        "name": "Christian Benteke",
+        "wikipediaTitle": "Christian Benteke",
+        "qid": "Q60326"
+      },
+      {
+        "name": "Yannick Carrasco",
+        "wikipediaTitle": "Yannick Carrasco",
+        "qid": "Q4284482"
+      },
+      {
+        "name": "Axel Witsel",
+        "wikipediaTitle": "Axel Witsel",
+        "qid": "Q151838"
+      },
+      {
+        "name": "Youri Tielemans",
+        "wikipediaTitle": "Youri Tielemans",
+        "qid": "Q14327453"
+      },
+      {
+        "name": "Thomas Meunier",
+        "wikipediaTitle": "Thomas Meunier",
+        "qid": "Q2036160"
+      },
+      {
+        "name": "Timothy Castagne",
+        "wikipediaTitle": "Timothy Castagne",
+        "qid": "Q18041089"
+      },
+      {
+        "name": "Simon Mignolet",
+        "wikipediaTitle": "Simon Mignolet",
+        "qid": "Q125460"
+      },
+      {
+        "name": "Leandro Trossard",
+        "wikipediaTitle": "Leandro Trossard",
+        "qid": "Q6509762"
+      },
+      {
+        "name": "Jérémy Doku",
+        "wikipediaTitle": "Jérémy Doku",
+        "qid": "Q59209505"
+      },
+      {
+        "name": "Loïs Openda",
+        "wikipediaTitle": "Loïs Openda",
+        "qid": "Q56183407"
+      },
+      {
+        "name": "Charles De Ketelaere",
+        "wikipediaTitle": "Charles De Ketelaere",
+        "qid": "Q68607008"
+      },
+      {
+        "name": "Daniel Van Buyten",
+        "wikipediaTitle": "Daniel Van Buyten",
+        "qid": "Q44309"
+      },
+      {
+        "name": "Marouane Chamakh",
+        "wikipediaTitle": "Marouane Chamakh",
+        "qid": "Q42010"
+      },
+      {
+        "name": "Sofyan Amrabat",
+        "wikipediaTitle": "Sofyan Amrabat",
+        "qid": "Q18428483"
+      },
+      {
+        "name": "Adel Taarabt",
+        "wikipediaTitle": "Adel Taarabt",
+        "qid": "Q350616"
+      },
+      {
+        "name": "Noussair Mazraoui",
+        "wikipediaTitle": "Noussair Mazraoui",
+        "qid": "Q26266244"
+      },
+      {
+        "name": "Nayef Aguerd",
+        "wikipediaTitle": "Nayef Aguerd",
+        "qid": "Q28872567"
+      },
+      {
+        "name": "Romain Saïss",
+        "wikipediaTitle": "Romain Saïss",
+        "qid": "Q3440768"
+      },
+      {
+        "name": "Yacine Brahimi",
+        "wikipediaTitle": "Yacine Brahimi",
+        "qid": "Q767469"
+      },
+      {
+        "name": "Sofiane Feghouli",
+        "wikipediaTitle": "Sofiane Feghouli",
+        "qid": "Q334890"
+      },
+      {
+        "name": "Ismaël Bennacer",
+        "wikipediaTitle": "Ismaël Bennacer",
+        "qid": "Q20740627"
+      },
+      {
+        "name": "Ramy Bensebaini",
+        "wikipediaTitle": "Ramy Bensebaini",
+        "qid": "Q17484446"
+      },
+      {
+        "name": "Saïd Benrahma",
+        "wikipediaTitle": "Saïd Benrahma",
+        "qid": "Q15082662"
+      },
+      {
+        "name": "Mido",
+        "wikipediaTitle": "Mido (footballer)",
+        "qid": "Q294387"
+      },
+      {
+        "name": "Ahmed Elmohamady",
+        "wikipediaTitle": "Ahmed Elmohamady",
+        "qid": "Q456647"
+      },
+      {
+        "name": "Steven Pienaar",
+        "wikipediaTitle": "Steven Pienaar",
+        "qid": "Q193488"
+      },
+      {
+        "name": "Benni McCarthy",
+        "wikipediaTitle": "Benni McCarthy",
+        "qid": "Q214233"
+      },
+      {
+        "name": "Lucas Radebe",
+        "wikipediaTitle": "Lucas Radebe",
+        "qid": "Q349473"
+      },
+      {
+        "name": "Didier Zokora",
+        "wikipediaTitle": "Didier Zokora",
+        "qid": "Q207397"
+      },
+      {
+        "name": "Emmanuel Eboué",
+        "wikipediaTitle": "Emmanuel Eboué",
+        "qid": "Q192856"
+      },
+      {
+        "name": "Gervinho",
+        "wikipediaTitle": "Gervinho",
+        "qid": "Q208025"
+      },
+      {
+        "name": "Sébastien Haller",
+        "wikipediaTitle": "Sébastien Haller",
+        "qid": "Q7665927"
+      },
+      {
+        "name": "Franck Kessié",
+        "wikipediaTitle": "Franck Kessié",
+        "qid": "Q18044401"
+      },
+      {
+        "name": "Cheick Tioté",
+        "wikipediaTitle": "Cheick Tioté",
+        "qid": "Q310668"
+      },
+      {
+        "name": "Cheick Doukouré",
+        "wikipediaTitle": "Cheick Doukouré",
+        "qid": "Q5089627"
+      },
+      {
+        "name": "Ibrahima Sangaré",
+        "wikipediaTitle": "Ibrahima Sangaré"
+      },
+      {
+        "name": "Willy Boly",
+        "wikipediaTitle": "Willy Boly",
+        "qid": "Q570983"
+      },
+      {
+        "name": "Eric Bailly",
+        "wikipediaTitle": "Eric Bailly",
+        "qid": "Q18637352"
+      },
+      {
+        "name": "Serge Aurier",
+        "wikipediaTitle": "Serge Aurier",
+        "qid": "Q60605"
+      },
+      {
+        "name": "Amad Diallo",
+        "wikipediaTitle": "Amad Diallo",
+        "qid": "Q72603655"
+      },
+      {
+        "name": "Nicolas Pépé",
+        "wikipediaTitle": "Nicolas Pépé",
+        "qid": "Q20641306"
+      },
+      {
+        "name": "Seko Fofana",
+        "wikipediaTitle": "Seko Fofana",
+        "qid": "Q18635274"
+      },
+      {
+        "name": "Wilfried Bony",
+        "wikipediaTitle": "Wilfried Bony",
+        "qid": "Q370339"
+      },
+      {
+        "name": "Emmanuel Adebayor",
+        "wikipediaTitle": "Emmanuel Adebayor",
+        "qid": "Q386876"
+      },
+      {
+        "name": "Yannick Bolasie",
+        "wikipediaTitle": "Yannick Bolasie",
+        "qid": "Q4022527"
+      },
+      {
+        "name": "Chancel Mbemba",
+        "wikipediaTitle": "Chancel Mbemba",
+        "qid": "Q3196721"
+      },
+      {
+        "name": "Cédric Bakambu",
+        "wikipediaTitle": "Cédric Bakambu",
+        "qid": "Q932982"
+      },
+      {
+        "name": "André Ayew",
+        "wikipediaTitle": "André Ayew",
+        "qid": "Q516921"
+      },
+      {
+        "name": "Jordan Ayew",
+        "wikipediaTitle": "Jordan Ayew",
+        "qid": "Q367861"
+      },
+      {
+        "name": "Kevin-Prince Boateng",
+        "wikipediaTitle": "Kevin-Prince Boateng",
+        "qid": "Q151034"
+      },
+      {
+        "name": "Kwadwo Asamoah",
+        "wikipediaTitle": "Kwadwo Asamoah",
+        "qid": "Q298466"
+      },
+      {
+        "name": "Thomas Partey",
+        "wikipediaTitle": "Thomas Partey",
+        "qid": "Q15963873"
+      },
+      {
+        "name": "Mohammed Kudus",
+        "wikipediaTitle": "Mohammed Kudus",
+        "qid": "Q56877051"
+      },
+      {
+        "name": "Samuel Kuffour",
+        "wikipediaTitle": "Samuel Kuffour",
+        "qid": "Q951342"
+      },
+      {
+        "name": "Alex Iwobi",
+        "wikipediaTitle": "Alex Iwobi",
+        "qid": "Q21091691"
+      },
+      {
+        "name": "Kelechi Iheanacho",
+        "wikipediaTitle": "Kelechi Iheanacho",
+        "qid": "Q15506789"
+      },
+      {
+        "name": "Wilfred Ndidi",
+        "wikipediaTitle": "Wilfred Ndidi",
+        "qid": "Q19587938"
+      },
+      {
+        "name": "Peter Odemwingie",
+        "wikipediaTitle": "Peter Odemwingie",
+        "qid": "Q311329"
+      },
+      {
+        "name": "Odion Ighalo",
+        "wikipediaTitle": "Odion Ighalo",
+        "qid": "Q928969"
+      },
+      {
+        "name": "Shola Ameobi",
+        "wikipediaTitle": "Shola Ameobi",
+        "qid": "Q313085"
+      },
+      {
+        "name": "Joseph Yobo",
+        "wikipediaTitle": "Joseph Yobo",
+        "qid": "Q147896"
+      },
+      {
+        "name": "Taribo West",
+        "wikipediaTitle": "Taribo West",
+        "qid": "Q449434"
+      },
+      {
+        "name": "Sunday Oliseh",
+        "wikipediaTitle": "Sunday Oliseh",
+        "qid": "Q434750"
+      },
+      {
+        "name": "Finidi George",
+        "wikipediaTitle": "Finidi George",
+        "qid": "Q379349"
+      },
+      {
+        "name": "Celestine Babayaro",
+        "wikipediaTitle": "Celestine Babayaro",
+        "qid": "Q312354"
+      },
+      {
+        "name": "Samuel Chukwueze",
+        "wikipediaTitle": "Samuel Chukwueze",
+        "qid": "Q57017297"
+      },
+      {
+        "name": "Taiwo Awoniyi",
+        "wikipediaTitle": "Taiwo Awoniyi",
+        "qid": "Q20932574"
+      },
+      {
+        "name": "Calvin Bassey",
+        "wikipediaTitle": "Calvin Bassey",
+        "qid": "Q97059010"
+      },
+      {
+        "name": "Ola Aina",
+        "wikipediaTitle": "Ola Aina",
+        "qid": "Q20730338"
+      },
+      {
+        "name": "Ismaïla Sarr",
+        "wikipediaTitle": "Ismaïla Sarr",
+        "qid": "Q26924482"
+      },
+      {
+        "name": "Boulaye Dia",
+        "wikipediaTitle": "Boulaye Dia",
+        "qid": "Q57603663"
+      },
+      {
+        "name": "Iliman Ndiaye",
+        "wikipediaTitle": "Iliman Ndiaye",
+        "qid": "Q105956269"
+      },
+      {
+        "name": "Idrissa Gueye",
+        "wikipediaTitle": "Idrissa Gueye",
+        "qid": "Q46679"
+      },
+      {
+        "name": "Cheikhou Kouyaté",
+        "wikipediaTitle": "Cheikhou Kouyaté",
+        "qid": "Q587620"
+      },
+      {
+        "name": "Pape Matar Sarr",
+        "wikipediaTitle": "Pape Matar Sarr",
+        "qid": "Q104877690"
+      },
+      {
+        "name": "Mohamed Diamé",
+        "wikipediaTitle": "Mohamed Diamé",
+        "qid": "Q380128"
+      },
+      {
+        "name": "Papa Bouba Diop",
+        "wikipediaTitle": "Papa Bouba Diop",
+        "qid": "Q313753"
+      },
+      {
+        "name": "Kalidou Koulibaly",
+        "wikipediaTitle": "Kalidou Koulibaly",
+        "qid": "Q3192187"
+      },
+      {
+        "name": "Édouard Mendy",
+        "wikipediaTitle": "Édouard Mendy",
+        "qid": "Q27736107"
+      },
+      {
+        "name": "André Onana",
+        "wikipediaTitle": "André Onana",
+        "qid": "Q19116103"
+      },
+      {
+        "name": "Carlos Kameni",
+        "wikipediaTitle": "Carlos Kameni",
+        "qid": "Q213106"
+      },
+      {
+        "name": "Stéphane Mbia",
+        "wikipediaTitle": "Stéphane Mbia",
+        "qid": "Q312928"
+      },
+      {
+        "name": "Joel Matip",
+        "wikipediaTitle": "Joël Matip",
+        "qid": "Q57567"
+      },
+      {
+        "name": "Nicolas Nkoulou",
+        "wikipediaTitle": "Nicolas Nkoulou",
+        "qid": "Q313155"
+      },
+      {
+        "name": "Lauren",
+        "wikipediaTitle": "Lauren Etame Mayer"
+      },
+      {
+        "name": "Vincent Aboubakar",
+        "wikipediaTitle": "Vincent Aboubakar",
+        "qid": "Q116743"
+      },
+      {
+        "name": "André-Frank Zambo Anguissa",
+        "wikipediaTitle": "Frank Anguissa",
+        "qid": "Q21039587"
+      },
+      {
+        "name": "Mario Yepes",
+        "wikipediaTitle": "Mario Yepes",
+        "qid": "Q309778"
+      },
+      {
+        "name": "Cristián Zapata",
+        "wikipediaTitle": "Cristián Zapata",
+        "qid": "Q316762"
+      },
+      {
+        "name": "Davinson Sánchez",
+        "wikipediaTitle": "Davinson Sánchez",
+        "qid": "Q20737387"
+      },
+      {
+        "name": "Yerry Mina",
+        "wikipediaTitle": "Yerry Mina",
+        "qid": "Q16648816"
+      },
+      {
+        "name": "Luis Muriel",
+        "wikipediaTitle": "Luis Muriel",
+        "qid": "Q1032597"
+      },
+      {
+        "name": "Duván Zapata",
+        "wikipediaTitle": "Duván Zapata",
+        "qid": "Q577481"
+      },
+      {
+        "name": "Carlos Bacca",
+        "wikipediaTitle": "Carlos Bacca",
+        "qid": "Q74681"
+      },
+      {
+        "name": "Jackson Martínez",
+        "wikipediaTitle": "Jackson Martínez",
+        "qid": "Q356142"
+      },
+      {
+        "name": "Juan Fernando Quintero",
+        "wikipediaTitle": "Juan Fernando Quintero",
+        "qid": "Q2092409"
+      },
+      {
+        "name": "Fredy Guarín",
+        "wikipediaTitle": "Fredy Guarín",
+        "qid": "Q317532"
+      },
+      {
+        "name": "Juan Camilo Zúñiga",
+        "wikipediaTitle": "Juan Camilo Zúñiga",
+        "qid": "Q456797"
+      },
+      {
+        "name": "Santiago Arias",
+        "wikipediaTitle": "Santiago Arias",
+        "qid": "Q2502118"
+      },
+      {
+        "name": "Jefferson Lerma",
+        "wikipediaTitle": "Jefferson Lerma",
+        "qid": "Q16300824"
+      },
+      {
+        "name": "Jhon Durán",
+        "wikipediaTitle": "Jhon Durán",
+        "qid": "Q64748320"
+      },
+      {
+        "name": "Rafael Santos Borré",
+        "wikipediaTitle": "Rafael Santos Borré",
+        "qid": "Q18719633"
+      },
+      {
+        "name": "Daniel Muñoz",
+        "wikipediaTitle": "Daniel Muñoz (footballer)",
+        "qid": "Q56703599"
+      },
+      {
+        "name": "Juan Pablo Ángel",
+        "wikipediaTitle": "Juan Pablo Ángel",
+        "qid": "Q310620"
+      },
+      {
+        "name": "Iván Córdoba",
+        "wikipediaTitle": "Iván Córdoba",
+        "qid": "Q231348"
+      },
+      {
+        "name": "Faryd Mondragón",
+        "wikipediaTitle": "Faryd Mondragón",
+        "qid": "Q352215"
+      },
+      {
+        "name": "David Ospina",
+        "wikipediaTitle": "David Ospina",
+        "qid": "Q436987"
+      },
+      {
+        "name": "René Higuita",
+        "wikipediaTitle": "René Higuita",
+        "qid": "Q237494"
+      },
+      {
+        "name": "Luis Amaranto Perea",
+        "wikipediaTitle": "Luis Amaranto Perea",
+        "qid": "Q316631"
+      },
+      {
+        "name": "Héctor Herrera",
+        "wikipediaTitle": "Héctor Herrera",
+        "qid": "Q2297174"
+      },
+      {
+        "name": "Héctor Moreno",
+        "wikipediaTitle": "Héctor Moreno",
+        "qid": "Q313158"
+      },
+      {
+        "name": "Carlos Salcido",
+        "wikipediaTitle": "Carlos Salcido",
+        "qid": "Q208689"
+      },
+      {
+        "name": "Francisco Javier Rodríguez",
+        "wikipediaTitle": "Francisco Javier Rodríguez",
+        "qid": "Q215469"
+      },
+      {
+        "name": "Pável Pardo",
+        "wikipediaTitle": "Pável Pardo",
+        "qid": "Q316222"
+      },
+      {
+        "name": "Ricardo Osorio",
+        "wikipediaTitle": "Ricardo Osorio",
+        "qid": "Q315665"
+      },
+      {
+        "name": "Cuauhtémoc Blanco",
+        "wikipediaTitle": "Cuauhtémoc Blanco",
+        "qid": "Q207644"
+      },
+      {
+        "name": "Jared Borgetti",
+        "wikipediaTitle": "Jared Borgetti",
+        "qid": "Q312334"
+      },
+      {
+        "name": "Guillermo Ochoa",
+        "wikipediaTitle": "Guillermo Ochoa",
+        "qid": "Q215522"
+      },
+      {
+        "name": "Oswaldo Sánchez",
+        "wikipediaTitle": "Oswaldo Sánchez",
+        "qid": "Q354327"
+      },
+      {
+        "name": "Hirving Lozano",
+        "wikipediaTitle": "Hirving Lozano",
+        "qid": "Q17633812"
+      },
+      {
+        "name": "Jesús Manuel Corona",
+        "wikipediaTitle": "Jesús Manuel Corona",
+        "qid": "Q607790"
+      },
+      {
+        "name": "Edson Álvarez",
+        "wikipediaTitle": "Edson Álvarez",
+        "qid": "Q27859514"
+      },
+      {
+        "name": "Santiago Giménez",
+        "wikipediaTitle": "Santiago Giménez",
+        "qid": "Q33296979"
+      },
+      {
+        "name": "Sebastián Coates",
+        "wikipediaTitle": "Sebastián Coates",
+        "qid": "Q311941"
+      },
+      {
+        "name": "José María Giménez",
+        "wikipediaTitle": "José María Giménez",
+        "qid": "Q13634114"
+      },
+      {
+        "name": "Stefan Savić",
+        "wikipediaTitle": "Stefan Savić",
+        "qid": "Q219884"
+      },
+      {
+        "name": "Rodrigo Bentancur",
+        "wikipediaTitle": "Rodrigo Bentancur",
+        "qid": "Q18817134"
+      },
+      {
+        "name": "Lucas Torreira",
+        "wikipediaTitle": "Lucas Torreira",
+        "qid": "Q16302330"
+      },
+      {
+        "name": "Manuel Ugarte",
+        "wikipediaTitle": "Manuel Ugarte (footballer)"
+      },
+      {
+        "name": "Matías Vecino",
+        "wikipediaTitle": "Matías Vecino",
+        "qid": "Q2053358"
+      },
+      {
+        "name": "Gastón Ramírez",
+        "wikipediaTitle": "Gastón Ramírez",
+        "qid": "Q437673"
+      },
+      {
+        "name": "Cristian Rodríguez",
+        "wikipediaTitle": "Cristian Rodríguez",
+        "qid": "Q314376"
+      },
+      {
+        "name": "Álvaro Pereira",
+        "wikipediaTitle": "Álvaro Pereira",
+        "qid": "Q214898"
+      },
+      {
+        "name": "Maxi Pereira",
+        "wikipediaTitle": "Maxi Pereira",
+        "qid": "Q214886"
+      },
+      {
+        "name": "Martín Cáceres",
+        "wikipediaTitle": "Martín Cáceres",
+        "qid": "Q194107"
+      },
+      {
+        "name": "Paolo Montero",
+        "wikipediaTitle": "Paolo Montero",
+        "qid": "Q342484"
+      },
+      {
+        "name": "Christian Stuani",
+        "wikipediaTitle": "Cristhian Stuani",
+        "qid": "Q2608851"
+      },
+      {
+        "name": "Darwin Núñez",
+        "wikipediaTitle": "Darwin Núñez",
+        "qid": "Q46372260"
+      },
+      {
+        "name": "Nahitan Nández",
+        "wikipediaTitle": "Nahitan Nández",
+        "qid": "Q17308148"
+      },
+      {
+        "name": "Luis Advíncula",
+        "wikipediaTitle": "Luis Advíncula",
+        "qid": "Q2655086"
+      },
+      {
+        "name": "Jefferson Farfán",
+        "wikipediaTitle": "Jefferson Farfán",
+        "qid": "Q295311"
+      },
+      {
+        "name": "Claudio Pizarro",
+        "wikipediaTitle": "Claudio Pizarro",
+        "qid": "Q109397"
+      },
+      {
+        "name": "Paolo Guerrero",
+        "wikipediaTitle": "Paolo Guerrero",
+        "qid": "Q156802"
+      },
+      {
+        "name": "Nolberto Solano",
+        "wikipediaTitle": "Nolberto Solano",
+        "qid": "Q378005"
+      },
+      {
+        "name": "Juan Manuel Vargas",
+        "wikipediaTitle": "Juan Manuel Vargas",
+        "qid": "Q311391"
+      },
+      {
+        "name": "Salomón Rondón",
+        "wikipediaTitle": "Salomón Rondón",
+        "qid": "Q357613"
+      },
+      {
+        "name": "Juan Arango",
+        "wikipediaTitle": "Juan Arango",
+        "qid": "Q313143"
+      },
+      {
+        "name": "Tomás Rincón",
+        "wikipediaTitle": "Tomás Rincón",
+        "qid": "Q210279"
+      },
+      {
+        "name": "Yangel Herrera",
+        "wikipediaTitle": "Yangel Herrera",
+        "qid": "Q20994432"
+      },
+      {
+        "name": "Enner Valencia",
+        "wikipediaTitle": "Enner Valencia",
+        "qid": "Q2843080"
+      },
+      {
+        "name": "Moisés Caicedo",
+        "wikipediaTitle": "Moisés Caicedo",
+        "qid": "Q87715532"
+      },
+      {
+        "name": "Pervis Estupiñán",
+        "wikipediaTitle": "Pervis Estupiñán",
+        "qid": "Q20994068"
+      },
+      {
+        "name": "Piero Hincapié",
+        "wikipediaTitle": "Piero Hincapié",
+        "qid": "Q101053044"
+      },
+      {
+        "name": "Willian Pacho",
+        "wikipediaTitle": "Willian Pacho",
+        "qid": "Q87767569"
+      },
+      {
+        "name": "Roque Santa Cruz",
+        "wikipediaTitle": "Roque Santa Cruz",
+        "qid": "Q152492"
+      },
+      {
+        "name": "Óscar Cardozo",
+        "wikipediaTitle": "Óscar Cardozo",
+        "qid": "Q213437"
+      },
+      {
+        "name": "Nelson Haedo Valdez",
+        "wikipediaTitle": "Nelson Valdez",
+        "qid": "Q157584"
+      },
+      {
+        "name": "Salvador Cabañas",
+        "wikipediaTitle": "Salvador Cabañas",
+        "qid": "Q343080"
+      },
+      {
+        "name": "José Luis Chilavert",
+        "wikipediaTitle": "José Luis Chilavert",
+        "qid": "Q216312"
+      },
+      {
+        "name": "Miguel Almirón",
+        "wikipediaTitle": "Miguel Almirón",
+        "qid": "Q16145667"
+      },
+      {
+        "name": "Julio Enciso",
+        "wikipediaTitle": "Julio Enciso (footballer, born 2004)"
+      },
+      {
+        "name": "Charles Aránguiz",
+        "wikipediaTitle": "Charles Aránguiz",
+        "qid": "Q797945"
+      },
+      {
+        "name": "Gary Medel",
+        "wikipediaTitle": "Gary Medel",
+        "qid": "Q329524"
+      },
+      {
+        "name": "Mauricio Isla",
+        "wikipediaTitle": "Mauricio Isla",
+        "qid": "Q296222"
+      },
+      {
+        "name": "Eduardo Vargas",
+        "wikipediaTitle": "Eduardo Vargas",
+        "qid": "Q2268949"
+      },
+      {
+        "name": "Matías Fernández",
+        "wikipediaTitle": "Matías Fernández (footballer, born 1986)"
+      },
+      {
+        "name": "Jorge Valdivia",
+        "wikipediaTitle": "Jorge Valdivia",
+        "qid": "Q360782"
+      },
+      {
+        "name": "Erick Pulgar",
+        "wikipediaTitle": "Erick Pulgar",
+        "qid": "Q16911636"
+      },
+      {
+        "name": "James Milner",
+        "wikipediaTitle": "James Milner"
+      },
+      {
+        "name": "Gareth Barry",
+        "wikipediaTitle": "Gareth Barry"
+      },
+      {
+        "name": "James McArthur",
+        "wikipediaTitle": "James McArthur"
+      },
+      {
+        "name": "James McCarthy",
+        "wikipediaTitle": "James McCarthy"
+      },
+      {
+        "name": "Danny Ings",
+        "wikipediaTitle": "Danny Ings"
+      },
+      {
+        "name": "Jay Rodriguez",
+        "wikipediaTitle": "Jay Rodriguez"
+      },
+      {
+        "name": "Chris Wood",
+        "wikipediaTitle": "Chris Wood (footballer, born 1991)"
+      },
+      {
+        "name": "Ben Mee",
+        "wikipediaTitle": "Ben Mee"
+      },
+      {
+        "name": "James Tarkowski",
+        "wikipediaTitle": "James Tarkowski"
+      },
+      {
+        "name": "Phil Jagielka",
+        "wikipediaTitle": "Phil Jagielka"
+      },
+      {
+        "name": "Leighton Baines",
+        "wikipediaTitle": "Leighton Baines"
+      },
+      {
+        "name": "Séamus Coleman",
+        "wikipediaTitle": "Séamus Coleman"
+      },
+      {
+        "name": "Joleon Lescott",
+        "wikipediaTitle": "Joleon Lescott"
+      },
+      {
+        "name": "Phil Jones",
+        "wikipediaTitle": "Phil Jones (footballer, born 1992)"
+      },
+      {
+        "name": "Chris Smalling",
+        "wikipediaTitle": "Chris Smalling"
+      },
+      {
+        "name": "Jonny Evans",
+        "wikipediaTitle": "Jonny Evans"
+      },
+      {
+        "name": "Wes Brown",
+        "wikipediaTitle": "Wes Brown"
+      },
+      {
+        "name": "John O'Shea",
+        "wikipediaTitle": "John O'Shea"
+      },
+      {
+        "name": "Mikaël Silvestre",
+        "wikipediaTitle": "Mikaël Silvestre"
+      },
+      {
+        "name": "Darren Fletcher",
+        "wikipediaTitle": "Darren Fletcher"
+      },
+      {
+        "name": "Anderson",
+        "wikipediaTitle": "Anderson (footballer, born 1988)"
+      },
+      {
+        "name": "Nicky Butt",
+        "wikipediaTitle": "Nicky Butt"
+      },
+      {
+        "name": "Rafael",
+        "wikipediaTitle": "Rafael (footballer, born 1990)"
+      },
+      {
+        "name": "Fábio",
+        "wikipediaTitle": "Fábio (footballer, born 1990)"
+      },
+      {
+        "name": "Andreas Pereira",
+        "wikipediaTitle": "Andreas Pereira"
+      },
+      {
+        "name": "Scott McTominay",
+        "wikipediaTitle": "Scott McTominay"
+      },
+      {
+        "name": "Fred",
+        "wikipediaTitle": "Fred (footballer, born 1993)"
+      },
+      {
+        "name": "Antony",
+        "wikipediaTitle": "Antony (footballer, born 2000)"
+      },
+      {
+        "name": "Aaron Wan-Bissaka",
+        "wikipediaTitle": "Aaron Wan-Bissaka"
+      },
+      {
+        "name": "Diogo Dalot",
+        "wikipediaTitle": "Diogo Dalot"
+      },
+      {
+        "name": "Victor Lindelöf",
+        "wikipediaTitle": "Victor Lindelöf"
+      },
+      {
+        "name": "Donny van de Beek",
+        "wikipediaTitle": "Donny van de Beek"
+      },
+      {
+        "name": "Alexander Hleb",
+        "wikipediaTitle": "Alexander Hleb"
+      },
+      {
+        "name": "Andrey Arshavin",
+        "wikipediaTitle": "Andrey Arshavin"
+      },
+      {
+        "name": "Nicklas Bendtner",
+        "wikipediaTitle": "Nicklas Bendtner"
+      },
+      {
+        "name": "Mathieu Flamini",
+        "wikipediaTitle": "Mathieu Flamini"
+      },
+      {
+        "name": "Mikel Arteta",
+        "wikipediaTitle": "Mikel Arteta"
+      },
+      {
+        "name": "Abou Diaby",
+        "wikipediaTitle": "Abou Diaby"
+      },
+      {
+        "name": "Francis Coquelin",
+        "wikipediaTitle": "Francis Coquelin"
+      },
+      {
+        "name": "Héctor Bellerín",
+        "wikipediaTitle": "Héctor Bellerín"
+      },
+      {
+        "name": "Nacho Monreal",
+        "wikipediaTitle": "Nacho Monreal"
+      },
+      {
+        "name": "Stephan Lichtsteiner",
+        "wikipediaTitle": "Stephan Lichtsteiner"
+      },
+      {
+        "name": "Oleksandr Zinchenko",
+        "wikipediaTitle": "Oleksandr Zinchenko"
+      },
+      {
+        "name": "Takehiro Tomiyasu",
+        "wikipediaTitle": "Takehiro Tomiyasu"
+      },
+      {
+        "name": "Ben White",
+        "wikipediaTitle": "Ben White (footballer)"
+      },
+      {
+        "name": "Jurriën Timber",
+        "wikipediaTitle": "Jurriën Timber"
+      },
+      {
+        "name": "Lucas Leiva",
+        "wikipediaTitle": "Lucas Leiva"
+      },
+      {
+        "name": "Dirk Kuyt",
+        "wikipediaTitle": "Dirk Kuyt"
+      },
+      {
+        "name": "José Enrique",
+        "wikipediaTitle": "José Enrique (footballer)"
+      },
+      {
+        "name": "Alberto Moreno",
+        "wikipediaTitle": "Alberto Moreno"
+      },
+      {
+        "name": "Fábio Aurélio",
+        "wikipediaTitle": "Fábio Aurélio"
+      },
+      {
+        "name": "Steve Finnan",
+        "wikipediaTitle": "Steve Finnan"
+      },
+      {
+        "name": "Stéphane Henchoz",
+        "wikipediaTitle": "Stéphane Henchoz"
+      },
+      {
+        "name": "Markus Babbel",
+        "wikipediaTitle": "Markus Babbel"
+      },
+      {
+        "name": "Stewart Downing",
+        "wikipediaTitle": "Stewart Downing"
+      },
+      {
+        "name": "Harry Wilson",
+        "wikipediaTitle": "Harry Wilson (footballer, born 1997)"
+      },
+      {
+        "name": "Yossi Benayoun",
+        "wikipediaTitle": "Yossi Benayoun"
+      },
+      {
+        "name": "Daniel Sturridge",
+        "wikipediaTitle": "Daniel Sturridge"
+      },
+      {
+        "name": "Ryan Babel",
+        "wikipediaTitle": "Ryan Babel"
+      },
+      {
+        "name": "Aaron Lennon",
+        "wikipediaTitle": "Aaron Lennon"
+      },
+      {
+        "name": "Jermaine Jenas",
+        "wikipediaTitle": "Jermaine Jenas"
+      },
+      {
+        "name": "Michael Dawson",
+        "wikipediaTitle": "Michael Dawson (footballer)"
+      },
+      {
+        "name": "Younès Kaboul",
+        "wikipediaTitle": "Younès Kaboul"
+      },
+      {
+        "name": "Pascal Chimbonda",
+        "wikipediaTitle": "Pascal Chimbonda"
+      },
+      {
+        "name": "Vedran Ćorluka",
+        "wikipediaTitle": "Vedran Ćorluka"
+      },
+      {
+        "name": "Étienne Capoue",
+        "wikipediaTitle": "Étienne Capoue"
+      },
+      {
+        "name": "Gylfi Sigurðsson",
+        "wikipediaTitle": "Gylfi Sigurðsson"
+      },
+      {
+        "name": "Wilson Palacios",
+        "wikipediaTitle": "Wilson Palacios"
+      },
+      {
+        "name": "Eiður Guðjohnsen",
+        "wikipediaTitle": "Eiður Guðjohnsen"
+      },
+      {
+        "name": "Serhiy Rebrov",
+        "wikipediaTitle": "Serhiy Rebrov"
+      },
+      {
+        "name": "Hélder Postiga",
+        "wikipediaTitle": "Hélder Postiga"
+      },
+      {
+        "name": "Jesper Grønkjær",
+        "wikipediaTitle": "Jesper Grønkjær"
+      },
+      {
+        "name": "Dennis Wise",
+        "wikipediaTitle": "Dennis Wise"
+      },
+      {
+        "name": "Gus Poyet",
+        "wikipediaTitle": "Gus Poyet"
+      },
+      {
+        "name": "Graeme Le Saux",
+        "wikipediaTitle": "Graeme Le Saux"
+      },
+      {
+        "name": "Frank Leboeuf",
+        "wikipediaTitle": "Frank Leboeuf"
+      },
+      {
+        "name": "Ruben Loftus-Cheek",
+        "wikipediaTitle": "Ruben Loftus-Cheek"
+      },
+      {
+        "name": "Conor Gallagher",
+        "wikipediaTitle": "Conor Gallagher"
+      },
+      {
+        "name": "Trevoh Chalobah",
+        "wikipediaTitle": "Trevoh Chalobah"
+      },
+      {
+        "name": "Fikayo Tomori",
+        "wikipediaTitle": "Fikayo Tomori"
+      },
+      {
+        "name": "Kurt Zouma",
+        "wikipediaTitle": "Kurt Zouma"
+      },
+      {
+        "name": "Andreas Christensen",
+        "wikipediaTitle": "Andreas Christensen"
+      },
+      {
+        "name": "Emerson Palmieri",
+        "wikipediaTitle": "Emerson Palmieri"
+      },
+      {
+        "name": "Marcos Alonso",
+        "wikipediaTitle": "Marcos Alonso (footballer, born 1990)"
+      },
+      {
+        "name": "Robert Huth",
+        "wikipediaTitle": "Robert Huth"
+      },
+      {
+        "name": "Wes Morgan",
+        "wikipediaTitle": "Wes Morgan"
+      },
+      {
+        "name": "Harvey Barnes",
+        "wikipediaTitle": "Harvey Barnes"
+      },
+      {
+        "name": "Ricardo Pereira",
+        "wikipediaTitle": "Ricardo Pereira (footballer, born 1993)"
+      },
+      {
+        "name": "Çağlar Söyüncü",
+        "wikipediaTitle": "Çağlar Söyüncü"
+      },
+      {
+        "name": "Darren Bent",
+        "wikipediaTitle": "Darren Bent"
+      },
+      {
+        "name": "Gabriel Agbonlahor",
+        "wikipediaTitle": "Gabriel Agbonlahor"
+      },
+      {
+        "name": "Ashley Young",
+        "wikipediaTitle": "Ashley Young"
+      },
+      {
+        "name": "Stiliyan Petrov",
+        "wikipediaTitle": "Stiliyan Petrov"
+      },
+      {
+        "name": "Stan Collymore",
+        "wikipediaTitle": "Stan Collymore"
+      },
+      {
+        "name": "Dion Dublin",
+        "wikipediaTitle": "Dion Dublin"
+      },
+      {
+        "name": "Olof Mellberg",
+        "wikipediaTitle": "Olof Mellberg"
+      },
+      {
+        "name": "Martin Laursen",
+        "wikipediaTitle": "Martin Laursen"
+      },
+      {
+        "name": "Richard Dunne",
+        "wikipediaTitle": "Richard Dunne"
+      },
+      {
+        "name": "Stephen Ireland",
+        "wikipediaTitle": "Stephen Ireland"
+      },
+      {
+        "name": "Jordan Veretout",
+        "wikipediaTitle": "Jordan Veretout"
+      },
+      {
+        "name": "Adama Traoré",
+        "wikipediaTitle": "Adama Traoré (footballer, born 1996)"
+      },
+      {
+        "name": "Jacob Ramsey",
+        "wikipediaTitle": "Jacob Ramsey"
+      },
+      {
+        "name": "John McGinn",
+        "wikipediaTitle": "John McGinn"
+      },
+      {
+        "name": "Douglas Luiz",
+        "wikipediaTitle": "Douglas Luiz"
+      },
+      {
+        "name": "Boubacar Kamara",
+        "wikipediaTitle": "Boubacar Kamara"
+      },
+      {
+        "name": "Leon Bailey",
+        "wikipediaTitle": "Leon Bailey"
+      },
+      {
+        "name": "Emiliano Buendía",
+        "wikipediaTitle": "Emiliano Buendía"
+      },
+      {
+        "name": "Matty Cash",
+        "wikipediaTitle": "Matty Cash"
+      },
+      {
+        "name": "Lucas Digne",
+        "wikipediaTitle": "Lucas Digne"
+      },
+      {
+        "name": "Álex Moreno",
+        "wikipediaTitle": "Álex Moreno"
+      },
+      {
+        "name": "Tyrone Mings",
+        "wikipediaTitle": "Tyrone Mings"
+      },
+      {
+        "name": "Ezri Konsa",
+        "wikipediaTitle": "Ezri Konsa"
+      },
+      {
+        "name": "Pau Torres",
+        "wikipediaTitle": "Pau Torres"
+      },
+      {
+        "name": "Morgan Rogers",
+        "wikipediaTitle": "Morgan Rogers"
+      },
+      {
+        "name": "Darren Anderton",
+        "wikipediaTitle": "Darren Anderton"
+      },
+      {
+        "name": "Darren Huckerby",
+        "wikipediaTitle": "Darren Huckerby"
+      },
+      {
+        "name": "David Dunn",
+        "wikipediaTitle": "David Dunn"
+      },
+      {
+        "name": "David Unsworth",
+        "wikipediaTitle": "David Unsworth"
+      },
+      {
+        "name": "David Weir",
+        "wikipediaTitle": "David Weir"
+      },
+      {
+        "name": "Duncan Ferguson",
+        "wikipediaTitle": "Duncan Ferguson"
+      },
+      {
+        "name": "Kevin Campbell",
+        "wikipediaTitle": "Kevin Campbell"
+      },
+      {
+        "name": "Kevin Davies",
+        "wikipediaTitle": "Kevin Davies"
+      },
+      {
+        "name": "Kevin Nolan",
+        "wikipediaTitle": "Kevin Nolan"
+      },
+      {
+        "name": "Kevin Phillips",
+        "wikipediaTitle": "Kevin Phillips (footballer)"
+      },
+      {
+        "name": "Kevin Gallacher",
+        "wikipediaTitle": "Kevin Gallacher"
+      },
+      {
+        "name": "Paul Merson",
+        "wikipediaTitle": "Paul Merson"
+      },
+      {
+        "name": "Paul Robinson",
+        "wikipediaTitle": "Paul Robinson (footballer, born 1979)"
+      },
+      {
+        "name": "Paul Robinson",
+        "wikipediaTitle": "Paul Robinson (footballer, born 1978)"
+      },
+      {
+        "name": "Paul McGrath",
+        "wikipediaTitle": "Paul McGrath (footballer)"
+      },
+      {
+        "name": "Paul McStay",
+        "wikipediaTitle": "Paul McStay"
+      },
+      {
+        "name": "John Collins",
+        "wikipediaTitle": "John Collins (footballer, born 1968)"
+      },
+      {
+        "name": "Scott Brown",
+        "wikipediaTitle": "Scott Brown (footballer, born June 1985)"
+      },
+      {
+        "name": "Barry Ferguson",
+        "wikipediaTitle": "Barry Ferguson"
+      },
+      {
+        "name": "Steven Fletcher",
+        "wikipediaTitle": "Steven Fletcher"
+      },
+      {
+        "name": "Steven Naismith",
+        "wikipediaTitle": "Steven Naismith"
+      },
+      {
+        "name": "Steven Davis",
+        "wikipediaTitle": "Steven Davis"
+      },
+      {
+        "name": "Lee Bowyer",
+        "wikipediaTitle": "Lee Bowyer"
+      },
+      {
+        "name": "Lee Sharpe",
+        "wikipediaTitle": "Lee Sharpe"
+      },
+      {
+        "name": "Gordon Strachan",
+        "wikipediaTitle": "Gordon Strachan"
+      },
+      {
+        "name": "Ally McCoist",
+        "wikipediaTitle": "Ally McCoist"
+      },
+      {
+        "name": "Mark Hateley",
+        "wikipediaTitle": "Mark Hateley"
+      },
+      {
+        "name": "Dean Saunders",
+        "wikipediaTitle": "Dean Saunders"
+      },
+      {
+        "name": "Dean Ashton",
+        "wikipediaTitle": "Dean Ashton"
+      },
+      {
+        "name": "Niall Quinn",
+        "wikipediaTitle": "Niall Quinn"
+      },
+      {
+        "name": "John Aldridge",
+        "wikipediaTitle": "John Aldridge"
+      },
+      {
+        "name": "Ray Houghton",
+        "wikipediaTitle": "Ray Houghton"
+      },
+      {
+        "name": "Steve Staunton",
+        "wikipediaTitle": "Steve Staunton"
+      },
+      {
+        "name": "Chris Waddle",
+        "wikipediaTitle": "Chris Waddle"
+      },
+      {
+        "name": "Chris Woods",
+        "wikipediaTitle": "Chris Woods"
+      },
+      {
+        "name": "Nigel Martyn",
+        "wikipediaTitle": "Nigel Martyn"
+      },
+      {
+        "name": "Tim Flowers",
+        "wikipediaTitle": "Tim Flowers"
+      },
+      {
+        "name": "Ian Walker",
+        "wikipediaTitle": "Ian Walker (footballer)"
+      },
+      {
+        "name": "Mark Hughes",
+        "wikipediaTitle": "Mark Hughes"
+      },
+      {
+        "name": "Brian McClair",
+        "wikipediaTitle": "Brian McClair"
+      },
+      {
+        "name": "Gary Pallister",
+        "wikipediaTitle": "Gary Pallister"
+      },
+      {
+        "name": "Gary Kelly",
+        "wikipediaTitle": "Gary Kelly (footballer, born 1974)"
+      },
+      {
+        "name": "Danny Murphy",
+        "wikipediaTitle": "Danny Murphy"
+      },
+      {
+        "name": "Danny Rose",
+        "wikipediaTitle": "Danny Rose (footballer, born 1990)"
+      },
+      {
+        "name": "Stephen Carr",
+        "wikipediaTitle": "Stephen Carr"
+      },
+      {
+        "name": "Jonathan Woodgate",
+        "wikipediaTitle": "Jonathan Woodgate"
+      },
+      {
+        "name": "Jonathan Walters",
+        "wikipediaTitle": "Jonathan Walters"
+      },
+      {
+        "name": "Chris Samba",
+        "wikipediaTitle": "Christopher Samba"
+      },
+      {
+        "name": "Brett Emerton",
+        "wikipediaTitle": "Brett Emerton"
+      },
+      {
+        "name": "Lucas Neill",
+        "wikipediaTitle": "Lucas Neill"
+      },
+      {
+        "name": "Josip Šimunić",
+        "wikipediaTitle": "Josip Šimunić"
+      },
+      {
+        "name": "Ivica Olić",
+        "wikipediaTitle": "Ivica Olić"
+      },
+      {
+        "name": "Nikica Jelavić",
+        "wikipediaTitle": "Nikica Jelavić"
+      },
+      {
+        "name": "Nikola Kalinić",
+        "wikipediaTitle": "Nikola Kalinić"
+      },
+      {
+        "name": "Mladen Petrić",
+        "wikipediaTitle": "Mladen Petrić"
+      },
+      {
+        "name": "Eduardo da Silva",
+        "wikipediaTitle": "Eduardo da Silva"
+      },
+      {
+        "name": "Niko Kranjčar",
+        "wikipediaTitle": "Niko Kranjčar"
+      },
+      {
+        "name": "Niko Kovač",
+        "wikipediaTitle": "Niko Kovač"
+      },
+      {
+        "name": "Robert Kovač",
+        "wikipediaTitle": "Robert Kovač"
+      },
+      {
+        "name": "Dario Šimić",
+        "wikipediaTitle": "Dario Šimić"
+      },
+      {
+        "name": "Igor Tudor",
+        "wikipediaTitle": "Igor Tudor"
+      },
+      {
+        "name": "Dejan Lovren",
+        "wikipediaTitle": "Dejan Lovren"
+      },
+      {
+        "name": "Domagoj Vida",
+        "wikipediaTitle": "Domagoj Vida"
+      },
+      {
+        "name": "Šime Vrsaljko",
+        "wikipediaTitle": "Šime Vrsaljko"
+      },
+      {
+        "name": "Danijel Subašić",
+        "wikipediaTitle": "Danijel Subašić"
+      },
+      {
+        "name": "Dominik Livaković",
+        "wikipediaTitle": "Dominik Livaković"
+      },
+      {
+        "name": "Ante Rebić",
+        "wikipediaTitle": "Ante Rebić"
+      },
+      {
+        "name": "Andrej Kramarić",
+        "wikipediaTitle": "Andrej Kramarić"
+      },
+      {
+        "name": "Ante Budimir",
+        "wikipediaTitle": "Ante Budimir"
+      },
+      {
+        "name": "Bruno Petković",
+        "wikipediaTitle": "Bruno Petković"
+      },
+      {
+        "name": "Mario Pašalić",
+        "wikipediaTitle": "Mario Pašalić"
+      },
+      {
+        "name": "Nikola Vlašić",
+        "wikipediaTitle": "Nikola Vlašić"
+      },
+      {
+        "name": "Lovro Majer",
+        "wikipediaTitle": "Lovro Majer"
+      },
+      {
+        "name": "Ivan Klasnić",
+        "wikipediaTitle": "Ivan Klasnić"
+      }
+    ],
+    "hard": [
+      {
+        "name": "Divock Origi",
+        "wikipediaTitle": "Divock Origi",
+        "qid": "Q4254043"
+      },
+      {
+        "name": "Michy Batshuayi",
+        "wikipediaTitle": "Michy Batshuayi",
+        "qid": "Q2301910"
+      },
+      {
+        "name": "Kevin Mirallas",
+        "wikipediaTitle": "Kevin Mirallas",
+        "qid": "Q316917"
+      },
+      {
+        "name": "Nacer Chadli",
+        "wikipediaTitle": "Nacer Chadli",
+        "qid": "Q795451"
+      },
+      {
+        "name": "Leander Dendoncker",
+        "wikipediaTitle": "Leander Dendoncker",
+        "qid": "Q14852383"
+      },
+      {
+        "name": "Dennis Praet",
+        "wikipediaTitle": "Dennis Praet",
+        "qid": "Q1189443"
+      },
+      {
+        "name": "Thorgan Hazard",
+        "wikipediaTitle": "Thorgan Hazard",
+        "qid": "Q714116"
+      },
+      {
+        "name": "Dedryck Boyata",
+        "wikipediaTitle": "Dedryck Boyata",
+        "qid": "Q328911"
+      },
+      {
+        "name": "Jason Denayer",
+        "wikipediaTitle": "Jason Denayer",
+        "qid": "Q17517046"
+      },
+      {
+        "name": "Matz Sels",
+        "wikipediaTitle": "Matz Sels",
+        "qid": "Q6792066"
+      },
+      {
+        "name": "Koen Casteels",
+        "wikipediaTitle": "Koen Casteels",
+        "qid": "Q1756556"
+      },
+      {
+        "name": "Timmy Simons",
+        "wikipediaTitle": "Timmy Simons",
+        "qid": "Q350306"
+      },
+      {
+        "name": "Nicolas Lombaerts",
+        "wikipediaTitle": "Nicolas Lombaerts",
+        "qid": "Q437457"
+      },
+      {
+        "name": "Steven Defour",
+        "wikipediaTitle": "Steven Defour",
+        "qid": "Q430865"
+      },
+      {
+        "name": "Mehdi Carcela",
+        "wikipediaTitle": "Mehdi Carcela",
+        "qid": "Q552347"
+      },
+      {
+        "name": "Sofiane Boufal",
+        "wikipediaTitle": "Sofiane Boufal",
+        "qid": "Q18637185"
+      },
+      {
+        "name": "Nordin Amrabat",
+        "wikipediaTitle": "Nordin Amrabat",
+        "qid": "Q374523"
+      },
+      {
+        "name": "Azzedine Ounahi",
+        "wikipediaTitle": "Azzedine Ounahi",
+        "qid": "Q108109586"
+      },
+      {
+        "name": "Achraf Lazaar",
+        "wikipediaTitle": "Achraf Lazaar",
+        "qid": "Q15984451"
+      },
+      {
+        "name": "Zakaria Aboukhlal",
+        "wikipediaTitle": "Zakaria Aboukhlal",
+        "qid": "Q56257819"
+      },
+      {
+        "name": "Younès Belhanda",
+        "wikipediaTitle": "Younès Belhanda",
+        "qid": "Q348266"
+      },
+      {
+        "name": "Youssef El-Arabi",
+        "wikipediaTitle": "Youssef El-Arabi",
+        "qid": "Q456482"
+      },
+      {
+        "name": "Wahbi Khazri",
+        "wikipediaTitle": "Wahbi Khazri",
+        "qid": "Q27794"
+      },
+      {
+        "name": "Hannibal Mejbri",
+        "wikipediaTitle": "Hannibal Mejbri",
+        "qid": "Q96755704"
+      },
+      {
+        "name": "Dylan Bronn",
+        "wikipediaTitle": "Dylan Bronn",
+        "qid": "Q26405549"
+      },
+      {
+        "name": "Aymen Abdennour",
+        "wikipediaTitle": "Aymen Abdennour",
+        "qid": "Q60597"
+      },
+      {
+        "name": "Yohan Benalouane",
+        "wikipediaTitle": "Yohan Benalouane",
+        "qid": "Q2517101"
+      },
+      {
+        "name": "Islam Slimani",
+        "wikipediaTitle": "Islam Slimani",
+        "qid": "Q1347269"
+      },
+      {
+        "name": "Nabil Bentaleb",
+        "wikipediaTitle": "Nabil Bentaleb",
+        "qid": "Q15410320"
+      },
+      {
+        "name": "Adam Ounas",
+        "wikipediaTitle": "Adam Ounas",
+        "qid": "Q21403452"
+      },
+      {
+        "name": "Ryad Boudebouz",
+        "wikipediaTitle": "Ryad Boudebouz",
+        "qid": "Q314395"
+      },
+      {
+        "name": "Carl Medjani",
+        "wikipediaTitle": "Carl Medjani",
+        "qid": "Q368416"
+      },
+      {
+        "name": "Madjid Bougherra",
+        "wikipediaTitle": "Madjid Bougherra",
+        "qid": "Q350377"
+      },
+      {
+        "name": "Nadir Belhadj",
+        "wikipediaTitle": "Nadir Belhadj",
+        "qid": "Q350335"
+      },
+      {
+        "name": "Baghdad Bounedjah",
+        "wikipediaTitle": "Baghdad Bounedjah",
+        "qid": "Q4841803"
+      },
+      {
+        "name": "Mohamed Elneny",
+        "wikipediaTitle": "Mohamed Elneny",
+        "qid": "Q3318533"
+      },
+      {
+        "name": "Amr Zaki",
+        "wikipediaTitle": "Amr Zaki",
+        "qid": "Q365965"
+      },
+      {
+        "name": "Ahmed Hegazi",
+        "wikipediaTitle": "Ahmed Hegazi",
+        "qid": "Q2409638"
+      },
+      {
+        "name": "Trézéguet",
+        "wikipediaTitle": "Trézéguet (Egyptian footballer)",
+        "qid": "Q6734350"
+      },
+      {
+        "name": "Ramadan Sobhi",
+        "wikipediaTitle": "Ramadan Sobhi",
+        "qid": "Q17306422"
+      },
+      {
+        "name": "Hossam Ghaly",
+        "wikipediaTitle": "Hossam Ghaly",
+        "qid": "Q375518"
+      },
+      {
+        "name": "Quinton Fortune",
+        "wikipediaTitle": "Quinton Fortune",
+        "qid": "Q334564"
+      },
+      {
+        "name": "Aaron Mokoena",
+        "wikipediaTitle": "Aaron Mokoena",
+        "qid": "Q182549"
+      },
+      {
+        "name": "Seydou Doumbia",
+        "wikipediaTitle": "Seydou Doumbia",
+        "qid": "Q299244"
+      },
+      {
+        "name": "Jean Michaël Seri",
+        "wikipediaTitle": "Jean Michaël Seri",
+        "qid": "Q6171506"
+      },
+      {
+        "name": "Jean-Philippe Gbamin",
+        "wikipediaTitle": "Jean-Philippe Gbamin",
+        "qid": "Q14395948"
+      },
+      {
+        "name": "Maxwel Cornet",
+        "wikipediaTitle": "Maxwel Cornet"
+      },
+      {
+        "name": "Aruna Dindane",
+        "wikipediaTitle": "Aruna Dindane",
+        "qid": "Q311554"
+      },
+      {
+        "name": "Bonaventure Kalou",
+        "wikipediaTitle": "Bonaventure Kalou"
+      },
+      {
+        "name": "Didier Ya Konan",
+        "wikipediaTitle": "Didier Ya Konan",
+        "qid": "Q376323"
+      },
+      {
+        "name": "Kader Keïta",
+        "wikipediaTitle": "Abdul Kader Keïta",
+        "qid": "Q296780"
+      },
+      {
+        "name": "Arouna Koné",
+        "wikipediaTitle": "Arouna Koné",
+        "qid": "Q314789"
+      },
+      {
+        "name": "Dieumerci Mbokani",
+        "wikipediaTitle": "Dieumerci Mbokani",
+        "qid": "Q552597"
+      },
+      {
+        "name": "Arthur Masuaku",
+        "wikipediaTitle": "Arthur Masuaku",
+        "qid": "Q16010783"
+      },
+      {
+        "name": "Gaël Kakuta",
+        "wikipediaTitle": "Gaël Kakuta",
+        "qid": "Q299703"
+      },
+      {
+        "name": "Shabani Nonda",
+        "wikipediaTitle": "Shabani Nonda",
+        "qid": "Q342439"
+      },
+      {
+        "name": "Lomana LuaLua",
+        "wikipediaTitle": "Lomana LuaLua",
+        "qid": "Q316995"
+      },
+      {
+        "name": "Youssouf Mulumbu",
+        "wikipediaTitle": "Youssouf Mulumbu",
+        "qid": "Q556595"
+      },
+      {
+        "name": "M'Bala Nzola",
+        "wikipediaTitle": "M'Bala Nzola",
+        "qid": "Q30474499"
+      },
+      {
+        "name": "Daniel Amartey",
+        "wikipediaTitle": "Daniel Amartey",
+        "qid": "Q5548517"
+      },
+      {
+        "name": "Jeffrey Schlupp",
+        "wikipediaTitle": "Jeffrey Schlupp",
+        "qid": "Q323046"
+      },
+      {
+        "name": "Christian Atsu",
+        "wikipediaTitle": "Christian Atsu",
+        "qid": "Q919182"
+      },
+      {
+        "name": "Joseph Paintsil",
+        "wikipediaTitle": "Joseph Paintsil",
+        "qid": "Q38367203"
+      },
+      {
+        "name": "John Mensah",
+        "wikipediaTitle": "John Mensah",
+        "qid": "Q310730"
+      },
+      {
+        "name": "Anthony Annan",
+        "wikipediaTitle": "Anthony Annan",
+        "qid": "Q314734"
+      },
+      {
+        "name": "Derek Boateng",
+        "wikipediaTitle": "Derek Boateng",
+        "qid": "Q299542"
+      },
+      {
+        "name": "Ahmed Musa",
+        "wikipediaTitle": "Ahmed Musa",
+        "qid": "Q401418"
+      },
+      {
+        "name": "Emmanuel Emenike",
+        "wikipediaTitle": "Emmanuel Emenike",
+        "qid": "Q918473"
+      },
+      {
+        "name": "Victor Anichebe",
+        "wikipediaTitle": "Victor Anichebe",
+        "qid": "Q311990"
+      },
+      {
+        "name": "Danny Shittu",
+        "wikipediaTitle": "Danny Shittu",
+        "qid": "Q314731"
+      },
+      {
+        "name": "Taye Taiwo",
+        "wikipediaTitle": "Taye Taiwo",
+        "qid": "Q208422"
+      },
+      {
+        "name": "Julius Aghahowa",
+        "wikipediaTitle": "Julius Aghahowa",
+        "qid": "Q144161"
+      },
+      {
+        "name": "Victor Obinna",
+        "wikipediaTitle": "Victor Obinna",
+        "qid": "Q217215"
+      },
+      {
+        "name": "Isaac Success",
+        "wikipediaTitle": "Isaac Success",
+        "qid": "Q17635038"
+      },
+      {
+        "name": "Terem Moffi",
+        "wikipediaTitle": "Terem Moffi",
+        "qid": "Q65261290"
+      },
+      {
+        "name": "Paul Onuachu",
+        "wikipediaTitle": "Paul Onuachu",
+        "qid": "Q15729123"
+      },
+      {
+        "name": "Oghenekaro Etebo",
+        "wikipediaTitle": "Peter Etebo",
+        "qid": "Q16733640"
+      },
+      {
+        "name": "Brown Ideye",
+        "wikipediaTitle": "Brown Ideye",
+        "qid": "Q266436"
+      },
+      {
+        "name": "Mame Biram Diouf",
+        "wikipediaTitle": "Mame Biram Diouf",
+        "qid": "Q19051"
+      },
+      {
+        "name": "Moussa Sow",
+        "wikipediaTitle": "Moussa Sow",
+        "qid": "Q314373"
+      },
+      {
+        "name": "Dame N'Doye",
+        "wikipediaTitle": "Dame N'Doye",
+        "qid": "Q342501"
+      },
+      {
+        "name": "Diafra Sakho",
+        "wikipediaTitle": "Diafra Sakho",
+        "qid": "Q1208103"
+      },
+      {
+        "name": "Oumar Niasse",
+        "wikipediaTitle": "Oumar Niasse",
+        "qid": "Q3637067"
+      },
+      {
+        "name": "Mbaye Niang",
+        "wikipediaTitle": "M'Baye Niang",
+        "qid": "Q26522"
+      },
+      {
+        "name": "Moussa Konaté",
+        "wikipediaTitle": "Moussa Konaté (footballer)"
+      },
+      {
+        "name": "Bamba Dieng",
+        "wikipediaTitle": "Bamba Dieng",
+        "qid": "Q105426667"
+      },
+      {
+        "name": "Habib Diallo",
+        "wikipediaTitle": "Habib Diallo",
+        "qid": "Q22004047"
+      },
+      {
+        "name": "Pape Gueye",
+        "wikipediaTitle": "Pape Gueye",
+        "qid": "Q45935395"
+      },
+      {
+        "name": "Badou Ndiaye",
+        "wikipediaTitle": "Badou Ndiaye",
+        "qid": "Q11994721"
+      },
+      {
+        "name": "Salif Diao",
+        "wikipediaTitle": "Salif Diao",
+        "qid": "Q350785"
+      },
+      {
+        "name": "Lamine Sané",
+        "wikipediaTitle": "Lamine Sané",
+        "qid": "Q31803"
+      },
+      {
+        "name": "Lamine Gassama",
+        "wikipediaTitle": "Lamine Gassama",
+        "qid": "Q716166"
+      },
+      {
+        "name": "Papy Djilobodji",
+        "wikipediaTitle": "Papy Djilobodji",
+        "qid": "Q3362956"
+      },
+      {
+        "name": "Abdoulaye Faye",
+        "wikipediaTitle": "Abdoulaye Faye",
+        "qid": "Q308394"
+      },
+      {
+        "name": "Habib Beye",
+        "wikipediaTitle": "Habib Beye",
+        "qid": "Q314643"
+      },
+      {
+        "name": "Souleymane Diawara",
+        "wikipediaTitle": "Souleymane Diawara",
+        "qid": "Q360315"
+      },
+      {
+        "name": "Aliou Cissé",
+        "wikipediaTitle": "Aliou Cissé",
+        "qid": "Q2604671"
+      },
+      {
+        "name": "Sadio Diallo",
+        "wikipediaTitle": "Sadio Diallo",
+        "qid": "Q928931"
+      },
+      {
+        "name": "Keita Baldé",
+        "wikipediaTitle": "Keita Baldé",
+        "qid": "Q14945895"
+      },
+      {
+        "name": "Jean Makoun",
+        "wikipediaTitle": "Jean Makoun",
+        "qid": "Q213119"
+      },
+      {
+        "name": "Achille Emana",
+        "wikipediaTitle": "Achille Emaná",
+        "qid": "Q311657"
+      },
+      {
+        "name": "Benoît Assou-Ekotto",
+        "wikipediaTitle": "Benoît Assou-Ekotto",
+        "qid": "Q77863"
+      },
+      {
+        "name": "Sébastien Bassong",
+        "wikipediaTitle": "Sébastien Bassong",
+        "qid": "Q318539"
+      },
+      {
+        "name": "Aurélien Chedjou",
+        "wikipediaTitle": "Aurélien Chedjou",
+        "qid": "Q326445"
+      },
+      {
+        "name": "Pierre Womé",
+        "wikipediaTitle": "Pierre Womé",
+        "qid": "Q343950"
+      },
+      {
+        "name": "Modeste M'Bami",
+        "wikipediaTitle": "Modeste M'bami",
+        "qid": "Q443684"
+      },
+      {
+        "name": "Patrick Mboma",
+        "wikipediaTitle": "Patrick Mboma",
+        "qid": "Q981355"
+      },
+      {
+        "name": "Clinton N'Jie",
+        "wikipediaTitle": "Clinton N'Jie",
+        "qid": "Q5134192"
+      },
+      {
+        "name": "Karl Toko Ekambi",
+        "wikipediaTitle": "Karl Toko Ekambi",
+        "qid": "Q18002292"
+      },
+      {
+        "name": "Georges-Kévin Nkoudou",
+        "wikipediaTitle": "Georges-Kévin Nkoudou",
+        "qid": "Q15084554"
+      },
+      {
+        "name": "Silas Katompa Mvumpa",
+        "wikipediaTitle": "Silas Katompa Mvumpa",
+        "qid": "Q56678276"
+      },
+      {
+        "name": "Youcef Atal",
+        "wikipediaTitle": "Youcef Atal",
+        "qid": "Q30349597"
+      },
+      {
+        "name": "Soufiane Rahimi",
+        "wikipediaTitle": "Soufiane Rahimi",
+        "qid": "Q56247602"
+      },
+      {
+        "name": "Adrián Ramos",
+        "wikipediaTitle": "Adrián Ramos",
+        "qid": "Q370348"
+      },
+      {
+        "name": "Hugo Rodallega",
+        "wikipediaTitle": "Hugo Rodallega",
+        "qid": "Q247485"
+      },
+      {
+        "name": "Teófilo Gutiérrez",
+        "wikipediaTitle": "Teófilo Gutiérrez",
+        "qid": "Q369056"
+      },
+      {
+        "name": "Carlos Sánchez",
+        "wikipediaTitle": "Carlos Sánchez (footballer, born 1986)",
+        "qid": "Q116602"
+      },
+      {
+        "name": "Abel Aguilar",
+        "wikipediaTitle": "Abel Aguilar",
+        "qid": "Q318416"
+      },
+      {
+        "name": "Edwin Cardona",
+        "wikipediaTitle": "Edwin Cardona",
+        "qid": "Q2053161"
+      },
+      {
+        "name": "Johan Mojica",
+        "wikipediaTitle": "Johan Mojica",
+        "qid": "Q5932872"
+      },
+      {
+        "name": "Jhon Córdoba",
+        "wikipediaTitle": "Jhon Córdoba",
+        "qid": "Q209847"
+      },
+      {
+        "name": "Hamilton Ricard",
+        "wikipediaTitle": "Hámilton Ricard",
+        "qid": "Q80937"
+      },
+      {
+        "name": "Óscar Córdoba",
+        "wikipediaTitle": "Óscar Córdoba",
+        "qid": "Q293267"
+      },
+      {
+        "name": "Jorge Bermúdez",
+        "wikipediaTitle": "Jorge Bermúdez",
+        "qid": "Q2583266"
+      },
+      {
+        "name": "Carlos Peña Rodríguez",
+        "wikipediaTitle": "Carlos Peña (footballer, born 1990)"
+      },
+      {
+        "name": "Marco Fabián",
+        "wikipediaTitle": "Marco Fabián",
+        "qid": "Q248057"
+      },
+      {
+        "name": "Oribe Peralta",
+        "wikipediaTitle": "Oribe Peralta",
+        "qid": "Q456834"
+      },
+      {
+        "name": "Omar Bravo",
+        "wikipediaTitle": "Omar Bravo",
+        "qid": "Q311091"
+      },
+      {
+        "name": "Nery Castillo",
+        "wikipediaTitle": "Nery Castillo",
+        "qid": "Q350257"
+      },
+      {
+        "name": "José de Jesús Corona",
+        "wikipediaTitle": "José de Jesús Corona",
+        "qid": "Q530450"
+      },
+      {
+        "name": "Erick Gutiérrez",
+        "wikipediaTitle": "Érick Gutiérrez",
+        "qid": "Q18921825"
+      },
+      {
+        "name": "Julián Araujo",
+        "wikipediaTitle": "Julián Araujo",
+        "qid": "Q57242266"
+      },
+      {
+        "name": "César Montes",
+        "wikipediaTitle": "César Montes",
+        "qid": "Q20816441"
+      },
+      {
+        "name": "Jorge Sánchez",
+        "wikipediaTitle": "Jorge Sánchez (footballer, born 1997)",
+        "qid": "Q24034870"
+      },
+      {
+        "name": "Johan Vásquez",
+        "wikipediaTitle": "Johan Vásquez (footballer, born 1998)"
+      },
+      {
+        "name": "Nicolás Lodeiro",
+        "wikipediaTitle": "Nicolás Lodeiro",
+        "qid": "Q309808"
+      },
+      {
+        "name": "Diego Pérez",
+        "wikipediaTitle": "Diego Pérez (footballer)",
+        "qid": "Q309662"
+      },
+      {
+        "name": "Walter Gargano",
+        "wikipediaTitle": "Walter Gargano",
+        "qid": "Q208680"
+      },
+      {
+        "name": "Egidio Arévalo Ríos",
+        "wikipediaTitle": "Egidio Arévalo",
+        "qid": "Q315674"
+      },
+      {
+        "name": "Jorge Fucile",
+        "wikipediaTitle": "Jorge Fucile",
+        "qid": "Q178599"
+      },
+      {
+        "name": "Miguel Britos",
+        "wikipediaTitle": "Miguel Britos",
+        "qid": "Q605539"
+      },
+      {
+        "name": "Darío Silva",
+        "wikipediaTitle": "Darío Silva",
+        "qid": "Q359804"
+      },
+      {
+        "name": "Marcelo Zalayeta",
+        "wikipediaTitle": "Marcelo Zalayeta",
+        "qid": "Q316551"
+      },
+      {
+        "name": "Richard Morales",
+        "wikipediaTitle": "Richard Morales",
+        "qid": "Q703748"
+      },
+      {
+        "name": "Abel Hernández",
+        "wikipediaTitle": "Abel Hernández",
+        "qid": "Q318456"
+      },
+      {
+        "name": "Maximiliano Gómez",
+        "wikipediaTitle": "Maxi Gómez"
+      },
+      {
+        "name": "Santiago Bueno",
+        "wikipediaTitle": "Santiago Bueno",
+        "qid": "Q25367692"
+      },
+      {
+        "name": "Facundo Pellistri",
+        "wikipediaTitle": "Facundo Pellistri",
+        "qid": "Q72091732"
+      },
+      {
+        "name": "Guillermo Varela",
+        "wikipediaTitle": "Guillermo Varela",
+        "qid": "Q13422031"
+      },
+      {
+        "name": "Christian Cueva",
+        "wikipediaTitle": "Christian Cueva",
+        "qid": "Q648744"
+      },
+      {
+        "name": "André Carrillo",
+        "wikipediaTitle": "André Carrillo",
+        "qid": "Q1155889"
+      },
+      {
+        "name": "Renato Tapia",
+        "wikipediaTitle": "Renato Tapia",
+        "qid": "Q5478192"
+      },
+      {
+        "name": "Gianluca Lapadula",
+        "wikipediaTitle": "Gianluca Lapadula",
+        "qid": "Q5558146"
+      },
+      {
+        "name": "Carlos Zambrano",
+        "wikipediaTitle": "Carlos Zambrano (footballer)"
+      },
+      {
+        "name": "Yeferson Soteldo",
+        "wikipediaTitle": "Yeferson Soteldo",
+        "qid": "Q20976280"
+      },
+      {
+        "name": "Josef Martínez",
+        "wikipediaTitle": "Josef Martínez",
+        "qid": "Q2072675"
+      },
+      {
+        "name": "Yordan Osorio",
+        "wikipediaTitle": "Yordan Osorio",
+        "qid": "Q29052531"
+      },
+      {
+        "name": "Gonzalo Plata",
+        "wikipediaTitle": "Gonzalo Plata",
+        "qid": "Q60842120"
+      },
+      {
+        "name": "Carlos Tenorio",
+        "wikipediaTitle": "Carlos Tenorio",
+        "qid": "Q313361"
+      },
+      {
+        "name": "Agustín Delgado",
+        "wikipediaTitle": "Agustín Delgado",
+        "qid": "Q313147"
+      },
+      {
+        "name": "Ulises de la Cruz",
+        "wikipediaTitle": "Ulises de la Cruz",
+        "qid": "Q353013"
+      },
+      {
+        "name": "Christian Noboa",
+        "wikipediaTitle": "Christian Noboa",
+        "qid": "Q468083"
+      },
+      {
+        "name": "Walter Ayoví",
+        "wikipediaTitle": "Walter Ayoví",
+        "qid": "Q2562953"
+      },
+      {
+        "name": "Segundo Castillo",
+        "wikipediaTitle": "Segundo Castillo (footballer, born 1982)"
+      },
+      {
+        "name": "Jefferson Montero",
+        "wikipediaTitle": "Jefferson Montero",
+        "qid": "Q2300455"
+      },
+      {
+        "name": "Felipe Caicedo",
+        "wikipediaTitle": "Felipe Caicedo",
+        "qid": "Q351473"
+      },
+      {
+        "name": "Édison Méndez",
+        "wikipediaTitle": "Édison Méndez",
+        "qid": "Q346789"
+      },
+      {
+        "name": "Lucas Barrios",
+        "wikipediaTitle": "Lucas Barrios",
+        "qid": "Q154623"
+      },
+      {
+        "name": "Paulo da Silva",
+        "wikipediaTitle": "Paulo da Silva",
+        "qid": "Q310710"
+      },
+      {
+        "name": "Antolín Alcaraz",
+        "wikipediaTitle": "Antolín Alcaraz",
+        "qid": "Q215431"
+      },
+      {
+        "name": "Justo Villar",
+        "wikipediaTitle": "Justo Villar",
+        "qid": "Q217095"
+      },
+      {
+        "name": "Antonio Sanabria",
+        "wikipediaTitle": "Antonio Sanabria",
+        "qid": "Q10856523"
+      },
+      {
+        "name": "Ramón Sosa",
+        "wikipediaTitle": "Ramón Sosa",
+        "qid": "Q110160871"
+      },
+      {
+        "name": "Gustavo Gómez",
+        "wikipediaTitle": "Gustavo Gómez",
+        "qid": "Q1033783"
+      },
+      {
+        "name": "Édgar Barreto",
+        "wikipediaTitle": "Édgar Barreto",
+        "qid": "Q311676"
+      },
+      {
+        "name": "Víctor Cáceres",
+        "wikipediaTitle": "Víctor Cáceres",
+        "qid": "Q348925"
+      },
+      {
+        "name": "Marcelo Moreno",
+        "wikipediaTitle": "Marcelo Martins Moreno",
+        "qid": "Q370507"
+      },
+      {
+        "name": "Jean Beausejour",
+        "wikipediaTitle": "Jean Beausejour",
+        "qid": "Q313307"
+      },
+      {
+        "name": "Humberto Suazo",
+        "wikipediaTitle": "Humberto Suazo",
+        "qid": "Q314719"
+      },
+      {
+        "name": "Fabián Orellana",
+        "wikipediaTitle": "Fabián Orellana",
+        "qid": "Q367851"
+      },
+      {
+        "name": "Mauricio Pinilla",
+        "wikipediaTitle": "Mauricio Pinilla",
+        "qid": "Q1989585"
+      },
+      {
+        "name": "Esteban Paredes",
+        "wikipediaTitle": "Esteban Paredes",
+        "qid": "Q439914"
+      },
+      {
+        "name": "Guillermo Maripán",
+        "wikipediaTitle": "Guillermo Maripán",
+        "qid": "Q5616198"
+      },
+      {
+        "name": "Paulo Díaz",
+        "wikipediaTitle": "Paulo Díaz",
+        "qid": "Q17624699"
+      },
+      {
+        "name": "Francisco Sierralta",
+        "wikipediaTitle": "Francisco Sierralta",
+        "qid": "Q20994329"
+      },
+      {
+        "name": "Luis Jiménez",
+        "wikipediaTitle": "Luis Jiménez (footballer, born 1984)",
+        "qid": "Q351793"
+      },
+      {
+        "name": "Glenn Whelan",
+        "wikipediaTitle": "Glenn Whelan"
+      },
+      {
+        "name": "Charlie Adam",
+        "wikipediaTitle": "Charlie Adam"
+      },
+      {
+        "name": "Charlie Austin",
+        "wikipediaTitle": "Charlie Austin"
+      },
+      {
+        "name": "Ashley Barnes",
+        "wikipediaTitle": "Ashley Barnes"
+      },
+      {
+        "name": "Leon Osman",
+        "wikipediaTitle": "Leon Osman"
+      },
+      {
+        "name": "Kieran Gibbs",
+        "wikipediaTitle": "Kieran Gibbs"
+      },
+      {
+        "name": "Calum Chambers",
+        "wikipediaTitle": "Calum Chambers"
+      },
+      {
+        "name": "Rob Holding",
+        "wikipediaTitle": "Rob Holding"
+      },
+      {
+        "name": "Nick Barmby",
+        "wikipediaTitle": "Nick Barmby"
+      },
+      {
+        "name": "Jermaine Pennant",
+        "wikipediaTitle": "Jermaine Pennant"
+      },
+      {
+        "name": "Albert Riera",
+        "wikipediaTitle": "Albert Riera"
+      },
+      {
+        "name": "David Bentley",
+        "wikipediaTitle": "David Bentley"
+      },
+      {
+        "name": "Tom Huddlestone",
+        "wikipediaTitle": "Tom Huddlestone"
+      },
+      {
+        "name": "Lewis Holtby",
+        "wikipediaTitle": "Lewis Holtby"
+      },
+      {
+        "name": "Steffen Iversen",
+        "wikipediaTitle": "Steffen Iversen"
+      },
+      {
+        "name": "Chris Armstrong",
+        "wikipediaTitle": "Chris Armstrong (footballer, born 1971)"
+      },
+      {
+        "name": "Alexei Smertin",
+        "wikipediaTitle": "Alexei Smertin"
+      },
+      {
+        "name": "Tiago Mendes",
+        "wikipediaTitle": "Tiago Mendes"
+      },
+      {
+        "name": "Loïc Rémy",
+        "wikipediaTitle": "Loïc Rémy"
+      },
+      {
+        "name": "Tiemoué Bakayoko",
+        "wikipediaTitle": "Tiemoué Bakayoko"
+      },
+      {
+        "name": "Danny Drinkwater",
+        "wikipediaTitle": "Danny Drinkwater"
+      },
+      {
+        "name": "Fabian Delph",
+        "wikipediaTitle": "Fabian Delph"
+      },
+      {
+        "name": "Nathaniel Chalobah",
+        "wikipediaTitle": "Nathaniel Chalobah"
+      },
+      {
+        "name": "Davide Zappacosta",
+        "wikipediaTitle": "Davide Zappacosta"
+      },
+      {
+        "name": "Ross Turnbull",
+        "wikipediaTitle": "Ross Turnbull"
+      },
+      {
+        "name": "Marko Marin",
+        "wikipediaTitle": "Marko Marin"
+      },
+      {
+        "name": "Patrick van Aanholt",
+        "wikipediaTitle": "Patrick van Aanholt"
+      },
+      {
+        "name": "Ryan Bertrand",
+        "wikipediaTitle": "Ryan Bertrand"
+      },
+      {
+        "name": "Scott Sinclair",
+        "wikipediaTitle": "Scott Sinclair"
+      },
+      {
+        "name": "Christian Fuchs",
+        "wikipediaTitle": "Christian Fuchs"
+      },
+      {
+        "name": "Danny Simpson",
+        "wikipediaTitle": "Danny Simpson"
+      },
+      {
+        "name": "Andy King",
+        "wikipediaTitle": "Andy King (footballer, born 1988)"
+      },
+      {
+        "name": "Marc Albrighton",
+        "wikipediaTitle": "Marc Albrighton"
+      },
+      {
+        "name": "James Justin",
+        "wikipediaTitle": "James Justin"
+      },
+      {
+        "name": "Boubakary Soumaré",
+        "wikipediaTitle": "Boubakary Soumaré"
+      },
+      {
+        "name": "Kiernan Dewsbury-Hall",
+        "wikipediaTitle": "Kiernan Dewsbury-Hall"
+      },
+      {
+        "name": "Patson Daka",
+        "wikipediaTitle": "Patson Daka"
+      },
+      {
+        "name": "Shinji Okazaki",
+        "wikipediaTitle": "Shinji Okazaki"
+      },
+      {
+        "name": "Leonardo Ulloa",
+        "wikipediaTitle": "Leonardo Ulloa"
+      },
+      {
+        "name": "Demarai Gray",
+        "wikipediaTitle": "Demarai Gray"
+      },
+      {
+        "name": "Matty James",
+        "wikipediaTitle": "Matty James"
+      },
+      {
+        "name": "David Nugent",
+        "wikipediaTitle": "David Nugent"
+      },
+      {
+        "name": "Jermaine Beckford",
+        "wikipediaTitle": "Jermaine Beckford"
+      },
+      {
+        "name": "Darius Vassell",
+        "wikipediaTitle": "Darius Vassell"
+      },
+      {
+        "name": "Dalian Atkinson",
+        "wikipediaTitle": "Dalian Atkinson"
+      },
+      {
+        "name": "Savo Milošević",
+        "wikipediaTitle": "Savo Milošević"
+      },
+      {
+        "name": "Ciaran Clark",
+        "wikipediaTitle": "Ciaran Clark"
+      },
+      {
+        "name": "James Collins",
+        "wikipediaTitle": "James Collins (footballer, born 1983)"
+      },
+      {
+        "name": "Alan Hutton",
+        "wikipediaTitle": "Alan Hutton"
+      },
+      {
+        "name": "Stephen Warnock",
+        "wikipediaTitle": "Stephen Warnock"
+      },
+      {
+        "name": "Charles N'Zogbia",
+        "wikipediaTitle": "Charles N'Zogbia"
+      },
+      {
+        "name": "Andreas Weimann",
+        "wikipediaTitle": "Andreas Weimann"
+      },
+      {
+        "name": "Carles Gil",
+        "wikipediaTitle": "Carles Gil"
+      },
+      {
+        "name": "Jordan Amavi",
+        "wikipediaTitle": "Jordan Amavi"
+      },
+      {
+        "name": "Carney Chukwuemeka",
+        "wikipediaTitle": "Carney Chukwuemeka"
+      },
+      {
+        "name": "Diego Carlos",
+        "wikipediaTitle": "Diego Carlos (footballer, born 1993)"
+      },
+      {
+        "name": "Cameron Archer",
+        "wikipediaTitle": "Cameron Archer"
+      },
+      {
+        "name": "Darren Ambrose",
+        "wikipediaTitle": "Darren Ambrose"
+      },
+      {
+        "name": "Kevin Kilbane",
+        "wikipediaTitle": "Kevin Kilbane"
+      },
+      {
+        "name": "Kevin Richardson",
+        "wikipediaTitle": "Kevin Richardson (footballer)"
+      },
+      {
+        "name": "Paul Scharner",
+        "wikipediaTitle": "Paul Scharner"
+      },
+      {
+        "name": "Ian Durrant",
+        "wikipediaTitle": "Ian Durrant"
+      },
+      {
+        "name": "Ian Ferguson",
+        "wikipediaTitle": "Ian Ferguson (footballer, born 1967)"
+      },
+      {
+        "name": "Charlie Mulgrew",
+        "wikipediaTitle": "Charlie Mulgrew"
+      },
+      {
+        "name": "James Morrison",
+        "wikipediaTitle": "James Morrison"
+      },
+      {
+        "name": "James McFadden",
+        "wikipediaTitle": "James McFadden"
+      },
+      {
+        "name": "Robert Snodgrass",
+        "wikipediaTitle": "Robert Snodgrass"
+      },
+      {
+        "name": "Kyle Lafferty",
+        "wikipediaTitle": "Kyle Lafferty"
+      },
+      {
+        "name": "Chris Brunt",
+        "wikipediaTitle": "Chris Brunt"
+      },
+      {
+        "name": "Gareth McAuley",
+        "wikipediaTitle": "Gareth McAuley"
+      },
+      {
+        "name": "Keith Gillespie",
+        "wikipediaTitle": "Keith Gillespie"
+      },
+      {
+        "name": "David Healy",
+        "wikipediaTitle": "David Healy (footballer)"
+      },
+      {
+        "name": "Lee Carsley",
+        "wikipediaTitle": "Lee Carsley"
+      },
+      {
+        "name": "Lee Cattermole",
+        "wikipediaTitle": "Lee Cattermole"
+      },
+      {
+        "name": "Lee Clark",
+        "wikipediaTitle": "Lee Clark (footballer)"
+      },
+      {
+        "name": "Lee Hendrie",
+        "wikipediaTitle": "Lee Hendrie"
+      },
+      {
+        "name": "Lee Chapman",
+        "wikipediaTitle": "Lee Chapman"
+      },
+      {
+        "name": "Gordon Durie",
+        "wikipediaTitle": "Gordon Durie"
+      },
+      {
+        "name": "Dean Holdsworth",
+        "wikipediaTitle": "Dean Holdsworth"
+      },
+      {
+        "name": "Dean Windass",
+        "wikipediaTitle": "Dean Windass"
+      },
+      {
+        "name": "Tony Cascarino",
+        "wikipediaTitle": "Tony Cascarino"
+      },
+      {
+        "name": "Steve Guppy",
+        "wikipediaTitle": "Steve Guppy"
+      },
+      {
+        "name": "Steve Stone",
+        "wikipediaTitle": "Steve Stone (footballer)"
+      },
+      {
+        "name": "Steve Watson",
+        "wikipediaTitle": "Steve Watson"
+      },
+      {
+        "name": "Steve Claridge",
+        "wikipediaTitle": "Steve Claridge"
+      },
+      {
+        "name": "Brian Deane",
+        "wikipediaTitle": "Brian Deane"
+      },
+      {
+        "name": "Gary Naysmith",
+        "wikipediaTitle": "Gary Naysmith"
+      },
+      {
+        "name": "Gary O'Neil",
+        "wikipediaTitle": "Gary O'Neil"
+      },
+      {
+        "name": "Gary Teale",
+        "wikipediaTitle": "Gary Teale"
+      },
+      {
+        "name": "Danny Mills",
+        "wikipediaTitle": "Danny Mills"
+      },
+      {
+        "name": "Danny Higginbotham",
+        "wikipediaTitle": "Danny Higginbotham"
+      },
+      {
+        "name": "Danny Cadamarteri",
+        "wikipediaTitle": "Danny Cadamarteri"
+      },
+      {
+        "name": "Damien Johnson",
+        "wikipediaTitle": "Damien Johnson"
+      },
+      {
+        "name": "Stephen Kelly",
+        "wikipediaTitle": "Stephen Kelly (footballer, born 1983)"
+      },
+      {
+        "name": "Stephen Hunt",
+        "wikipediaTitle": "Stephen Hunt (footballer, born 1981)"
+      },
+      {
+        "name": "Stephen Ward",
+        "wikipediaTitle": "Stephen Ward (footballer)"
+      },
+      {
+        "name": "Stephen Quinn",
+        "wikipediaTitle": "Stephen Quinn"
+      },
+      {
+        "name": "Stephen McPhail",
+        "wikipediaTitle": "Stephen McPhail"
+      },
+      {
+        "name": "Damien Delaney",
+        "wikipediaTitle": "Damien Delaney"
+      },
+      {
+        "name": "Richard Stearman",
+        "wikipediaTitle": "Richard Stearman"
+      },
+      {
+        "name": "Richard Rufus",
+        "wikipediaTitle": "Richard Rufus"
+      },
+      {
+        "name": "Richard Shaw",
+        "wikipediaTitle": "Richard Shaw (footballer)"
+      },
+      {
+        "name": "Jonathan Greening",
+        "wikipediaTitle": "Jonathan Greening"
+      },
+      {
+        "name": "Chris Eagles",
+        "wikipediaTitle": "Chris Eagles"
+      },
+      {
+        "name": "Vince Grella",
+        "wikipediaTitle": "Vince Grella"
+      },
+      {
+        "name": "Marko Babić",
+        "wikipediaTitle": "Marko Babić"
+      },
+      {
+        "name": "Goran Vlaović",
+        "wikipediaTitle": "Goran Vlaović"
+      },
+      {
+        "name": "Lovre Kalinić",
+        "wikipediaTitle": "Lovre Kalinić"
+      },
+      {
+        "name": "Tomislav Butina",
+        "wikipediaTitle": "Tomislav Butina"
+      },
+      {
+        "name": "Vedran Runje",
+        "wikipediaTitle": "Vedran Runje"
+      },
+      {
+        "name": "Eric Maxim Choupo-Moting",
+        "wikipediaTitle": "Eric Maxim Choupo-Moting"
+      },
+      {
+        "name": "Xherdan Shaqiri",
+        "wikipediaTitle": "Xherdan Shaqiri"
+      },
+      {
+        "name": "Joe Allen",
+        "wikipediaTitle": "Joe Allen"
+      },
+      {
+        "name": "Anders Lindegaard",
+        "wikipediaTitle": "Anders Lindegaard"
+      },
+      {
+        "name": "Tomasz Kuszczak",
+        "wikipediaTitle": "Tomasz Kuszczak"
+      },
+      {
+        "name": "Ben Amos",
+        "wikipediaTitle": "Ben Amos"
+      },
+      {
+        "name": "Joel Pereira",
+        "wikipediaTitle": "Joel Pereira"
+      },
+      {
+        "name": "Bebé",
+        "wikipediaTitle": "Bebé"
+      },
+      {
+        "name": "Manucho",
+        "wikipediaTitle": "Manucho"
+      },
+      {
+        "name": "Ángelo Henríquez",
+        "wikipediaTitle": "Ángelo Henríquez"
+      },
+      {
+        "name": "Dong Fangzhuo",
+        "wikipediaTitle": "Dong Fangzhuo"
+      },
+      {
+        "name": "Zoran Tošić",
+        "wikipediaTitle": "Zoran Tošić"
+      },
+      {
+        "name": "Gabriel Obertan",
+        "wikipediaTitle": "Gabriel Obertan"
+      },
+      {
+        "name": "Federico Macheda",
+        "wikipediaTitle": "Federico Macheda"
+      },
+      {
+        "name": "Will Keane",
+        "wikipediaTitle": "Will Keane"
+      },
+      {
+        "name": "Darron Gibson",
+        "wikipediaTitle": "Darron Gibson"
+      },
+      {
+        "name": "Tom Cleverley",
+        "wikipediaTitle": "Tom Cleverley"
+      },
+      {
+        "name": "Adnan Januzaj",
+        "wikipediaTitle": "Adnan Januzaj"
+      },
+      {
+        "name": "James Wilson",
+        "wikipediaTitle": "James Wilson (English footballer)"
+      },
+      {
+        "name": "Nick Powell",
+        "wikipediaTitle": "Nick Powell"
+      },
+      {
+        "name": "Ravel Morrison",
+        "wikipediaTitle": "Ravel Morrison"
+      },
+      {
+        "name": "Florent Sinama Pongolle",
+        "wikipediaTitle": "Florent Sinama Pongolle"
+      },
+      {
+        "name": "Anthony Le Tallec",
+        "wikipediaTitle": "Anthony Le Tallec"
+      },
+      {
+        "name": "Djimi Traoré",
+        "wikipediaTitle": "Djimi Traoré"
+      },
+      {
+        "name": "Josemi",
+        "wikipediaTitle": "Josemi"
+      },
+      {
+        "name": "Antonio Núñez",
+        "wikipediaTitle": "Antonio Núñez (footballer)"
+      },
+      {
+        "name": "Damien Plessis",
+        "wikipediaTitle": "Damien Plessis"
+      },
+      {
+        "name": "Nabil El Zhar",
+        "wikipediaTitle": "Nabil El Zhar"
+      },
+      {
+        "name": "Christian Poulsen",
+        "wikipediaTitle": "Christian Poulsen"
+      },
+      {
+        "name": "Alberto Aquilani",
+        "wikipediaTitle": "Alberto Aquilani"
+      },
+      {
+        "name": "Jay Spearing",
+        "wikipediaTitle": "Jay Spearing"
+      },
+      {
+        "name": "Jordon Ibe",
+        "wikipediaTitle": "Jordon Ibe"
+      },
+      {
+        "name": "Rickie Lambert",
+        "wikipediaTitle": "Rickie Lambert"
+      },
+      {
+        "name": "Lazar Marković",
+        "wikipediaTitle": "Lazar Marković"
+      },
+      {
+        "name": "Fabio Borini",
+        "wikipediaTitle": "Fabio Borini"
+      },
+      {
+        "name": "Dani Pacheco",
+        "wikipediaTitle": "Dani Pacheco"
+      },
+      {
+        "name": "David N'Gog",
+        "wikipediaTitle": "David N'Gog"
+      },
+      {
+        "name": "Andre Wisdom",
+        "wikipediaTitle": "Andre Wisdom"
+      },
+      {
+        "name": "Martin Kelly",
+        "wikipediaTitle": "Martin Kelly (footballer)"
+      },
+      {
+        "name": "Jon Flanagan",
+        "wikipediaTitle": "Jon Flanagan"
+      },
+      {
+        "name": "Brad Smith",
+        "wikipediaTitle": "Brad Smith (footballer, born 1994)"
+      },
+      {
+        "name": "Jack Robinson",
+        "wikipediaTitle": "Jack Robinson (footballer, born 1993)"
+      },
+      {
+        "name": "Marko Grujić",
+        "wikipediaTitle": "Marko Grujić"
+      },
+      {
+        "name": "Kevin Stewart",
+        "wikipediaTitle": "Kevin Stewart (footballer)"
+      },
+      {
+        "name": "Neco Williams",
+        "wikipediaTitle": "Neco Williams"
+      },
+      {
+        "name": "Winston Bogarde",
+        "wikipediaTitle": "Winston Bogarde"
+      },
+      {
+        "name": "Asier del Horno",
+        "wikipediaTitle": "Asier del Horno"
+      },
+      {
+        "name": "Khalid Boulahrouz",
+        "wikipediaTitle": "Khalid Boulahrouz"
+      },
+      {
+        "name": "Tal Ben Haim",
+        "wikipediaTitle": "Tal Ben Haim"
+      },
+      {
+        "name": "Slobodan Rajković",
+        "wikipediaTitle": "Slobodan Rajković"
+      },
+      {
+        "name": "Jeffrey Bruma",
+        "wikipediaTitle": "Jeffrey Bruma"
+      },
+      {
+        "name": "Michael Mancienne",
+        "wikipediaTitle": "Michael Mancienne"
+      },
+      {
+        "name": "Sam Hutchinson",
+        "wikipediaTitle": "Sam Hutchinson"
+      },
+      {
+        "name": "Lucas Piazon",
+        "wikipediaTitle": "Lucas Piazon"
+      },
+      {
+        "name": "Ulises Dávila",
+        "wikipediaTitle": "Ulises Dávila"
+      },
+      {
+        "name": "Park Chu-young",
+        "wikipediaTitle": "Park Chu-young"
+      },
+      {
+        "name": "Ryo Miyaichi",
+        "wikipediaTitle": "Ryo Miyaichi"
+      },
+      {
+        "name": "Yaya Sanogo",
+        "wikipediaTitle": "Yaya Sanogo"
+      },
+      {
+        "name": "Wellington Silva",
+        "wikipediaTitle": "Wellington Silva (footballer, born 1993)"
+      },
+      {
+        "name": "Arturo Lupoli",
+        "wikipediaTitle": "Arturo Lupoli"
+      },
+      {
+        "name": "Quincy Owusu-Abeyie",
+        "wikipediaTitle": "Quincy Owusu-Abeyie"
+      },
+      {
+        "name": "Jérémie Aliadière",
+        "wikipediaTitle": "Jérémie Aliadière"
+      },
+      {
+        "name": "Anthony Stokes",
+        "wikipediaTitle": "Anthony Stokes"
+      },
+      {
+        "name": "Francis Jeffers",
+        "wikipediaTitle": "Francis Jeffers"
+      },
+      {
+        "name": "Fran Mérida",
+        "wikipediaTitle": "Fran Mérida"
+      },
+      {
+        "name": "Denílson",
+        "wikipediaTitle": "Denílson (footballer, born 1988)"
+      },
+      {
+        "name": "Håvard Nordtveit",
+        "wikipediaTitle": "Håvard Nordtveit"
+      },
+      {
+        "name": "Ignasi Miquel",
+        "wikipediaTitle": "Ignasi Miquel"
+      },
+      {
+        "name": "Sébastien Squillaci",
+        "wikipediaTitle": "Sébastien Squillaci"
+      },
+      {
+        "name": "Pascal Cygan",
+        "wikipediaTitle": "Pascal Cygan"
+      },
+      {
+        "name": "Johan Djourou",
+        "wikipediaTitle": "Johan Djourou"
+      },
+      {
+        "name": "Philippe Senderos",
+        "wikipediaTitle": "Philippe Senderos"
+      },
+      {
+        "name": "Justin Hoyte",
+        "wikipediaTitle": "Justin Hoyte"
+      },
+      {
+        "name": "Armand Traoré",
+        "wikipediaTitle": "Armand Traoré"
+      },
+      {
+        "name": "Emmanuel Frimpong",
+        "wikipediaTitle": "Emmanuel Frimpong"
+      },
+      {
+        "name": "Carl Jenkinson",
+        "wikipediaTitle": "Carl Jenkinson"
+      },
+      {
+        "name": "Krystian Bielik",
+        "wikipediaTitle": "Krystian Bielik"
+      },
+      {
+        "name": "Kyle Bartley",
+        "wikipediaTitle": "Kyle Bartley"
+      },
+      {
+        "name": "Henri Lansbury",
+        "wikipediaTitle": "Henri Lansbury"
+      },
+      {
+        "name": "Benik Afobe",
+        "wikipediaTitle": "Benik Afobe"
+      },
+      {
+        "name": "Chuba Akpom",
+        "wikipediaTitle": "Chuba Akpom"
+      },
+      {
+        "name": "Joel Campbell",
+        "wikipediaTitle": "Joel Campbell"
+      },
+      {
+        "name": "Lucas Pérez",
+        "wikipediaTitle": "Lucas Pérez"
+      },
+      {
+        "name": "Mathieu Debuchy",
+        "wikipediaTitle": "Mathieu Debuchy"
+      },
+      {
+        "name": "Dani Ceballos",
+        "wikipediaTitle": "Dani Ceballos"
+      },
+      {
+        "name": "Cédric Soares",
+        "wikipediaTitle": "Cédric Soares"
+      },
+      {
+        "name": "Vincent Janssen",
+        "wikipediaTitle": "Vincent Janssen"
+      },
+      {
+        "name": "Benjamin Stambouli",
+        "wikipediaTitle": "Benjamin Stambouli"
+      },
+      {
+        "name": "Vlad Chiricheș",
+        "wikipediaTitle": "Vlad Chiricheș"
+      },
+      {
+        "name": "Kevin Wimmer",
+        "wikipediaTitle": "Kevin Wimmer"
+      },
+      {
+        "name": "Gedson Fernandes",
+        "wikipediaTitle": "Gedson Fernandes"
+      },
+      {
+        "name": "Ryan Mason",
+        "wikipediaTitle": "Ryan Mason"
+      },
+      {
+        "name": "Tom Carroll",
+        "wikipediaTitle": "Tom Carroll"
+      },
+      {
+        "name": "Jake Livermore",
+        "wikipediaTitle": "Jake Livermore"
+      },
+      {
+        "name": "Harry Winks",
+        "wikipediaTitle": "Harry Winks"
+      },
+      {
+        "name": "Oliver Skipp",
+        "wikipediaTitle": "Oliver Skipp"
+      },
+      {
+        "name": "Josh Onomah",
+        "wikipediaTitle": "Josh Onomah"
+      },
+      {
+        "name": "Paul Stalteri",
+        "wikipediaTitle": "Paul Stalteri"
+      },
+      {
+        "name": "Reto Ziegler",
+        "wikipediaTitle": "Reto Ziegler"
+      },
+      {
+        "name": "Noé Pamarot",
+        "wikipediaTitle": "Noé Pamarot"
+      },
+      {
+        "name": "Erik Edman",
+        "wikipediaTitle": "Erik Edman"
+      },
+      {
+        "name": "Gilberto",
+        "wikipediaTitle": "Gilberto (footballer, born 1976)"
+      },
+      {
+        "name": "Andy Sinton",
+        "wikipediaTitle": "Andy Sinton"
+      },
+      {
+        "name": "Stephen Clemence",
+        "wikipediaTitle": "Stephen Clemence"
+      },
+      {
+        "name": "Sean Davis",
+        "wikipediaTitle": "Sean Davis (footballer, born 1979)"
+      },
+      {
+        "name": "Dean Marney",
+        "wikipediaTitle": "Dean Marney"
+      },
+      {
+        "name": "Valeri Bojinov",
+        "wikipediaTitle": "Valeri Bojinov"
+      },
+      {
+        "name": "Rolando Bianchi",
+        "wikipediaTitle": "Rolando Bianchi"
+      },
+      {
+        "name": "Jô",
+        "wikipediaTitle": "Jô"
+      },
+      {
+        "name": "Georgios Samaras",
+        "wikipediaTitle": "Georgios Samaras"
+      },
+      {
+        "name": "Bernardo Corradi",
+        "wikipediaTitle": "Bernardo Corradi"
+      },
+      {
+        "name": "Sylvinho",
+        "wikipediaTitle": "Sylvinho"
+      },
+      {
+        "name": "Javier Garrido",
+        "wikipediaTitle": "Javier Garrido"
+      },
+      {
+        "name": "Michael Ball",
+        "wikipediaTitle": "Michael Ball (footballer)"
+      },
+      {
+        "name": "Michael Johnson",
+        "wikipediaTitle": "Michael Johnson (footballer, born 1988)"
+      },
+      {
+        "name": "Ishmael Miller",
+        "wikipediaTitle": "Ishmael Miller"
+      },
+      {
+        "name": "Abdul Razak",
+        "wikipediaTitle": "Abdul Razak (footballer)"
+      },
+      {
+        "name": "John Guidetti",
+        "wikipediaTitle": "John Guidetti"
+      },
+      {
+        "name": "Patrick Roberts",
+        "wikipediaTitle": "Patrick Roberts"
+      },
+      {
+        "name": "Bruno Zuculini",
+        "wikipediaTitle": "Bruno Zuculini"
+      },
+      {
+        "name": "Jack Rodwell",
+        "wikipediaTitle": "Jack Rodwell"
+      },
+      {
+        "name": "Adam Johnson",
+        "wikipediaTitle": "Adam Johnson (footballer)"
+      },
+      {
+        "name": "Geovanni",
+        "wikipediaTitle": "Geovanni"
+      },
+      {
+        "name": "Felipe Anderson",
+        "wikipediaTitle": "Felipe Anderson"
+      },
+      {
+        "name": "Reece Oxford",
+        "wikipediaTitle": "Reece Oxford"
+      },
+      {
+        "name": "Toni Martínez",
+        "wikipediaTitle": "Toni Martínez"
+      },
+      {
+        "name": "Ashley Fletcher",
+        "wikipediaTitle": "Ashley Fletcher"
+      },
+      {
+        "name": "Sead Hakšabanović",
+        "wikipediaTitle": "Sead Hakšabanović"
+      },
+      {
+        "name": "Jonathan Spector",
+        "wikipediaTitle": "Jonathan Spector"
+      },
+      {
+        "name": "Pablo Armero",
+        "wikipediaTitle": "Pablo Armero"
+      },
+      {
+        "name": "Pablo Barrera",
+        "wikipediaTitle": "Pablo Barrera"
+      },
+      {
+        "name": "Sávio Nsereko",
+        "wikipediaTitle": "Sávio Nsereko"
+      },
+      {
+        "name": "Freddie Sears",
+        "wikipediaTitle": "Freddie Sears"
+      },
+      {
+        "name": "Modibo Maïga",
+        "wikipediaTitle": "Modibo Maïga"
+      },
+      {
+        "name": "Gökhan Töre",
+        "wikipediaTitle": "Gökhan Töre"
+      },
+      {
+        "name": "Jonathan Calleri",
+        "wikipediaTitle": "Jonathan Calleri"
+      },
+      {
+        "name": "Pedro Obiang",
+        "wikipediaTitle": "Pedro Obiang"
+      },
+      {
+        "name": "Chinedu Obasi",
+        "wikipediaTitle": "Chinedu Obasi"
+      },
+      {
+        "name": "Alessandro Diamanti",
+        "wikipediaTitle": "Alessandro Diamanti"
+      },
+      {
+        "name": "Luis Boa Morte",
+        "wikipediaTitle": "Luis Boa Morte"
+      },
+      {
+        "name": "Diniyar Bilyaletdinov",
+        "wikipediaTitle": "Diniyar Bilyaletdinov"
+      },
+      {
+        "name": "Andy van der Meyde",
+        "wikipediaTitle": "Andy van der Meyde"
+      },
+      {
+        "name": "Alex Nyarko",
+        "wikipediaTitle": "Alex Nyarko"
+      },
+      {
+        "name": "João Silva",
+        "wikipediaTitle": "João Silva (footballer, born 1990)"
+      },
+      {
+        "name": "Denis Stracqualursi",
+        "wikipediaTitle": "Denis Stracqualursi"
+      },
+      {
+        "name": "Apostolos Vellios",
+        "wikipediaTitle": "Apostolos Vellios"
+      },
+      {
+        "name": "Lacina Traoré",
+        "wikipediaTitle": "Lacina Traoré"
+      },
+      {
+        "name": "Henry Onyekuru",
+        "wikipediaTitle": "Henry Onyekuru"
+      },
+      {
+        "name": "Sandro Ramírez",
+        "wikipediaTitle": "Sandro Ramírez"
+      },
+      {
+        "name": "Shani Tarashaj",
+        "wikipediaTitle": "Shani Tarashaj"
+      },
+      {
+        "name": "Muhamed Bešić",
+        "wikipediaTitle": "Muhamed Bešić"
+      },
+      {
+        "name": "Beni Baningime",
+        "wikipediaTitle": "Beni Baningime"
+      },
+      {
+        "name": "Cuco Martina",
+        "wikipediaTitle": "Cuco Martina"
+      },
+      {
+        "name": "Mason Holgate",
+        "wikipediaTitle": "Mason Holgate"
+      },
+      {
+        "name": "Matthew Pennington",
+        "wikipediaTitle": "Matthew Pennington"
+      },
+      {
+        "name": "Ramiro Funes Mori",
+        "wikipediaTitle": "Ramiro Funes Mori"
+      },
+      {
+        "name": "Magaye Gueye",
+        "wikipediaTitle": "Magaye Gueye"
+      },
+      {
+        "name": "James Vaughan",
+        "wikipediaTitle": "James Vaughan (footballer, born 1988)"
+      },
+      {
+        "name": "Philippe Sandler",
+        "wikipediaTitle": "Philippe Sandler"
+      },
+      {
+        "name": "Arijanet Murić",
+        "wikipediaTitle": "Arijanet Murić"
+      },
+      {
+        "name": "Florian Lejeune",
+        "wikipediaTitle": "Florian Lejeune"
+      },
+      {
+        "name": "Jack Cork",
+        "wikipediaTitle": "Jack Cork"
+      },
+      {
+        "name": "Jack Collison",
+        "wikipediaTitle": "Jack Collison"
+      },
+      {
+        "name": "Jack Colback",
+        "wikipediaTitle": "Jack Colback"
+      },
+      {
+        "name": "Jack Hunt",
+        "wikipediaTitle": "Jack Hunt (footballer)"
+      },
+      {
+        "name": "Adam Matthews",
+        "wikipediaTitle": "Adam Matthews"
+      },
+      {
+        "name": "Billy Jones",
+        "wikipediaTitle": "Billy Jones (footballer, born 1987)"
+      },
+      {
+        "name": "Ji Dong-won",
+        "wikipediaTitle": "Ji Dong-won"
+      },
+      {
+        "name": "Connor Wickham",
+        "wikipediaTitle": "Connor Wickham"
+      },
+      {
+        "name": "Danny Graham",
+        "wikipediaTitle": "Danny Graham (footballer)"
+      },
+      {
+        "name": "Jozy Altidore",
+        "wikipediaTitle": "Jozy Altidore"
+      },
+      {
+        "name": "Fraizer Campbell",
+        "wikipediaTitle": "Fraizer Campbell"
+      },
+      {
+        "name": "David Vaughan",
+        "wikipediaTitle": "David Vaughan (footballer)"
+      },
+      {
+        "name": "Duncan Watmore",
+        "wikipediaTitle": "Duncan Watmore"
+      },
+      {
+        "name": "Kieran Richardson",
+        "wikipediaTitle": "Kieran Richardson"
+      },
+      {
+        "name": "Keiren Westwood",
+        "wikipediaTitle": "Keiren Westwood"
+      },
+      {
+        "name": "Costel Pantilimon",
+        "wikipediaTitle": "Costel Pantilimon"
+      },
+      {
+        "name": "Vito Mannone",
+        "wikipediaTitle": "Vito Mannone"
+      },
+      {
+        "name": "Marcos Angeleri",
+        "wikipediaTitle": "Marcos Angeleri"
+      },
+      {
+        "name": "Santiago Vergini",
+        "wikipediaTitle": "Santiago Vergini"
+      },
+      {
+        "name": "Ondřej Čelůstka",
+        "wikipediaTitle": "Ondřej Čelůstka"
+      },
+      {
+        "name": "Cabral",
+        "wikipediaTitle": "Cabral (footballer)"
+      },
+      {
+        "name": "Charis Mavrias",
+        "wikipediaTitle": "Charis Mavrias"
+      },
+      {
+        "name": "Emanuele Giaccherini",
+        "wikipediaTitle": "Emanuele Giaccherini"
+      },
+      {
+        "name": "Valentin Roberge",
+        "wikipediaTitle": "Valentin Roberge"
+      },
+      {
+        "name": "Ignacio Scocco",
+        "wikipediaTitle": "Ignacio Scocco"
+      },
+      {
+        "name": "Jerzy Dudek",
+        "wikipediaTitle": "Jerzy Dudek"
+      },
+      {
+        "name": "Chris Kirkland",
+        "wikipediaTitle": "Chris Kirkland"
+      },
+      {
+        "name": "Scott Carson",
+        "wikipediaTitle": "Scott Carson"
+      },
+      {
+        "name": "Carlo Cudicini",
+        "wikipediaTitle": "Carlo Cudicini"
+      },
+      {
+        "name": "Marco Amelia",
+        "wikipediaTitle": "Marco Amelia"
+      },
+      {
+        "name": "Marco Storari",
+        "wikipediaTitle": "Marco Storari"
+      },
+      {
+        "name": "Luca Castellazzi",
+        "wikipediaTitle": "Luca Castellazzi"
+      },
+      {
+        "name": "Alberto Fontana",
+        "wikipediaTitle": "Alberto Fontana (footballer, born 1967)"
+      },
+      {
+        "name": "Antonio Chimenti",
+        "wikipediaTitle": "Antonio Chimenti"
+      },
+      {
+        "name": "Nicola Leali",
+        "wikipediaTitle": "Nicola Leali"
+      },
+      {
+        "name": "Emiliano Viviano",
+        "wikipediaTitle": "Emiliano Viviano"
+      },
+      {
+        "name": "Luigi Sepe",
+        "wikipediaTitle": "Luigi Sepe"
+      },
+      {
+        "name": "Antonio Mirante",
+        "wikipediaTitle": "Antonio Mirante"
+      },
+      {
+        "name": "Federico Marchetti",
+        "wikipediaTitle": "Federico Marchetti"
+      },
+      {
+        "name": "Stefano Sorrentino",
+        "wikipediaTitle": "Stefano Sorrentino"
+      },
+      {
+        "name": "Albano Bizzarri",
+        "wikipediaTitle": "Albano Bizzarri"
+      },
+      {
+        "name": "Juan Pablo Carrizo",
+        "wikipediaTitle": "Juan Pablo Carrizo"
+      },
+      {
+        "name": "Juan Musso",
+        "wikipediaTitle": "Juan Musso"
+      },
+      {
+        "name": "Pierluigi Gollini",
+        "wikipediaTitle": "Pierluigi Gollini"
+      },
+      {
+        "name": "Rubén Blanco",
+        "wikipediaTitle": "Rubén Blanco"
+      },
+      {
+        "name": "Sergio Asenjo",
+        "wikipediaTitle": "Sergio Asenjo"
+      },
+      {
+        "name": "Roberto Jiménez",
+        "wikipediaTitle": "Roberto Jiménez (footballer, born 1986)"
+      },
+      {
+        "name": "Diego López",
+        "wikipediaTitle": "Diego López (footballer, born 1981)"
+      },
+      {
+        "name": "Andrés Palop",
+        "wikipediaTitle": "Andrés Palop"
+      },
+      {
+        "name": "José Manuel Pinto",
+        "wikipediaTitle": "José Manuel Pinto"
+      },
+      {
+        "name": "Esteban",
+        "wikipediaTitle": "Esteban Suárez"
+      },
+      {
+        "name": "Andrés Fernández",
+        "wikipediaTitle": "Andrés Fernández"
+      },
+      {
+        "name": "Joel Robles",
+        "wikipediaTitle": "Joel Robles"
+      },
+      {
+        "name": "Adrián",
+        "wikipediaTitle": "Adrián (footballer)"
+      },
+      {
+        "name": "Kiko Casilla",
+        "wikipediaTitle": "Kiko Casilla"
+      },
+      {
+        "name": "Sergio Rico",
+        "wikipediaTitle": "Sergio Rico"
+      },
+      {
+        "name": "Antonio Adán",
+        "wikipediaTitle": "Antonio Adán"
+      },
+      {
+        "name": "Roberto Bonano",
+        "wikipediaTitle": "Roberto Bonano"
+      },
+      {
+        "name": "Roberto Abbondanzieri",
+        "wikipediaTitle": "Roberto Abbondanzieri"
+      },
+      {
+        "name": "Miguel Ángel Moyá",
+        "wikipediaTitle": "Miguel Ángel Moyá"
+      },
+      {
+        "name": "Javi Varas",
+        "wikipediaTitle": "Javi Varas"
+      },
+      {
+        "name": "Vicente Guaita",
+        "wikipediaTitle": "Vicente Guaita"
+      },
+      {
+        "name": "Siem de Jong",
+        "wikipediaTitle": "Siem de Jong"
+      },
+      {
+        "name": "Yoan Gouffran",
+        "wikipediaTitle": "Yoan Gouffran"
+      },
+      {
+        "name": "Sylvain Marveaux",
+        "wikipediaTitle": "Sylvain Marveaux"
+      },
+      {
+        "name": "Romain Amalfitano",
+        "wikipediaTitle": "Romain Amalfitano"
+      },
+      {
+        "name": "Morgan Amalfitano",
+        "wikipediaTitle": "Morgan Amalfitano"
+      },
+      {
+        "name": "Massadio Haïdara",
+        "wikipediaTitle": "Massadio Haïdara"
+      },
+      {
+        "name": "Mapou Yanga-Mbiwa",
+        "wikipediaTitle": "Mapou Yanga-Mbiwa"
+      },
+      {
+        "name": "Mike Williamson",
+        "wikipediaTitle": "Mike Williamson"
+      },
+      {
+        "name": "Paul Dummett",
+        "wikipediaTitle": "Paul Dummett"
+      },
+      {
+        "name": "James Perch",
+        "wikipediaTitle": "James Perch"
+      },
+      {
+        "name": "Danny Guthrie",
+        "wikipediaTitle": "Danny Guthrie"
+      },
+      {
+        "name": "Kazenga LuaLua",
+        "wikipediaTitle": "Kazenga LuaLua"
+      },
+      {
+        "name": "Cheick Diabaté",
+        "wikipediaTitle": "Cheick Diabaté"
+      },
+      {
+        "name": "Albert Luque",
+        "wikipediaTitle": "Albert Luque"
+      },
+      {
+        "name": "Ignacio González",
+        "wikipediaTitle": "Ignacio González (footballer, born 1982)"
+      },
+      {
+        "name": "Henri Saivet",
+        "wikipediaTitle": "Henri Saivet"
+      },
+      {
+        "name": "Emmanuel Rivière",
+        "wikipediaTitle": "Emmanuel Rivière"
+      },
+      {
+        "name": "Facundo Ferreyra",
+        "wikipediaTitle": "Facundo Ferreyra"
+      },
+      {
+        "name": "Florian Thauvin",
+        "wikipediaTitle": "Florian Thauvin"
+      },
+      {
+        "name": "Rémy Cabella",
+        "wikipediaTitle": "Rémy Cabella"
+      },
+      {
+        "name": "Sylvain Distin",
+        "wikipediaTitle": "Sylvain Distin"
+      },
+      {
+        "name": "Julien Faubert",
+        "wikipediaTitle": "Julien Faubert"
+      },
+      {
+        "name": "Hérita Ilunga",
+        "wikipediaTitle": "Hérita Ilunga"
+      },
+      {
+        "name": "John Paintsil",
+        "wikipediaTitle": "John Paintsil"
+      },
+      {
+        "name": "George McCartney",
+        "wikipediaTitle": "George McCartney"
+      },
+      {
+        "name": "Guy Demel",
+        "wikipediaTitle": "Guy Demel"
+      },
+      {
+        "name": "Răzvan Raț",
+        "wikipediaTitle": "Răzvan Raț"
+      },
+      {
+        "name": "Bafétimbi Gomis",
+        "wikipediaTitle": "Bafétimbi Gomis"
+      },
+      {
+        "name": "Borja Bastón",
+        "wikipediaTitle": "Borja Bastón"
+      },
+      {
+        "name": "Roque Mesa",
+        "wikipediaTitle": "Roque Mesa"
+      },
+      {
+        "name": "Sam Clucas",
+        "wikipediaTitle": "Sam Clucas"
+      },
+      {
+        "name": "Franck Tabanou",
+        "wikipediaTitle": "Franck Tabanou"
+      },
+      {
+        "name": "Alberto Paloschi",
+        "wikipediaTitle": "Alberto Paloschi"
+      },
+      {
+        "name": "Jordi Amat",
+        "wikipediaTitle": "Jordi Amat"
+      },
+      {
+        "name": "Fernando Amorebieta",
+        "wikipediaTitle": "Fernando Amorebieta"
+      },
+      {
+        "name": "Ricky van Wolfswinkel",
+        "wikipediaTitle": "Ricky van Wolfswinkel"
+      },
+      {
+        "name": "Gary Hooper",
+        "wikipediaTitle": "Gary Hooper"
+      },
+      {
+        "name": "Robbie Brady",
+        "wikipediaTitle": "Robbie Brady"
+      },
+      {
+        "name": "Timm Klose",
+        "wikipediaTitle": "Timm Klose"
+      },
+      {
+        "name": "Anthony Pilkington",
+        "wikipediaTitle": "Anthony Pilkington"
+      },
+      {
+        "name": "Elliott Bennett",
+        "wikipediaTitle": "Elliott Bennett"
+      },
+      {
+        "name": "Leroy Fer",
+        "wikipediaTitle": "Leroy Fer"
+      },
+      {
+        "name": "Alexander Tettey",
+        "wikipediaTitle": "Alexander Tettey"
+      },
+      {
+        "name": "Milot Rashica",
+        "wikipediaTitle": "Milot Rashica"
+      },
+      {
+        "name": "Josh Sargent",
+        "wikipediaTitle": "Josh Sargent"
+      },
+      {
+        "name": "Christos Tzolis",
+        "wikipediaTitle": "Christos Tzolis"
+      },
+      {
+        "name": "Ozan Kabak",
+        "wikipediaTitle": "Ozan Kabak"
+      },
+      {
+        "name": "Ben Gibson",
+        "wikipediaTitle": "Ben Gibson"
+      },
+      {
+        "name": "Mathias Normann",
+        "wikipediaTitle": "Mathias Normann"
+      },
+      {
+        "name": "Pierre Lees-Melou",
+        "wikipediaTitle": "Pierre Lees-Melou"
+      },
+      {
+        "name": "Oussama Assaidi",
+        "wikipediaTitle": "Oussama Assaidi"
+      },
+      {
+        "name": "Marc Muniesa",
+        "wikipediaTitle": "Marc Muniesa"
+      },
+      {
+        "name": "Ibrahim Afellay",
+        "wikipediaTitle": "Ibrahim Afellay"
+      },
+      {
+        "name": "Erik Pieters",
+        "wikipediaTitle": "Erik Pieters"
+      },
+      {
+        "name": "Marc Wilson",
+        "wikipediaTitle": "Marc Wilson (Irish footballer)"
+      },
+      {
+        "name": "Danny Collins",
+        "wikipediaTitle": "Danny Collins (footballer)"
+      },
+      {
+        "name": "Andy Wilkinson",
+        "wikipediaTitle": "Andy Wilkinson"
+      },
+      {
+        "name": "Phil Bardsley",
+        "wikipediaTitle": "Phil Bardsley"
+      },
+      {
+        "name": "Geoff Cameron",
+        "wikipediaTitle": "Geoff Cameron"
+      },
+      {
+        "name": "Brek Shea",
+        "wikipediaTitle": "Brek Shea"
+      },
+      {
+        "name": "Philipp Wollscheid",
+        "wikipediaTitle": "Philipp Wollscheid"
+      },
+      {
+        "name": "Darren Randolph",
+        "wikipediaTitle": "Darren Randolph"
+      },
+      {
+        "name": "Colin Doyle",
+        "wikipediaTitle": "Colin Doyle (footballer)"
+      },
+      {
+        "name": "Maik Taylor",
+        "wikipediaTitle": "Maik Taylor"
+      },
+      {
+        "name": "Roy Carroll",
+        "wikipediaTitle": "Roy Carroll"
+      },
+      {
+        "name": "Mart Poom",
+        "wikipediaTitle": "Mart Poom"
+      },
+      {
+        "name": "Thomas Myhre",
+        "wikipediaTitle": "Thomas Myhre"
+      },
+      {
+        "name": "Lars Hirschfeld",
+        "wikipediaTitle": "Lars Hirschfeld"
+      },
+      {
+        "name": "Jan Laštůvka",
+        "wikipediaTitle": "Jan Laštůvka"
+      },
+      {
+        "name": "Ján Mucha",
+        "wikipediaTitle": "Ján Mucha"
+      },
+      {
+        "name": "Lars Jacobsen",
+        "wikipediaTitle": "Lars Jacobsen"
+      },
+      {
+        "name": "Zat Knight",
+        "wikipediaTitle": "Zat Knight"
+      },
+      {
+        "name": "Titus Bramble",
+        "wikipediaTitle": "Titus Bramble"
+      },
+      {
+        "name": "Andy O'Brien",
+        "wikipediaTitle": "Andy O'Brien"
+      },
+      {
+        "name": "Andy Griffin",
+        "wikipediaTitle": "Andy Griffin"
+      },
+      {
+        "name": "Andy Dawson",
+        "wikipediaTitle": "Andy Dawson (footballer)"
+      },
+      {
+        "name": "Ian Ashbee",
+        "wikipediaTitle": "Ian Ashbee"
+      },
+      {
+        "name": "George Boateng",
+        "wikipediaTitle": "George Boateng"
+      },
+      {
+        "name": "Kamil Zayatte",
+        "wikipediaTitle": "Kamil Zayatte"
+      },
+      {
+        "name": "Anthony Gardner",
+        "wikipediaTitle": "Anthony Gardner"
+      },
+      {
+        "name": "Ibrahima Sonko",
+        "wikipediaTitle": "Ibrahima Sonko"
+      },
+      {
+        "name": "Ivar Ingimarsson",
+        "wikipediaTitle": "Ivar Ingimarsson"
+      },
+      {
+        "name": "Brynjar Gunnarsson",
+        "wikipediaTitle": "Brynjar Gunnarsson"
+      },
+      {
+        "name": "Gylfi Einarsson",
+        "wikipediaTitle": "Gylfi Einarsson"
+      },
+      {
+        "name": "Hermann Hreiðarsson",
+        "wikipediaTitle": "Hermann Hreiðarsson"
+      },
+      {
+        "name": "Heiðar Helguson",
+        "wikipediaTitle": "Heiðar Helguson"
+      },
+      {
+        "name": "Stern John",
+        "wikipediaTitle": "Stern John"
+      },
+      {
+        "name": "Jason Scotland",
+        "wikipediaTitle": "Jason Scotland"
+      },
+      {
+        "name": "Kenwyne Jones",
+        "wikipediaTitle": "Kenwyne Jones"
+      },
+      {
+        "name": "Simeon Jackson",
+        "wikipediaTitle": "Simeon Jackson"
+      },
+      {
+        "name": "Ricardo Gardner",
+        "wikipediaTitle": "Ricardo Gardner"
+      },
+      {
+        "name": "Fitz Hall",
+        "wikipediaTitle": "Fitz Hall"
+      },
+      {
+        "name": "Daryl Murphy",
+        "wikipediaTitle": "Daryl Murphy"
+      },
+      {
+        "name": "Daryl Janmaat",
+        "wikipediaTitle": "Daryl Janmaat"
+      },
+      {
+        "name": "Joey O'Brien",
+        "wikipediaTitle": "Joey O'Brien"
+      },
+      {
+        "name": "Joey Gudjonsson",
+        "wikipediaTitle": "Jóhannes Karl Guðjónsson"
+      },
+      {
+        "name": "Ákos Buzsáky",
+        "wikipediaTitle": "Ákos Buzsáky"
+      },
+      {
+        "name": "Tamás Priskin",
+        "wikipediaTitle": "Tamás Priskin"
+      },
+      {
+        "name": "Gábor Király",
+        "wikipediaTitle": "Gábor Király"
+      },
+      {
+        "name": "Zoltán Gera",
+        "wikipediaTitle": "Zoltán Gera"
+      },
+      {
+        "name": "Szabolcs Huszti",
+        "wikipediaTitle": "Szabolcs Huszti"
+      },
+      {
+        "name": "Zoltán Stieber",
+        "wikipediaTitle": "Zoltán Stieber"
+      },
+      {
+        "name": "Krisztián Németh",
+        "wikipediaTitle": "Krisztián Németh"
+      },
+      {
+        "name": "Viktor Fischer",
+        "wikipediaTitle": "Viktor Fischer"
+      },
+      {
+        "name": "Lucas Andersen",
+        "wikipediaTitle": "Lucas Andersen"
+      },
+      {
+        "name": "Nicklas Helenius",
+        "wikipediaTitle": "Nicklas Helenius"
+      },
+      {
+        "name": "Andreas Cornelius",
+        "wikipediaTitle": "Andreas Cornelius"
+      },
+      {
+        "name": "Kenneth Zohore",
+        "wikipediaTitle": "Kenneth Zohore"
+      },
+      {
+        "name": "Nicolai Jørgensen",
+        "wikipediaTitle": "Nicolai Jørgensen"
+      },
+      {
+        "name": "Nicklas Pedersen",
+        "wikipediaTitle": "Nicklas Pedersen"
+      },
+      {
+        "name": "Michael Krohn-Dehli",
+        "wikipediaTitle": "Michael Krohn-Dehli"
+      },
+      {
+        "name": "Thomas Kahlenberg",
+        "wikipediaTitle": "Thomas Kahlenberg"
+      },
+      {
+        "name": "Lasse Schöne",
+        "wikipediaTitle": "Lasse Schöne"
+      },
+      {
+        "name": "Jakob Poulsen",
+        "wikipediaTitle": "Jakob Poulsen"
+      },
+      {
+        "name": "Daniel Wass",
+        "wikipediaTitle": "Daniel Wass"
+      },
+      {
+        "name": "Thomas Delaney",
+        "wikipediaTitle": "Thomas Delaney"
+      },
+      {
+        "name": "Pierre-Emile Højbjerg",
+        "wikipediaTitle": "Pierre-Emile Højbjerg"
+      },
+      {
+        "name": "Jens Stryger Larsen",
+        "wikipediaTitle": "Jens Stryger Larsen"
+      },
+      {
+        "name": "Rasmus Elm",
+        "wikipediaTitle": "Rasmus Elm"
+      },
+      {
+        "name": "Pontus Wernbloom",
+        "wikipediaTitle": "Pontus Wernbloom"
+      },
+      {
+        "name": "Kim Källström",
+        "wikipediaTitle": "Kim Källström"
+      },
+      {
+        "name": "Anders Svensson",
+        "wikipediaTitle": "Anders Svensson"
+      },
+      {
+        "name": "Andreas Isaksson",
+        "wikipediaTitle": "Andreas Isaksson"
+      },
+      {
+        "name": "Johan Elmander",
+        "wikipediaTitle": "Johan Elmander"
+      },
+      {
+        "name": "Ola Toivonen",
+        "wikipediaTitle": "Ola Toivonen"
+      },
+      {
+        "name": "Marcus Berg",
+        "wikipediaTitle": "Marcus Berg"
+      },
+      {
+        "name": "Markus Rosenberg",
+        "wikipediaTitle": "Markus Rosenberg"
+      },
+      {
+        "name": "Alexander Farnerud",
+        "wikipediaTitle": "Alexander Farnerud"
+      },
+      {
+        "name": "Pontus Farnerud",
+        "wikipediaTitle": "Pontus Farnerud"
+      },
+      {
+        "name": "Oscar Wendt",
+        "wikipediaTitle": "Oscar Wendt"
+      },
+      {
+        "name": "Behrang Safari",
+        "wikipediaTitle": "Behrang Safari"
+      },
+      {
+        "name": "Sebastian Larsson",
+        "wikipediaTitle": "Sebastian Larsson"
+      },
+      {
+        "name": "Sebastian Eguren",
+        "wikipediaTitle": "Sebastian Eguren"
+      },
+      {
+        "name": "Albin Ekdal",
+        "wikipediaTitle": "Albin Ekdal"
+      },
+      {
+        "name": "Oscar Hiljemark",
+        "wikipediaTitle": "Oscar Hiljemark"
+      },
+      {
+        "name": "Alexander Kačaniklić",
+        "wikipediaTitle": "Alexander Kačaniklić"
+      },
+      {
+        "name": "Sam Larsson",
+        "wikipediaTitle": "Sam Larsson"
+      },
+      {
+        "name": "Jimmy Durmaz",
+        "wikipediaTitle": "Jimmy Durmaz"
+      },
+      {
+        "name": "Isaac Kiese Thelin",
+        "wikipediaTitle": "Isaac Kiese Thelin"
+      },
+      {
+        "name": "Robin Quaison",
+        "wikipediaTitle": "Robin Quaison"
+      },
+      {
+        "name": "Muamer Tanković",
+        "wikipediaTitle": "Muamer Tanković"
+      },
+      {
+        "name": "Kristoffer Olsson",
+        "wikipediaTitle": "Kristoffer Olsson"
+      }
+    ]
+  },
+  "identityResolution": {
+    "verifiedCandidates": 1013,
+    "totalCandidates": 1703,
+    "unresolvedTitles": 690
+  },
+  "selectionNotes": "Easy: broadly recognized stars and iconic 1990s–2020s names. Medium: established internationals and familiar club regulars. Hard: recognizable role players, journeymen, and forgotten transfers; lower-league-only filler excluded. Editorial tiers remain subject to eligibility filtering."
+}

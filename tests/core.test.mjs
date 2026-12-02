@@ -1,10 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  getDayKey, getNextReset, selectDailyPuzzles, newRound, getBasePoints,
+  getDayKey, getNextReset, selectDailyPuzzles, validateCalendar, ScheduleUnavailableError, newRound, getBasePoints,
   getRoundScore, guessPlayer, revealTeammate, useMapHint, normalizeName,
   calculatePenalty, calculateMapBonus, haversine, getRevealedClues, getHintTargets,
-  EXACT_MAP_RADIUS_KM, EXACT_MAP_BONUS, MAX_BASE_POINTS,
+  EXACT_MAP_RADIUS_KM, MAP_FREE_RADIUS_KM, EXACT_MAP_BONUS, MAX_BASE_POINTS,
 } from '../dist/core.js';
 
 function fixture(difficulty = 'easy', suffix = 'one') {
@@ -22,9 +22,28 @@ function fixture(difficulty = 'easy', suffix = 'one') {
   };
 }
 
-function bank() {
+function bank(count = 7) {
   return ['easy', 'medium', 'hard'].flatMap(difficulty =>
-    Array.from({ length: 7 }, (_, index) => fixture(difficulty, String(index))));
+    Array.from({ length: count }, (_, index) => fixture(difficulty, String(index))));
+}
+
+function calendarEntry(puzzles) {
+  return Object.fromEntries(puzzles.map(puzzle => [puzzle.difficulty, puzzle.id]));
+}
+
+function fixtureCalendar(puzzles, count = 7, start = '2026-12-03') {
+  const days = {};
+  for (let index = 0; index < count; index += 1) {
+    const key = new Date(Date.parse(`${start}T00:00:00Z`) + index * 86400000).toISOString().slice(0, 10);
+    days[key] = calendarEntry(['easy', 'medium', 'hard'].map(difficulty =>
+      puzzles.filter(puzzle => puzzle.difficulty === difficulty)[index]));
+  }
+  return { schemaVersion: 1, days };
+}
+
+function replacementVariant(previous, suffix) {
+  return { ...previous, id: `${previous.id}-${suffix}`,
+    clues: previous.clues.map((clue, index) => ({ ...clue, id: `${suffix}-clue-${index}`, name: `${suffix} Teammate ${index}` })) };
 }
 
 function freezeDeep(value) {
@@ -64,32 +83,110 @@ test('invalid dates and impossible calendar keys are rejected', () => {
   assert.throws(() => selectDailyPuzzles(bank(), '12/01/2026'), /YYYY-MM-DD/);
 });
 
-test('daily set is deterministic, reorder-independent, and cycles all seven per difficulty', () => {
+test('dated selection is stable when the bank is reordered or expanded', () => {
   const puzzles = bank();
-  const first = selectDailyPuzzles(puzzles, '2026-12-01');
-  assert.deepEqual(first, selectDailyPuzzles([...puzzles].reverse(), '2026-12-01'));
+  const calendar = fixtureCalendar(puzzles);
+  const first = selectDailyPuzzles(puzzles, '2026-12-03', calendar);
+  assert.deepEqual(first, selectDailyPuzzles([...puzzles].reverse(), '2026-12-03', calendar));
+  assert.deepEqual(first, selectDailyPuzzles([...puzzles, fixture('easy', 'newly-added')], '2026-12-03', calendar));
   assert.deepEqual(first.map(p => p.difficulty), ['easy', 'medium', 'hard']);
   assert.equal(new Set(first.map(p => p.answer.id)).size, 3);
-  for (let difficultyIndex = 0; difficultyIndex < 3; difficultyIndex += 1) {
-    const ids = Array.from({ length: 7 }, (_, i) =>
-      selectDailyPuzzles(puzzles, `2026-12-0${i + 1}`)[difficultyIndex].id);
-    assert.equal(new Set(ids).size, 7);
-    assert.equal(selectDailyPuzzles(puzzles, '2026-12-08')[difficultyIndex].id, ids[0]);
-  }
+  // A compact client only needs to hydrate the three referenced variants.
+  assert.deepEqual(selectDailyPuzzles(first, '2026-12-03', calendar), first);
+  assert.deepEqual(validateCalendar(puzzles, calendar).perDifficulty.easy, { scheduledDays: 7, distinctAnswers: 7 });
 });
 
-test('daily selection avoids the same player across difficulties and rejects impossible banks', () => {
+test('dated selection rejects bad references and duplicate answers instead of substituting puzzles', () => {
   const puzzles = bank();
-  const initiallyChosen = selectDailyPuzzles(puzzles, '2026-12-01');
+  const calendar = fixtureCalendar(puzzles);
+  const initiallyChosen = selectDailyPuzzles(puzzles, '2026-12-03', calendar);
   initiallyChosen[1].answer.id = initiallyChosen[0].answer.id;
-  const chosen = selectDailyPuzzles(puzzles, '2026-12-01');
-  assert.equal(new Set(chosen.map(p => p.answer.id)).size, 3);
-  assert.notEqual(chosen[1].id, initiallyChosen[1].id);
-  assert.throws(() => selectDailyPuzzles([fixture()], '2026-12-01'), /No medium/);
-  assert.throws(() => selectDailyPuzzles([...puzzles, puzzles[0]], '2026-12-01'), /Duplicate puzzle/);
-  const impossible = ['easy', 'medium', 'hard'].map(difficulty => fixture(difficulty));
-  impossible.forEach(puzzle => { puzzle.answer.id = 'same-player'; });
-  assert.throws(() => selectDailyPuzzles(impossible, '2026-12-01'), /distinct/);
+  assert.throws(() => selectDailyPuzzles(puzzles, '2026-12-03', calendar), /distinct/);
+  assert.throws(() => selectDailyPuzzles([], '2026-12-03', calendar), /Missing easy/);
+  assert.throws(() => selectDailyPuzzles([...puzzles, puzzles[0]], '2026-12-03', calendar), /Duplicate puzzle/);
+  const wrongTier = fixtureCalendar(bank());
+  wrongTier.days['2026-12-03'].easy = wrongTier.days['2026-12-03'].hard;
+  assert.throws(() => selectDailyPuzzles(bank(), '2026-12-03', wrongTier), /Wrong difficulty/);
+});
+
+test('missing, absent and exhausted dates produce typed errors without looping', () => {
+  const puzzles = bank();
+  const calendar = fixtureCalendar(puzzles);
+  for (const [date, suppliedCalendar, code] of [
+    ['2026-12-03', undefined, 'SCHEDULE_MISSING'],
+    ['2026-12-02', calendar, 'SCHEDULE_UNAVAILABLE'],
+    ['2026-12-10', calendar, 'SCHEDULE_EXHAUSTED'],
+  ]) {
+    assert.throws(() => selectDailyPuzzles(puzzles, date, suppliedCalendar), error =>
+      error instanceof ScheduleUnavailableError && error.code === code && error.dateKey === date);
+  }
+  delete calendar.days['2026-12-05'];
+  assert.throws(() => selectDailyPuzzles(puzzles, '2026-12-05', calendar), error =>
+    error.code === 'SCHEDULE_UNAVAILABLE' && error.firstDate === '2026-12-03' && error.lastDate === '2026-12-09');
+  assert.throws(() => validateCalendar(puzzles, calendar), /gap/);
+});
+
+test('calendar extensions preserve published slots and do not rewrite earlier days', () => {
+  const puzzles = bank();
+  const previousCalendar = fixtureCalendar(puzzles, 3);
+  const extended = fixtureCalendar(puzzles, 7);
+  assert.equal(validateCalendar(puzzles, extended, { previousCalendar }).dayCount, 7);
+  const rewritten = JSON.parse(JSON.stringify(extended));
+  rewritten.days['2026-12-03'].easy = rewritten.days['2026-12-04'].easy;
+  assert.throws(() => validateCalendar(puzzles, rewritten, { previousCalendar }), /Published calendar slot changed/);
+  delete rewritten.days['2026-12-03'];
+  assert.throws(() => validateCalendar(puzzles, rewritten, { previousCalendar }), /Published calendar slot changed/);
+});
+
+test('a complete year contains at least 365 distinct mystery answers per tier', () => {
+  const puzzles = bank(365);
+  const calendar = fixtureCalendar(puzzles, 365);
+  const stats = validateCalendar(puzzles, calendar, { minDistinctAnswersPerDifficulty: 365 });
+  assert.equal(stats.dayCount, 365);
+  assert.equal(stats.scheduledPuzzles, 1095);
+  assert.equal(stats.distinctAnswers, 1095);
+  assert.equal(stats.firstDate, '2026-12-03');
+  assert.equal(stats.lastDate, '2027-12-02');
+  for (const difficulty of ['easy', 'medium', 'hard']) assert.equal(stats.perDifficulty[difficulty].distinctAnswers, 365);
+  assert.throws(() => validateCalendar(bank(), fixtureCalendar(bank()), { minDistinctAnswersPerDifficulty: 365 }), /at least 365/);
+});
+
+test('a returning answer needs 365 calendar days and five different clue players', () => {
+  const original = ['easy', 'medium', 'hard'].map(difficulty => fixture(difficulty));
+  const replacements = original.map(puzzle => replacementVariant(puzzle, 'new'));
+  const calendar = { schemaVersion: 1, days: {
+    '2026-12-02': calendarEntry(original), '2027-12-02': calendarEntry(replacements),
+  } };
+  assert.equal(validateCalendar([...original, ...replacements], calendar, { requireContiguous: false }).dayCount, 2);
+  const tooSoon = { schemaVersion: 1, days: {
+    '2026-12-02': calendarEntry(original), '2027-12-01': calendarEntry(replacements),
+  } };
+  assert.throws(() => validateCalendar([...original, ...replacements], tooSoon, { requireContiguous: false }), /before 365 days/);
+  replacements[0].clues[0].name = original[0].clues[0].name;
+  assert.throws(() => validateCalendar([...original, ...replacements], calendar, { requireContiguous: false }), /All five clue players must change/);
+});
+
+test('the answer cooldown also applies when a player moves to another difficulty', () => {
+  const original = ['easy', 'medium', 'hard'].map(difficulty => fixture(difficulty));
+  const replacements = original.map(puzzle => replacementVariant(puzzle, 'new'));
+  replacements[0].answer = original[1].answer;
+  replacements[1].answer = { ...original[0].answer };
+  const calendar = { schemaVersion: 1, days: {
+    '2026-12-02': calendarEntry(original), '2026-12-03': calendarEntry(replacements),
+  } };
+  assert.throws(() => validateCalendar([...original, ...replacements], calendar), /before 365 days/);
+});
+
+test('five-clue sets cannot recur later even with a fresh variant id and changed order', () => {
+  const original = ['easy', 'medium', 'hard'].map(difficulty => fixture(difficulty));
+  const second = original.map(puzzle => replacementVariant(puzzle, 'second'));
+  const third = original.map(puzzle => ({ ...puzzle, id: `${puzzle.id}-third`, clues: [...puzzle.clues].reverse() }));
+  const calendar = { schemaVersion: 1, days: {
+    '2026-12-02': calendarEntry(original), '2027-12-02': calendarEntry(second), '2028-12-02': calendarEntry(third),
+  } };
+  assert.throws(() => validateCalendar([...original, ...second, ...third], calendar, { requireContiguous: false }), /Five-clue puzzle set reused/);
+  calendar.days['2028-12-02'] = calendarEntry(original);
+  assert.throws(() => validateCalendar([...original, ...second], calendar, { requireContiguous: false }), /already scheduled/);
 });
 
 test('normalization handles accents, spacing and common name punctuation', () => {
@@ -138,6 +235,30 @@ test('duplicate guesses by ID or normalized name are rejected without charge', (
   assert.equal(getBasePoints(round), 90);
 });
 
+test('explicit player IDs distinguish homonyms even when their names or aliases match', () => {
+  const puzzle = fixture();
+  puzzle.answer = { ...puzzle.answer, id: 'Q312772', name: 'Fred', aliases: ['Frederico'] };
+  let round = guessPlayer(newRound(puzzle), puzzle, { id: 'Q207729', name: 'Fred' });
+  assert.equal(round.status, 'playing');
+  assert.equal(round.guesses[0].correct, false);
+  assert.equal(getBasePoints(round), 90);
+  assert.throws(() => guessPlayer(round, puzzle, { id: 'Q207729', name: 'Frederico' }), /already guessed/);
+  round = guessPlayer(round, puzzle, { id: 'Q312772', name: 'Fred' });
+  assert.equal(round.status, 'solved');
+  assert.equal(getRoundScore(round), 90);
+
+  const aliasWithWrongId = guessPlayer(newRound(puzzle), puzzle, { id: 'different-player', name: 'Frederico' });
+  assert.equal(aliasWithWrongId.status, 'playing');
+  assert.equal(guessPlayer(newRound(puzzle), puzzle, 'Frederico').status, 'solved');
+});
+
+test('a name-only duplicate cannot be charged again through an autocomplete ID', () => {
+  const puzzle = fixture();
+  const round = guessPlayer(newRound(puzzle), puzzle, 'André Else');
+  assert.throws(() => guessPlayer(round, puzzle, { id: 'Q-other', name: 'Andre Else' }), /already guessed/);
+  assert.equal(getBasePoints(round), 90);
+});
+
 test('fourth and fifth teammates reveal sequentially for twenty points each', () => {
   const puzzle = fixture();
   const initial = freezeDeep(newRound(puzzle));
@@ -153,7 +274,7 @@ test('fourth and fifth teammates reveal sequentially for twenty points each', ()
 });
 
 test('distance penalty honors every anchor, interpolation, grace boundary and cap', () => {
-  for (const [distance, expected] of [[0, 0], [25, 0], [25.001, 1], [62.5, 2], [100, 3],
+  for (const [distance, expected] of [[0, 0], [40, 0], [40.001, 1], [70, 2], [100, 3],
     [200, 6], [300, 8], [525, 11], [750, 14], [1125, 17], [1500, 20], [20000, 20]]) {
     assert.equal(calculatePenalty(distance), expected, `distance ${distance}`);
   }
@@ -261,21 +382,22 @@ test('ended rounds reject all further actions and a different puzzle cannot reus
   assert.equal(getRoundScore(solved), 100);
 });
 
-test('exact-map bonus includes five kilometres but not the rest of the free-hint zone', () => {
-  assert.equal(EXACT_MAP_RADIUS_KM, 5);
+test('exact-map bonus includes ten kilometres but not the rest of the forty-kilometre free zone', () => {
+  assert.equal(EXACT_MAP_RADIUS_KM, 10);
+  assert.equal(MAP_FREE_RADIUS_KM, 40);
   assert.equal(EXACT_MAP_BONUS, 10);
-  for (const distance of [0, 4.999, 5]) assert.equal(calculateMapBonus(distance), 10);
-  for (const distance of [5.0001, 10, 25, 25.001, 1500]) assert.equal(calculateMapBonus(distance), 0);
-  for (const distance of [0, 5, 5.0001, 25]) assert.equal(calculatePenalty(distance), 0);
-  for (const distance of [-1, NaN, Infinity, '5']) assert.throws(() => calculateMapBonus(distance), /Invalid/);
+  for (const distance of [0, 9.999, 10]) assert.equal(calculateMapBonus(distance), 10);
+  for (const distance of [10.0001, 25, 40, 40.001, 1500]) assert.equal(calculateMapBonus(distance), 0);
+  for (const distance of [0, 10, 10.0001, 40]) assert.equal(calculatePenalty(distance), 0);
+  for (const distance of [-1, NaN, Infinity, '10']) assert.throws(() => calculateMapBonus(distance), /Invalid/);
 
   const puzzle = fixture();
   puzzle.answer.birthplace = { name: 'Equator city', country: 'Example', lat: 0, lng: 0 };
-  for (const [distance, expectedBonus] of [[4.99, 10], [5.01, 0], [24.99, 0], [25.01, 0]]) {
+  for (const [distance, expectedBonus] of [[9.99, 10], [10.01, 0], [39.99, 0], [40.01, 0]]) {
     const pin = { lat: distance / 6371.0088 * 180 / Math.PI, lng: 0 };
     const hinted = useMapHint(newRound(puzzle), puzzle, 'birthplace', null, pin);
     assert.equal(hinted.mapHints.birthplace.bonus, expectedBonus, `${distance} km`);
-    assert.equal(hinted.mapHints.birthplace.penalty, distance > 25 ? 1 : 0, `${distance} km`);
+    assert.equal(hinted.mapHints.birthplace.penalty, distance > 40 ? 1 : 0, `${distance} km`);
   }
 });
 

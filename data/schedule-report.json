@@ -1,0 +1,28 @@
+{
+  "firstDate": "2026-12-02",
+  "lastDate": "2027-06-02",
+  "dayCount": 183,
+  "scheduledPuzzles": 549,
+  "distinctAnswers": 549,
+  "perDifficulty": {
+    "easy": {
+      "scheduledDays": 183,
+      "distinctAnswers": 183
+    },
+    "medium": {
+      "scheduledDays": 183,
+      "distinctAnswers": 183
+    },
+    "hard": {
+      "scheduledDays": 183,
+      "distinctAnswers": 183
+    }
+  },
+  "throughDate": "2027-06-02",
+  "poolSizes": {
+    "easy": 435,
+    "medium": 437,
+    "hard": 441
+  },
+  "bundleBytes": 1002147
+}

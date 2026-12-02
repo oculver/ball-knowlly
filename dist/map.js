@@ -1,4 +1,4 @@
-import { EXACT_MAP_RADIUS_KM, EXACT_MAP_BONUS, calculateMapBonus, calculatePenalty } from './core.js';
+import { EXACT_MAP_RADIUS_KM, MAP_FREE_RADIUS_KM, EXACT_MAP_BONUS, calculateMapBonus, calculatePenalty } from './core.js';
 
 let geographyPromise;
 const NS = 'http://www.w3.org/2000/svg';
@@ -98,7 +98,7 @@ export function mountMap(container, { targets, onConfirm = () => {}, onCancel = 
     <p class="tl-map__cost-note" hidden>Before minimum-score protection.</p>
     <div class="tl-map__legend" hidden><span><i></i>Your pin</span><span><i></i>${locationLabel}</span></div>
     <div class="tl-map__actions"><button class="tl-map__confirm" type="button" data-action="confirm" disabled>Confirm location</button><button class="tl-map__cancel" type="button" data-action="cancel">Back to puzzle</button></div>
-    <dl class="tl-map__precision" aria-label="Map scoring"><div><dt>Within ${EXACT_MAP_RADIUS_KM} km</dt><dd>+${EXACT_MAP_BONUS * multiplier} bonus <span>(${EXACT_MAP_BONUS} base ×${multiplier})</span></dd></div><div><dt>Over ${EXACT_MAP_RADIUS_KM}–25 km</dt><dd>No deduction</dd></div><div><dt>1,500 km or more</dt><dd>−${20 * multiplier} points <span>(20 base ×${multiplier})</span></dd></div></dl>
+    <dl class="tl-map__precision" aria-label="Map scoring"><div><dt>Within ${EXACT_MAP_RADIUS_KM} km</dt><dd>+${EXACT_MAP_BONUS * multiplier} bonus <span>(${EXACT_MAP_BONUS} base ×${multiplier})</span></dd></div><div><dt>Over ${EXACT_MAP_RADIUS_KM}–${MAP_FREE_RADIUS_KM} km</dt><dd>No deduction</dd></div><div><dt>1,500 km or more</dt><dd>−${20 * multiplier} points <span>(20 base ×${multiplier})</span></dd></div></dl>
     <p class="tl-map__source">Map: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a></p>`;
   container.replaceChildren(root);
   const query = selector => root.querySelector(selector);
@@ -181,7 +181,7 @@ export function mountMap(container, { targets, onConfirm = () => {}, onCancel = 
       query('.tl-map__label').textContent = safeTargets[result.targetIndex].label;
       const displayedDistance = result.distance < 1
         ? (result.distance === 0 ? '0' : '<1')
-        : result.distance <= 25.5 ? (Math.ceil(result.distance * 10) / 10).toFixed(1) : Math.round(result.distance).toLocaleString();
+        : result.distance <= MAP_FREE_RADIUS_KM + .5 ? (Math.ceil(result.distance * 10) / 10).toFixed(1) : Math.round(result.distance).toLocaleString();
       query('.tl-map__distance').textContent = `${displayedDistance} km from the ${locationLabel.toLowerCase()}`;
       const points = query('.tl-map__penalty');
       points.dataset.kind = result.bonus ? 'bonus' : result.penalty ? 'cost' : 'free';

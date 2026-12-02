@@ -1,5 +1,5 @@
-import { puzzles, playerOptions } from './puzzles.js';
-import { getDayKey, getNextReset, selectDailyPuzzles, newRound, getBasePoints, getRoundScore, guessPlayer, revealTeammate, useMapHint, getHintTargets, getRevealedClues, normalizeName, DIFFICULTY_MULTIPLIERS, MAX_BASE_POINTS } from './core.js';
+import { playerOptions, getPuzzlesForDay, calendar, dataNotes } from './puzzles.js';
+import { getDayKey, getNextReset, selectDailyPuzzles, newRound, getBasePoints, getRoundScore, guessPlayer, revealTeammate, useMapHint, getHintTargets, getRevealedClues, normalizeName, DIFFICULTY_MULTIPLIERS, MAX_BASE_POINTS, EXACT_MAP_RADIUS_KM, MAP_FREE_RADIUS_KM } from './core.js';
 import { mountMap } from './map.js';
 
 const $ = id => document.getElementById(id);
@@ -12,7 +12,7 @@ let dayKey, daily, rounds, selected = 0, selectedPlayer = null, suggestions = []
 let resetAt = getNextReset();
 const optionsByName = new Map();
 const allOptions = new Map();
-for (const option of [...(playerOptions || []), ...puzzles.flatMap(puzzle => [puzzle.answer, ...puzzle.clues])]) {
+for (const option of playerOptions) {
   if (!option?.name) continue;
   const id = String(option.id || normalizeName(option.name));
   const existing = allOptions.get(id);
@@ -41,7 +41,11 @@ function restoreRound(saved, puzzle) {
       if (key === 'birthplace') result = useMapHint(result,puzzle,'birthplace',undefined,hint);
       else if (/^clue:[0-4]$/.test(key)) result = useMapHint(result,puzzle,'clue',Number(key.split(':')[1]),hint);
     }
-    for (const guess of (saved.guesses || []).slice(0,5)) result = guessPlayer(result,puzzle,guess);
+    for (const guess of (saved.guesses || []).slice(0,5)) {
+      const matches=optionsByName.get(normalizeName(guess.name)) || [];
+      const migrated=!allOptions.has(String(guess.id)) && matches.length===1 ? matches[0] : guess;
+      result = guessPlayer(result,puzzle,migrated);
+    }
     if (saved.status === 'failed' && result.status === 'playing') result = { ...result, status:'failed' };
     return result;
   } catch { return newRound(puzzle); }
@@ -49,7 +53,21 @@ function restoreRound(saved, puzzle) {
 
 function loadDay(key) {
   dayKey = key;
-  daily = selectDailyPuzzles(puzzles,key);
+  resetAt = getNextReset();
+  try {
+    daily = selectDailyPuzzles(getPuzzlesForDay(key),key,calendar);
+    $('schedule-unavailable').hidden=true;
+    $('game-layout').hidden=false;
+  } catch(error) {
+    daily=null;rounds=[];
+    $('game-layout').hidden=true;
+    $('schedule-unavailable').hidden=false;
+    $('schedule-message').textContent=error.code==='SCHEDULE_EXHAUSTED'
+      ? `The published challenge calendar runs through ${dataNotes.lastDate}. New puzzles need to be added before this date can be played.`
+      : 'There is no published challenge for this date. Check your device’s date, or come back later.';
+    console.error('Daily puzzle unavailable:',error.message);
+    return;
+  }
   let saved = null;
   try { saved = JSON.parse(localStorage.getItem(STORAGE_PREFIX + key)); } catch { /* A new day also works without storage. */ }
   rounds = daily.map((puzzle,index) => restoreRound(saved?.rounds?.[index],puzzle));
@@ -73,7 +91,7 @@ function checkNewDay() {
   loadDay(current);
   $('player-input').value = '';
   render();
-  toast('A new Central Time day. Three fresh mysteries are ready.');
+  if(daily)toast('A new Central Time day. Three fresh mysteries are ready.');
   return true;
 }
 
@@ -89,6 +107,7 @@ function currentPuzzle() { return daily[selected]; }
 function currentRound() { return rounds[selected]; }
 
 function render() {
+  if(!daily)return;
   const puzzle = currentPuzzle(), round = currentRound(), multiplier = DIFFICULTY_MULTIPLIERS[puzzle.difficulty];
   const ended = round.status !== 'playing';
   const date = new Date(dayKey + 'T12:00:00Z');
@@ -218,7 +237,7 @@ function openMap(kind,clueIndex) {
   $('map-dialog-title').textContent=birth?'Where were they born?':'Where did they play together?';
   $('map-context').textContent=birth?'Place a pin at the mystery player’s birth town or city.':'Place a pin at a club’s home city. Every verified shared club counts.';
   const multiplier=DIFFICULTY_MULTIPLIERS[puzzle.difficulty];
-  $('map-multiplier').textContent=`Within 5 km earns +${10*multiplier} points on ${puzzle.difficulty} (×${multiplier}). Bonuses count when you solve the player. Closing before confirmation is free.`;
+  $('map-multiplier').textContent=`Within ${EXACT_MAP_RADIUS_KM} km earns +${10*multiplier} points on ${puzzle.difficulty} (×${multiplier}). Bonuses count when you solve the player. Closing before confirmation is free.`;
   $('map-dialog').showModal();
   const targets=getHintTargets(puzzle,kind,clueIndex).map(target=>({...target,label:birth?`${target.name}, ${target.country}`:`${target.name} · ${target.city}`}));
   mapView=mountMap($('map-container'),{
@@ -267,7 +286,7 @@ async function shareScore() {
     const exactHits=Object.values(round.mapHints).filter(hint=>hint.bonus>0).length;
     return `${titleCase(daily[index].difficulty)} ×${DIFFICULTY_MULTIPLIERS[daily[index].difficulty]} ${icons} ${getRoundScore(round)}/${MAX[daily[index].difficulty]}${hints?' · 🗺 '+hints:''}${exactHits?' · 🎯 '+exactHits:''}${round.extraRevealed?' · +'+round.extraRevealed+' teammates':''}`;
   });
-  const text=`Touchline · ${dayKey}\n${lines.join('\n')}\n${score}/${DAILY_MAX}\nhttps://touchline-daily-ojc.inventiveatoll1.chatgpt.site/`;
+  const text=`Ball Knowlly · ${dayKey}\n${lines.join('\n')}\n${score}/${DAILY_MAX}\nhttps://touchline-daily-ojc.inventiveatoll1.chatgpt.site/`;
   try{await navigator.clipboard.writeText(text);$('share-status').textContent='Copied! Your share contains no answers.';}
   catch{
     $('info-title').textContent='Share your score';
@@ -279,14 +298,15 @@ $('share-score').addEventListener('click',shareScore);
 
 function showInfo() {
   $('info-title').textContent='The rules of the game';
+  const reserveTotal=Object.values(dataNotes.poolSizes).reduce((sum,count)=>sum+count,0);
   $('info-content').innerHTML=`<p>Find three mystery footballers each day: <strong>easy ×1, medium ×2, hard ×3</strong>. You have five player guesses for each, and can play them in any order.</p>
   <h3>Follow the connections</h3><p>Start with three club teammates. Work out the player whose career connects them. Search for a player and submit your guess. Spelling and accents aren’t the challenge.</p><p>Easy features established players. Medium leans toward cult heroes and supporting players at big clubs. Hard draws on forgotten loans, brief overlaps and unexpected career stops.</p>
   <h3>Spend points on information</h3><table><thead><tr><th>Action</th><th>Base cost</th></tr></thead><tbody><tr><td>Incorrect player guess</td><td>10</td></tr><tr><td>Reveal fourth teammate</td><td>20</td></tr><tr><td>Reveal fifth teammate</td><td>20</td></tr><tr><td>Map a shared club</td><td>0–20</td></tr><tr><td>Map the birthplace</td><td>0–20</td></tr></tbody></table>
   <p>Each revealed teammate gets one map attempt. You also get one birthplace attempt. Opening or cancelling a map is free; confirming applies the score change and reveals the location. Play any maps you want before solving the player: solving ends the round and locks its score. Revisiting a revealed map is free and cannot earn another bonus. There is no nationality reveal.</p>
-  <h3>Pin it precisely</h3><p>Place the pin at a shared club’s home city or the mystery player’s birth town. If a pair shared several clubs, your nearest valid club counts. The location is revealed even if your pin is far away.</p><table><thead><tr><th>Distance</th><th>Base score change</th></tr></thead><tbody><tr><td>Within 5 km · exact</td><td>+10</td></tr><tr><td>Over 5 km, within 25 km</td><td>0</td></tr><tr><td>100 km</td><td>−3</td></tr><tr><td>300 km</td><td>−8</td></tr><tr><td>750 km</td><td>−14</td></tr><tr><td>1,500 km or more</td><td>−20</td></tr></tbody></table><p>Costs increase gradually beyond 25 km. The same scale applies everywhere. “Exact” allows a 5 km radius around the town or city center, so it is achievable on a phone. Zoom in for accurate placement.</p>
+  <h3>Pin it precisely</h3><p>Place the pin at a shared club’s home city or the mystery player’s birth town. If a pair shared several clubs, your nearest valid club counts. The location is revealed even if your pin is far away.</p><table><thead><tr><th>Distance</th><th>Base score change</th></tr></thead><tbody><tr><td>Within ${EXACT_MAP_RADIUS_KM} km · exact</td><td>+10</td></tr><tr><td>Over ${EXACT_MAP_RADIUS_KM} km, within ${MAP_FREE_RADIUS_KM} km</td><td>0</td></tr><tr><td>100 km</td><td>−3</td></tr><tr><td>300 km</td><td>−8</td></tr><tr><td>750 km</td><td>−14</td></tr><tr><td>1,500 km or more</td><td>−20</td></tr></tbody></table><p>Costs increase gradually beyond ${MAP_FREE_RADIUS_KM} km. The same scale applies everywhere. “Exact” allows a ${EXACT_MAP_RADIUS_KM} km radius around the town or city center. Zoom in for accurate placement.</p>
   <h3>Every solve counts</h3><p>Start with 100 base points. Subtract costs, protect a minimum of 10 base points, then add any exact-pin bonuses. Finally apply the difficulty multiplier, including to bonuses: an exact pin earns <strong>+10 on easy, +20 on medium and +30 on hard</strong>. An unsolved or revealed answer earns 0.</p><p>The maximum is <strong>140 + 280 + 420 = ${DAILY_MAX}</strong> daily: solve each player on the first guess and pinpoint the initial three connections and birthplace. Extra teammates still cost 20 base points each; their maps can each earn a 10-base-point bonus.</p>
   <h3>A new matchday at midnight</h3><p>The daily challenge refreshes at <strong>12:00 am America/Chicago</strong>, following Central Standard and Daylight Time. Everyone sees the same dated challenge. Progress stays in this browser, including after refresh.</p>
-  <h3>The football records</h3><p>This first edition contains ${puzzles.length} curated puzzles, rotating through each difficulty’s starter bank. Teammate clues use documented overlapping senior club careers; they do not imply a verified shared appearance in every case. Loans and alternate shared clubs are checked. National-team-only connections are excluded.</p><p>Player and career facts are checked against public Wikipedia biographies; the source links appear after each answer. <a href="https://www.wikidata.org/wiki/Wikidata:Licensing" target="_blank" rel="noopener noreferrer">Wikidata structured data</a> is CC0. Map geometry is <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">Natural Earth</a>, through world-atlas. No player photographs are used.</p>`;
+  <h3>Fresh connections</h3><p>The reserve pool contains <strong>${reserveTotal.toLocaleString()} eligible mystery players</strong>, with the same difficulty standards.</p><p>The published calendar contains <strong>${dataNotes.playerCount.toLocaleString()} mystery players</strong> and ${dataNotes.puzzleCount.toLocaleString()} different puzzles, scheduled through <strong>${dataNotes.lastDate}</strong>. A mystery player cannot return within 365 days. On return, all five teammate clues differ from their previous appearance; a complete five-clue puzzle is never reused in this schedule.</p><h3>The football records</h3><p>Difficulty follows the same standards across the expanded pool. Career records come from sourced Wikipedia biographies and Wikidata places. Clues require documented overlapping senior club careers, with loan-away periods excluded. They do not imply a verified shared match appearance. National-team-only and coach/player links are excluded.</p><p>Initial clue combinations are checked for alternative answers within the sourced database. The database cannot establish uniqueness against every footballer ever. Sources appear after each answer. Wikipedia contributors, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> where applicable; <a href="https://www.wikidata.org/wiki/Wikidata:Licensing" target="_blank" rel="noopener noreferrer">Wikidata structured data</a> is CC0. Map geometry is <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">Natural Earth</a>, through world-atlas.</p>`;
   $('info-dialog').showModal();
 }
 $('how-to').addEventListener('click',showInfo);

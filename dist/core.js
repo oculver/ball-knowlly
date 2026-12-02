@@ -3,12 +3,13 @@ export const TIME_ZONE = 'America/Chicago';
 export const DIFFICULTY_MULTIPLIERS = Object.freeze({ easy: 1, medium: 2, hard: 3 });
 export const MAX_GUESSES = 5;
 export const MAX_EXTRA_CLUES = 2;
-export const EXACT_MAP_RADIUS_KM = 5;
+export const EXACT_MAP_RADIUS_KM = 10;
+export const MAP_FREE_RADIUS_KM = 40;
 export const EXACT_MAP_BONUS = 10;
 // Three initial teammates plus birthplace; extra teammates cost more than their bonus.
 export const MAX_BASE_POINTS = 100 + 4 * EXACT_MAP_BONUS;
 export const MAP_PENALTY_ANCHORS = Object.freeze([
-  Object.freeze([25, 0]), Object.freeze([100, 3]), Object.freeze([300, 8]),
+  Object.freeze([MAP_FREE_RADIUS_KM, 0]), Object.freeze([100, 3]), Object.freeze([300, 8]),
   Object.freeze([750, 14]), Object.freeze([1500, 20]),
 ]);
 
@@ -84,48 +85,164 @@ function checkPuzzle(puzzle) {
   if (!Array.isArray(puzzle.clues) || puzzle.clues.length < 3) throw new Error('Puzzle needs three initial clues.');
 }
 
-function stableHash(value) {
-  let hash = 2166136261;
-  for (const character of value) {
-    hash ^= character.charCodeAt(0);
-    hash = Math.imul(hash, 16777619);
+export class ScheduleUnavailableError extends Error {
+  constructor(dateKey, { firstDate = null, lastDate = null, missing = false } = {}) {
+    const exhausted = lastDate !== null && dateKey > lastDate;
+    super(missing ? 'No published puzzle calendar is available.'
+      : exhausted ? `The puzzle calendar ends on ${lastDate}; no puzzles are scheduled for ${dateKey}.`
+        : `No puzzles are scheduled for ${dateKey}.`);
+    this.name = 'ScheduleUnavailableError';
+    this.code = missing ? 'SCHEDULE_MISSING' : exhausted ? 'SCHEDULE_EXHAUSTED' : 'SCHEDULE_UNAVAILABLE';
+    this.dateKey = dateKey;
+    this.firstDate = firstDate;
+    this.lastDate = lastDate;
   }
-  return hash >>> 0;
 }
 
-function modulo(value, divisor) { return ((value % divisor) + divisor) % divisor; }
-
-/** One puzzle per difficulty, in easy/medium/hard order, stable under bank reordering.
- * Each difficulty cycles its sorted bank. Alternative candidates avoid repeated
- * mystery players within one day's set, including differently named aliases.
- */
-export function selectDailyPuzzles(puzzles, key) {
-  const day = dayNumber(key);
+function indexPuzzles(puzzles) {
   if (!Array.isArray(puzzles)) throw new Error('Puzzle bank must be an array.');
-  const ids = new Set();
+  const indexed = new Map();
   for (const puzzle of puzzles) {
     checkPuzzle(puzzle);
-    if (ids.has(puzzle.id)) throw new Error('Duplicate puzzle id.');
-    ids.add(puzzle.id);
+    if (indexed.has(puzzle.id)) throw new Error(`Duplicate puzzle id: ${puzzle.id}.`);
+    indexed.set(puzzle.id, puzzle);
   }
+  return indexed;
+}
+
+function readCalendar(calendar, dateKey = null) {
+  if (!calendar) throw new ScheduleUnavailableError(dateKey, { missing: true });
+  if (calendar.schemaVersion !== 1 || !calendar.days || typeof calendar.days !== 'object'
+    || Array.isArray(calendar.days)) throw new Error('Invalid puzzle calendar schema.');
+  const dates = Object.keys(calendar.days).sort();
+  if (!dates.length) throw new ScheduleUnavailableError(dateKey, { missing: true });
+  dates.forEach(dayNumber);
+  return { dates, firstDate: dates[0], lastDate: dates.at(-1) };
+}
+
+function resolveDay(indexed, key, calendar) {
+  const entry = calendar.days[key];
+  if (!entry || typeof entry !== 'object' || Array.isArray(entry)) throw new Error(`Invalid calendar entry for ${key}.`);
   const chosenIds = new Set();
   const chosenNames = new Set();
   return Object.keys(DIFFICULTY_MULTIPLIERS).map(difficulty => {
-    const bank = puzzles.filter(puzzle => puzzle.difficulty === difficulty)
-      .sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
-    if (!bank.length) throw new Error(`No ${difficulty} puzzles available.`);
-    const start = modulo(day + stableHash(difficulty), bank.length);
-    for (let offset = 0; offset < bank.length; offset += 1) {
-      const puzzle = bank[(start + offset) % bank.length];
-      const answerId = puzzle.answer.id == null ? null : String(puzzle.answer.id);
-      const answerName = normalizeName(puzzle.answer.name);
-      if ((answerId !== null && chosenIds.has(answerId)) || chosenNames.has(answerName)) continue;
-      if (answerId !== null) chosenIds.add(answerId);
-      chosenNames.add(answerName);
-      return puzzle;
+    const id = entry[difficulty];
+    const puzzle = indexed.get(id);
+    if (!puzzle) throw new Error(`Missing ${difficulty} puzzle ${String(id)} for ${key}.`);
+    if (puzzle.difficulty !== difficulty) throw new Error(`Wrong difficulty for ${key}/${id}.`);
+    const answerId = puzzle.answer.id == null ? null : String(puzzle.answer.id);
+    const answerName = normalizeName(puzzle.answer.name);
+    if ((answerId !== null && chosenIds.has(answerId)) || chosenNames.has(answerName)) {
+      throw new Error(`Mystery players must be distinct on ${key}.`);
     }
-    throw new Error(`Cannot select a distinct ${difficulty} mystery player.`);
+    if (answerId !== null) chosenIds.add(answerId);
+    chosenNames.add(answerName);
+    return puzzle;
   });
+}
+
+/** Resolve an explicitly published date. Bank order/size never changes the result.
+ * No cycling or random fallback: the caller must display an unavailable state
+ * when the published calendar is missing, has a gap, or has been exhausted.
+ * The bank may contain only the three hydrated variants needed for this date.
+ */
+export function selectDailyPuzzles(puzzles, key, calendar) {
+  dayNumber(key);
+  const coverage = readCalendar(calendar, key);
+  if (!Object.hasOwn(calendar.days, key)) throw new ScheduleUnavailableError(key, coverage);
+  return resolveDay(indexPuzzles(puzzles), key, calendar);
+}
+
+/** Build-time calendar audit. All recurrence rules apply globally across tiers.
+ * Variant IDs identify immutable content; a compiler should preserve published
+ * variants and use previousCalendar to reject changed or removed published slots.
+ */
+export function validateCalendar(puzzles, calendar, {
+  minDistinctAnswersPerDifficulty = 0, requireContiguous = true, previousCalendar = null,
+} = {}) {
+  if (!Number.isInteger(minDistinctAnswersPerDifficulty) || minDistinctAnswersPerDifficulty < 0) {
+    throw new Error('Invalid minimum answer pool size.');
+  }
+  const indexed = indexPuzzles(puzzles);
+  const { dates, firstDate, lastDate } = readCalendar(calendar);
+  const difficulties = Object.keys(DIFFICULTY_MULTIPLIERS);
+  if (previousCalendar) {
+    const previous = readCalendar(previousCalendar);
+    for (const date of previous.dates) {
+      for (const difficulty of difficulties) {
+        if (!Object.hasOwn(calendar.days, date)
+          || calendar.days[date]?.[difficulty] !== previousCalendar.days[date]?.[difficulty]) {
+          throw new Error(`Published calendar slot changed: ${date}/${difficulty}.`);
+        }
+      }
+    }
+  }
+  const facts = new Map();
+  for (const puzzle of indexed.values()) {
+    const answerId = puzzle.answer.id == null ? '' : String(puzzle.answer.id);
+    if (!answerId) throw new Error(`Puzzle ${puzzle.id} needs a canonical answer id.`);
+    if (puzzle.clues.length !== 5) throw new Error(`Puzzle ${puzzle.id} needs exactly five clues.`);
+    const clueIds = puzzle.clues.map(clue => clue.id == null ? '' : String(clue.id));
+    const clueNames = puzzle.clues.map(clue => normalizeName(clue.name));
+    if (clueIds.some(id => !id) || clueNames.some(name => !name)
+      || new Set(clueIds).size !== 5 || new Set(clueNames).size !== 5) {
+      throw new Error(`Puzzle ${puzzle.id} needs five distinct named clue players.`);
+    }
+    const answerName = normalizeName(puzzle.answer.name);
+    if (clueIds.includes(answerId) || clueNames.includes(answerName)) {
+      throw new Error(`Puzzle ${puzzle.id} uses its answer as a clue.`);
+    }
+    facts.set(puzzle.id, { answerId, answerName, clueIds, clueNames });
+  }
+  const previousById = new Map();
+  const previousByName = new Map();
+  const usedVariants = new Set();
+  const usedClueSets = new Set();
+  const perDifficulty = Object.fromEntries(difficulties.map(difficulty => [difficulty,
+    { scheduledDays: 0, answers: new Set() }]));
+  let previousDay = null;
+  for (const date of dates) {
+    const day = dayNumber(date);
+    if (requireContiguous && previousDay !== null && day !== previousDay + 1) {
+      throw new Error(`Puzzle calendar has a gap before ${date}.`);
+    }
+    previousDay = day;
+    for (const puzzle of resolveDay(indexed, date, calendar)) {
+      if (usedVariants.has(puzzle.id)) throw new Error(`Puzzle variant already scheduled: ${puzzle.id}.`);
+      const fact = facts.get(puzzle.id);
+      const prior = [previousById.get(fact.answerId), previousByName.get(fact.answerName)]
+        .filter(Boolean).sort((a, b) => b.day - a.day)[0];
+      if (prior && day - prior.day < 365) {
+        throw new Error(`Mystery player ${puzzle.answer.name} repeats before 365 days on ${date}.`);
+      }
+      if (prior && (fact.clueIds.some(id => prior.clueIds.includes(id))
+        || fact.clueNames.some(name => prior.clueNames.includes(name)))) {
+        throw new Error(`All five clue players must change for ${puzzle.answer.name} on ${date}.`);
+      }
+      const fingerprints = [
+        JSON.stringify(['id', fact.answerId, [...fact.clueIds].sort()]),
+        JSON.stringify(['name', fact.answerName, [...fact.clueNames].sort()]),
+      ];
+      if (fingerprints.some(fingerprint => usedClueSets.has(fingerprint))) {
+        throw new Error(`Five-clue puzzle set reused for ${puzzle.answer.name} on ${date}.`);
+      }
+      fingerprints.forEach(fingerprint => usedClueSets.add(fingerprint));
+      const record = { ...fact, day };
+      previousById.set(fact.answerId, record);
+      previousByName.set(fact.answerName, record);
+      usedVariants.add(puzzle.id);
+      perDifficulty[puzzle.difficulty].scheduledDays += 1;
+      perDifficulty[puzzle.difficulty].answers.add(fact.answerId);
+    }
+  }
+  for (const [difficulty, stats] of Object.entries(perDifficulty)) {
+    if (stats.answers.size < minDistinctAnswersPerDifficulty) {
+      throw new Error(`${difficulty} needs at least ${minDistinctAnswersPerDifficulty} distinct mystery players; found ${stats.answers.size}.`);
+    }
+    perDifficulty[difficulty] = { scheduledDays: stats.scheduledDays, distinctAnswers: stats.answers.size };
+  }
+  return { firstDate, lastDate, dayCount: dates.length, scheduledPuzzles: usedVariants.size,
+    distinctAnswers: previousById.size, perDifficulty };
 }
 
 export function newRound(puzzle) {
@@ -189,12 +306,19 @@ export function guessPlayer(round, puzzle, input) {
   const normalized = normalizeName(name);
   if (!normalized) throw new Error('Choose a player first.');
   const id = choice.id == null ? normalized : String(choice.id);
-  if (round.guesses.some(guess => guess.id === id || normalizeName(guess.name) === normalized)) {
+  if (round.guesses.some(guess => {
+    const previousName = normalizeName(guess.name);
+    // Explicit identities distinguish homonyms. A name-only guess still reserves
+    // that normalized name, including when it is later selected from autocomplete.
+    return guess.id === id || (previousName === normalized
+      && (choice.id == null || guess.id === previousName));
+  })) {
     throw new Error('You already guessed that player.');
   }
   const answerNames = [puzzle.answer.name, ...(puzzle.answer.aliases ?? [])].map(normalizeName);
-  const correct = (choice.id != null && puzzle.answer.id != null && String(choice.id) === String(puzzle.answer.id))
-    || answerNames.includes(normalized);
+  const correct = choice.id != null
+    ? puzzle.answer.id != null && String(choice.id) === String(puzzle.answer.id)
+    : answerNames.includes(normalized);
   const guesses = [...round.guesses, { id, name, correct }];
   return {
     ...round, guesses,
@@ -231,10 +355,10 @@ export function haversine(first, second) {
   return 6371.0088 * 2 * Math.asin(Math.sqrt(Math.min(1, Math.max(0, term))));
 }
 
-/** Fixed global scale. Any distance beyond the 25 km grace radius costs at least 1. */
+/** Fixed global scale. Any distance beyond the free radius costs at least 1. */
 export function calculatePenalty(distanceKm) {
   if (typeof distanceKm !== 'number' || !Number.isFinite(distanceKm)) throw new Error('Invalid map distance.');
-  if (distanceKm <= 25) return 0;
+  if (distanceKm <= MAP_FREE_RADIUS_KM) return 0;
   if (distanceKm >= 1500) return 20;
   for (let index = 1; index < MAP_PENALTY_ANCHORS.length; index += 1) {
     const [upperDistance, upperCost] = MAP_PENALTY_ANCHORS[index];
@@ -247,7 +371,7 @@ export function calculatePenalty(distanceKm) {
   return 20;
 }
 
-/** A precise pin earns ten base points; the wider 25 km no-deduction zone is unchanged. */
+/** A precise pin earns ten base points; the wider free radius incurs no deduction. */
 export function calculateMapBonus(distanceKm) {
   if (typeof distanceKm !== 'number' || !Number.isFinite(distanceKm) || distanceKm < 0) {
     throw new Error('Invalid map distance.');
