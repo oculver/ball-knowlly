@@ -3,6 +3,10 @@ export const TIME_ZONE = 'America/Chicago';
 export const DIFFICULTY_MULTIPLIERS = Object.freeze({ easy: 1, medium: 2, hard: 3 });
 export const MAX_GUESSES = 5;
 export const MAX_EXTRA_CLUES = 2;
+export const EXACT_MAP_RADIUS_KM = 5;
+export const EXACT_MAP_BONUS = 10;
+// Three initial teammates plus birthplace; extra teammates cost more than their bonus.
+export const MAX_BASE_POINTS = 100 + 4 * EXACT_MAP_BONUS;
 export const MAP_PENALTY_ANCHORS = Object.freeze([
   Object.freeze([25, 0]), Object.freeze([100, 3]), Object.freeze([300, 8]),
   Object.freeze([750, 14]), Object.freeze([1500, 20]),
@@ -145,16 +149,21 @@ function checkRound(round, puzzle, requirePlaying = false) {
   if (requirePlaying && round.status !== 'playing') throw new Error('This round has ended.');
 }
 
-/** Remaining base points, with the minimum successful-solve award applied. */
+/** Apply the minimum solve award before adding earned map bonuses. */
 export function getBasePoints(round) {
   const wrongGuesses = round.guesses.filter(guess => !guess.correct).length;
+  let mapBonus = 0;
   const mapCost = Object.values(round.mapHints).reduce((total, hint) => {
     if (!Number.isInteger(hint.penalty) || hint.penalty < 0 || hint.penalty > 20) {
       throw new Error('Invalid saved map penalty.');
     }
+    // Older saved rounds have no bonus field; the UI replays their coordinates.
+    const bonus = hint.bonus ?? 0;
+    if (bonus !== 0 && bonus !== EXACT_MAP_BONUS) throw new Error('Invalid saved map bonus.');
+    mapBonus += bonus;
     return total + hint.penalty;
   }, 0);
-  return Math.max(10, 100 - wrongGuesses * 10 - round.extraRevealed * 20 - mapCost);
+  return Math.max(10, 100 - wrongGuesses * 10 - round.extraRevealed * 20 - mapCost) + mapBonus;
 }
 
 /** Only a solved round contributes to the daily total. */
@@ -238,6 +247,14 @@ export function calculatePenalty(distanceKm) {
   return 20;
 }
 
+/** A precise pin earns ten base points; the wider 25 km no-deduction zone is unchanged. */
+export function calculateMapBonus(distanceKm) {
+  if (typeof distanceKm !== 'number' || !Number.isFinite(distanceKm) || distanceKm < 0) {
+    throw new Error('Invalid map distance.');
+  }
+  return distanceKm <= EXACT_MAP_RADIUS_KM ? EXACT_MAP_BONUS : 0;
+}
+
 function mapKey(kind, clueIndex) {
   if (kind === 'birthplace' || kind === 'birth') return 'birthplace';
   if (kind !== 'clue' || !Number.isInteger(clueIndex) || clueIndex < 0 || clueIndex >= 5) {
@@ -255,7 +272,7 @@ export function getHintTargets(puzzle, kind, clueIndex) {
   return targets.map(target => ({ ...target, ...coordinate(target) }));
 }
 
-/** Commit one pin. result.penalty/distance/target are ignored: core recomputes all.
+/** Commit one pin. result.penalty/bonus/distance/target are ignored: core recomputes all.
  * Birthplace can be used once; each revealed teammate can be used once. A clue
  * with several legitimate shared clubs scores against, and reveals, the nearest.
  */
@@ -275,7 +292,7 @@ export function useMapHint(round, puzzle, kind, clueIndex, result) {
     if (distance < distanceKm) { distanceKm = distance; targetIndex = index; }
   });
   const hint = {
-    ...pin, distanceKm, penalty: calculatePenalty(distanceKm),
+    ...pin, distanceKm, penalty: calculatePenalty(distanceKm), bonus: calculateMapBonus(distanceKm),
     target: targets[targetIndex], targetIndex,
   };
   return { ...round, mapHints: { ...round.mapHints, [key]: hint } };

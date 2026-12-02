@@ -1,17 +1,12 @@
+import { EXACT_MAP_RADIUS_KM, EXACT_MAP_BONUS, calculateMapBonus, calculatePenalty } from './core.js';
+
 let geographyPromise;
 const NS = 'http://www.w3.org/2000/svg';
 const EARTH_RADIUS_KM = 6371.0088;
-const ANCHORS = [[25, 0], [100, 3], [300, 8], [750, 14], [1500, 20]];
 
 export function computeMapPenalty(distance) {
   if (!Number.isFinite(distance) || distance < 0) throw new TypeError('A finite, nonnegative distance is required.');
-  if (distance <= 25) return 0;
-  for (let i = 1; i < ANCHORS.length; i++) {
-    const [endKm, endPenalty] = ANCHORS[i];
-    const [startKm, startPenalty] = ANCHORS[i - 1];
-    if (distance <= endKm) return Math.max(1, Math.round(startPenalty + (distance - startKm) * (endPenalty - startPenalty) / (endKm - startKm)));
-  }
-  return 20;
+  return calculatePenalty(distance);
 }
 
 export function greatCircleDistance(a, b) {
@@ -30,7 +25,7 @@ export function findNearestTarget(pin, targets) {
     const candidate = greatCircleDistance(pin, target);
     if (candidate < distance) { distance = candidate; targetIndex = index; }
   });
-  return { lat: pin.lat, lng: pin.lng, distance, penalty: computeMapPenalty(distance), targetIndex };
+  return { lat: pin.lat, lng: pin.lng, distance, penalty: computeMapPenalty(distance), bonus: calculateMapBonus(distance), targetIndex };
 }
 
 function validCoordinate(point) {
@@ -50,10 +45,11 @@ function loadGeography() {
   return geographyPromise;
 }
 
-export function mountMap(container, { targets, onConfirm = () => {}, onCancel = () => {}, initialResult = null, locationType = 'club' } = {}) {
+export function mountMap(container, { targets, onConfirm = () => {}, onCancel = () => {}, initialResult = null, locationType = 'club', multiplier = 1 } = {}) {
   if (!container || !Array.isArray(targets) || !targets.length || targets.some(target => !validCoordinate(target))) {
     throw new TypeError('mountMap requires a container and valid target coordinates.');
   }
+  if (![1, 2, 3].includes(multiplier)) throw new TypeError('Map multiplier must be 1, 2, or 3.');
   const birthplace = locationType === 'birthplace';
   const locationLabel = birthplace ? 'Birthplace' : 'Shared club';
   const locationPrompt = birthplace ? 'birth town or city' : 'club’s home city';
@@ -69,6 +65,14 @@ export function mountMap(container, { targets, onConfirm = () => {}, onCancel = 
   let pan = [0, 0];
   let pin = initialResult && validCoordinate(initialResult) ? { lat: initialResult.lat, lng: initialResult.lng } : null;
   let result = pin ? findNearestTarget(pin, safeTargets) : null;
+  if (result && initialResult) {
+    const storedDistance = initialResult.distanceKm ?? initialResult.distance;
+    if (Number.isFinite(storedDistance) && storedDistance >= 0) result.distance = storedDistance;
+    if (Number.isInteger(initialResult.penalty) && initialResult.penalty >= 0 && initialResult.penalty <= 20) result.penalty = initialResult.penalty;
+    if (Number.isInteger(initialResult.targetIndex) && initialResult.targetIndex >= 0 && initialResult.targetIndex < safeTargets.length) result.targetIndex = initialResult.targetIndex;
+    // Reopening a saved hint displays its awarded bonus; legacy hints earn nothing retroactively.
+    result.bonus = initialResult.bonus === EXACT_MAP_BONUS ? EXACT_MAP_BONUS : 0;
+  }
   let confirmed = Boolean(result);
   let drag = null;
   let dragged = false;
@@ -87,12 +91,14 @@ export function mountMap(container, { targets, onConfirm = () => {}, onCancel = 
     <p class="tl-map__instruction">Drag to pan, zoom, then tap the ${locationPrompt}.</p>
     <div class="tl-map__stage">
       <svg class="tl-map__canvas" tabindex="0" role="img" aria-label="Interactive map. Tap to place a pin, or use arrow keys to move it. Shift and arrow moves faster."><title>Place your pin at the ${locationPrompt}</title><rect class="tl-map__water" width="100%" height="100%"/><g data-layer="land"></g><g data-layer="line"></g><g data-layer="pins"></g></svg>
+      <div class="tl-map__scale" aria-label="Map distance scale" hidden><span></span><i></i></div>
       <div class="tl-map__loading" role="status">Loading map…</div>
     </div>
-    <div class="tl-map__result" aria-live="polite"><div><p class="tl-map__label">Place your pin</p><p class="tl-map__distance">You can adjust it before confirming.</p></div><span class="tl-map__penalty"></span></div>
+    <div class="tl-map__result" aria-live="polite"><div><p class="tl-map__label">Place your pin</p><p class="tl-map__distance">You can adjust it before confirming.</p></div><div class="tl-map__points"><span class="tl-map__penalty"></span><span class="tl-map__base"></span></div></div>
+    <p class="tl-map__cost-note" hidden>Before minimum-score protection.</p>
     <div class="tl-map__legend" hidden><span><i></i>Your pin</span><span><i></i>${locationLabel}</span></div>
     <div class="tl-map__actions"><button class="tl-map__confirm" type="button" data-action="confirm" disabled>Confirm location</button><button class="tl-map__cancel" type="button" data-action="cancel">Back to puzzle</button></div>
-    <p class="tl-map__status">Within 25 km: free. At 1,500 km or more: −20 points.</p>
+    <dl class="tl-map__precision" aria-label="Map scoring"><div><dt>Within ${EXACT_MAP_RADIUS_KM} km</dt><dd>+${EXACT_MAP_BONUS * multiplier} bonus <span>(${EXACT_MAP_BONUS} base ×${multiplier})</span></dd></div><div><dt>Over ${EXACT_MAP_RADIUS_KM}–25 km</dt><dd>No deduction</dd></div><div><dt>1,500 km or more</dt><dd>−${20 * multiplier} points <span>(20 base ×${multiplier})</span></dd></div></dl>
     <p class="tl-map__source">Map: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a></p>`;
   container.replaceChildren(root);
   const query = selector => root.querySelector(selector);
@@ -101,6 +107,19 @@ export function mountMap(container, { targets, onConfirm = () => {}, onCancel = 
   const land = query('[data-layer="land"]');
   const line = query('[data-layer="line"]');
   const pins = query('[data-layer="pins"]');
+
+  function drawScale() {
+    const scale = query('.tl-map__scale');
+    const left = inversePoint([width / 2 - 44, height / 2]);
+    const right = inversePoint([width / 2 + 44, height / 2]);
+    if (!left || !right) { scale.hidden = true; return; }
+    const spanKm = greatCircleDistance(left, right);
+    const scaleKm = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000].filter(value => value <= spanKm).at(-1);
+    if (!scaleKm) { scale.hidden = true; return; }
+    scale.hidden = false;
+    scale.querySelector('span').textContent = `≈ ${scaleKm.toLocaleString()} km`;
+    scale.querySelector('i').style.width = `${88 * scaleKm / spanKm}px`;
+  }
 
   function buildProjection() {
     if (!d3) return;
@@ -144,6 +163,7 @@ export function mountMap(container, { targets, onConfirm = () => {}, onCancel = 
       addCircle(target, 'tl-map__target', 7);
     }
     if (pin) addCircle(pin, 'tl-map__guess', confirmed ? 5 : 7);
+    drawScale();
   }
 
   function update() {
@@ -155,16 +175,23 @@ export function mountMap(container, { targets, onConfirm = () => {}, onCancel = 
     action('confirm').disabled = !pin || confirmed || !geography;
     action('confirm').textContent = confirmed ? 'Location confirmed' : 'Confirm location';
     query('.tl-map__legend').hidden = !confirmed;
+    query('.tl-map__cost-note').hidden = !confirmed || !result?.penalty;
     query('.tl-map__instruction').textContent = confirmed ? `Your location is locked. Explore the ${birthplace ? 'birthplace' : 'connection'} below.` : `Drag to pan, zoom, then tap the ${locationPrompt}.`;
     if (confirmed && result) {
       query('.tl-map__label').textContent = safeTargets[result.targetIndex].label;
-      const displayedDistance = result.distance > 25 && result.distance < 25.5 ? result.distance.toFixed(1) : Math.round(result.distance).toLocaleString();
+      const displayedDistance = result.distance < 1
+        ? (result.distance === 0 ? '0' : '<1')
+        : result.distance <= 25.5 ? (Math.ceil(result.distance * 10) / 10).toFixed(1) : Math.round(result.distance).toLocaleString();
       query('.tl-map__distance').textContent = `${displayedDistance} km from the ${locationLabel.toLowerCase()}`;
-      query('.tl-map__penalty').textContent = result.penalty ? `−${result.penalty} points` : 'Free hint';
+      const points = query('.tl-map__penalty');
+      points.dataset.kind = result.bonus ? 'bonus' : result.penalty ? 'cost' : 'free';
+      points.textContent = result.bonus ? `+${result.bonus * multiplier} points` : result.penalty ? `−${result.penalty * multiplier} points` : 'Free hint';
+      query('.tl-map__base').textContent = result.bonus ? `${result.bonus} base ×${multiplier} · exact` : result.penalty ? `${result.penalty} base ×${multiplier}` : '';
     } else {
       query('.tl-map__label').textContent = pin ? 'Pin placed' : 'Place your pin';
       query('.tl-map__distance').textContent = pin ? 'Move it until you’re ready to confirm.' : 'You can adjust it before confirming.';
       query('.tl-map__penalty').textContent = '';
+      query('.tl-map__base').textContent = '';
     }
     draw();
   }

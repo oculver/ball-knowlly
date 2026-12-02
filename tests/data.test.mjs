@@ -15,7 +15,7 @@ function validPlace(place, description) {
   for (const source of place.sources) assert.equal(new URL(source).protocol, 'https:');
 }
 
-test('real starter bank has seven distinct answers per difficulty and five verified-shape clues', () => {
+test('harder bank has seven distinct answers per difficulty and sourced club clues without giveaway contexts', () => {
   assert.equal(puzzles.length, dataNotes.puzzleCount);
   assert.equal(new Set(puzzles.map(puzzle => puzzle.id)).size, puzzles.length);
   assert.equal(new Set(puzzles.map(puzzle => puzzle.answer.id)).size, puzzles.length);
@@ -23,7 +23,7 @@ test('real starter bank has seven distinct answers per difficulty and five verif
     assert.ok(puzzles.filter(puzzle => puzzle.difficulty === difficulty).length >= 7);
   }
   for (const puzzle of puzzles) {
-    assert.ok(typeof puzzle.context === 'string' && puzzle.context.trim(), `${puzzle.id}: identifying context`);
+    assert.equal(Object.hasOwn(puzzle, 'context'), false, `${puzzle.id}: no upfront career giveaway`);
     assert.equal(puzzle.clues.length, 5, puzzle.id);
     assert.equal(new Set(puzzle.clues.map(clue => clue.id)).size, 5, puzzle.id);
     validPlace(puzzle.answer.birthplace, `${puzzle.id}: birthplace`);
@@ -87,19 +87,24 @@ test('all real birthplace and club targets work through the core without consumi
       for (const target of getHintTargets(puzzle, 'clue', index)) {
         const hinted = useMapHint(round, puzzle, 'clue', index, target);
         assert.equal(hinted.mapHints[`clue:${index}`].penalty, 0, `${puzzle.id}/${index}`);
-        assert.equal(hinted.mapHints[`clue:${index}`].target.name, target.name);
+        // Distinct shared clubs can use the same city pin (e.g. Fulham/Spurs).
+        // The selected club in an exact distance tie is immaterial to scoring.
+        const accepted = hinted.mapHints[`clue:${index}`].target;
+        assert.equal(accepted.lat, target.lat);
+        assert.equal(accepted.lng, target.lng);
+        assert.equal(hinted.mapHints[`clue:${index}`].bonus, 10);
       }
       round = useMapHint(round, puzzle, 'clue', index, puzzle.clues[index].clubs[0]);
     }
     assert.equal(round.guesses.length, 0);
     assert.equal(Object.keys(round.mapHints).length, 6);
-    assert.equal(getBasePoints(round), 60);
+    assert.equal(getBasePoints(round), 120);
   }
 });
 
 test('map display and authoritative scoring agree for actual multi-club clues', () => {
   const cases = [
-    { answer: 'lionel-messi', teammate: 'luis-suarez', club: 'miami', pin: { lat: 26.2, lng: -80.2 } },
+    { answer: 'kaka', teammate: 'julio-baptista', club: 'orlando', pin: { lat: 28.6, lng: -81.4 } },
     { answer: 'didier-drogba', teammate: 'nicolas-anelka', club: 'shanghai', pin: { lat: 31.2, lng: 121.5 } },
     { answer: 'arjen-robben', teammate: 'mark-van-bommel', club: 'psv', pin: { lat: 51.5, lng: 5.5 } },
   ];
@@ -114,8 +119,41 @@ test('map display and authoritative scoring agree for actual multi-club clues', 
     assert.equal(authoritative.target.id, example.club);
     assert.equal(displayed.targetIndex, authoritative.targetIndex);
     assert.equal(displayed.penalty, authoritative.penalty);
+    assert.equal(displayed.bonus, authoritative.bonus);
     assert.ok(Math.abs(displayed.distance - authoritative.distanceKm) < 0.000001);
   }
+});
+
+test('opening clues can be witnessed at three different clubs without using national-team links', () => {
+  function distinctWitnesses(clues, used = new Set()) {
+    if (!clues.length) return true;
+    return clues[0].clubs.some(club => !used.has(club.id)
+      && distinctWitnesses(clues.slice(1), new Set([...used, club.id])));
+  }
+  for (const puzzle of puzzles) {
+    assert.ok(distinctWitnesses(puzzle.clues.slice(0, 3)), `${puzzle.id}: three distinct club stops`);
+  }
+});
+
+test('editorial regressions preserve unusual loans and repair the known Tevez ambiguity', () => {
+  const answer = name => puzzles.find(puzzle => puzzle.answer.id === name);
+  const shared = (name, clue) => answer(name).clues.find(player => player.id === clue).clubs.map(club => club.id).sort();
+  // Evra also fits Noble + Pirlo + Vidić. He did not play with Džeko at City.
+  const tevezOpening = answer('carlos-tevez').clues.slice(0, 3).map(clue => clue.id);
+  assert.ok(tevezOpening.includes('edin-dzeko'));
+  assert.ok(!tevezOpening.includes('andrea-pirlo'));
+  // Zlatan also fits Rebić + Messi + Ronaldinho. Robbie Keane removes that match.
+  assert.deepEqual(answer('kevin-prince-boateng').clues.slice(0, 3).map(clue => clue.id),
+    ['ante-rebic', 'lionel-messi', 'robbie-keane']);
+  // Kranjčar and Modrić's loan timings do not support Dinamo as a shared first team.
+  assert.deepEqual(shared('niko-kranjcar', 'luka-modric'), ['spurs']);
+  assert.deepEqual(shared('niko-kranjcar', 'joey-barton'), ['qpr', 'rangers']);
+  assert.deepEqual(shared('edgar-davids', 'wilfried-zaha'), ['palace']);
+  assert.deepEqual(shared('edgar-davids', 'patrick-kluivert'), ['ajax', 'barca', 'milan']);
+  assert.deepEqual(shared('joe-allen', 'wilfried-bony'), ['stoke']);
+  assert.deepEqual(shared('xherdan-shaqiri', 'thiago-alcantara'), ['bayern', 'liverpool']);
+  assert.deepEqual(shared('angel-di-maria', 'gianluigi-buffon'), ['psg']);
+  assert.deepEqual(shared('kaka', 'julio-baptista'), ['orlando', 'saopaulo']);
 });
 
 test('real easy, medium and hard rounds apply deductions before multiplying and restore their score', () => {

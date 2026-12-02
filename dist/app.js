@@ -1,12 +1,13 @@
 import { puzzles, playerOptions } from './puzzles.js';
-import { getDayKey, getNextReset, selectDailyPuzzles, newRound, getBasePoints, getRoundScore, guessPlayer, revealTeammate, useMapHint, getHintTargets, getRevealedClues, normalizeName, DIFFICULTY_MULTIPLIERS } from './core.js';
+import { getDayKey, getNextReset, selectDailyPuzzles, newRound, getBasePoints, getRoundScore, guessPlayer, revealTeammate, useMapHint, getHintTargets, getRevealedClues, normalizeName, DIFFICULTY_MULTIPLIERS, MAX_BASE_POINTS } from './core.js';
 import { mountMap } from './map.js';
 
 const $ = id => document.getElementById(id);
 const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[char]);
 const titleCase = value => value[0].toUpperCase() + value.slice(1);
-const MAX = { easy:100, medium:200, hard:300 };
-const STORAGE_PREFIX = 'touchline:v1:';
+const MAX = Object.fromEntries(Object.entries(DIFFICULTY_MULTIPLIERS).map(([difficulty,multiplier]) => [difficulty,MAX_BASE_POINTS*multiplier]));
+const DAILY_MAX = Object.values(MAX).reduce((sum,value) => sum+value,0);
+const STORAGE_PREFIX = 'touchline:v2:';
 let dayKey, daily, rounds, selected = 0, selectedPlayer = null, suggestions = [], suggestionIndex = -1, mapView = null, storageWarned = false;
 let resetAt = getNextReset();
 const optionsByName = new Map();
@@ -58,7 +59,7 @@ function loadDay(key) {
 }
 
 function save() {
-  try { localStorage.setItem(STORAGE_PREFIX + dayKey,JSON.stringify({ version:1, dayKey, selected, rounds })); }
+  try { localStorage.setItem(STORAGE_PREFIX + dayKey,JSON.stringify({ version:2, dayKey, selected, rounds })); }
   catch {
     if (!storageWarned) { toast('Browser storage is unavailable. Keep this tab open to preserve your progress.'); storageWarned = true; }
   }
@@ -97,10 +98,8 @@ function render() {
   $('round-caption').textContent = `${puzzle.difficulty.toUpperCase()} · ROUND ${selected+1}`;
   $('round-title').textContent = ended ? (round.status==='solved'?'Connection made.':'One for next time.') : 'Who’s the missing player?';
   $('potential').textContent = round.status==='failed' ? '0' : String(getBasePoints(round)*multiplier);
-  $('potential-label').textContent = ended ? 'points earned' : 'points available';
+  $('potential-label').textContent = ended ? 'points earned' : 'score if solved';
   $('base-points').textContent = round.status==='failed' ? 'Round complete' : `${getBasePoints(round)} base ×${multiplier}`;
-  $('puzzle-context').hidden = !puzzle.context;
-  $('puzzle-context').textContent = puzzle.context || '';
   const revealed = getRevealedClues(round,puzzle);
   $('clues').innerHTML = revealed.map((clue,index) => {
     const hint = round.mapHints['clue:' + index];
@@ -114,12 +113,13 @@ function render() {
   $('give-up').hidden = ended;
   $('guess-history').innerHTML = round.guesses.map(guess => `<div class="guess-entry${guess.correct?' correct':''}"><span>${escape(guess.name)}</span><span>${guess.correct?'✓ Correct':'Not this player · −10 base'}</span></div>`).join('');
   const birthHint = round.mapHints.birthplace;
-  $('birthplace-hint').innerHTML = `<span class="hint-icon" aria-hidden="true">◎</span><span><strong>${birthHint?'Birthplace revealed':'Birthplace'}</strong><small>${birthHint?escape(birthHint.target.name + ', ' + birthHint.target.country):'Pin where they were born'}</small></span><b>${birthHint?'View':'0–20'}</b>`;
+  $('birthplace-hint').innerHTML = `<span class="hint-icon" aria-hidden="true">◎</span><span><strong>${birthHint?'Birthplace revealed':'Birthplace'}</strong><small>${birthHint?escape(birthHint.target.name + ', ' + birthHint.target.country):'Pin where they were born'}</small></span><b>${birthHint?'View':'+10 / −20'}</b>`;
   const allExtra = round.extraRevealed >= 2 || revealed.length >= puzzle.clues.length;
   $('extra-teammate').disabled = allExtra;
   $('extra-teammate').innerHTML = `<span class="hint-icon" aria-hidden="true">＋</span><span><strong>${allExtra?'All five revealed':round.extraRevealed===1?'Fifth teammate':'Fourth teammate'}</strong><small>${allExtra?'Every connection is in play':'Another piece of the puzzle'}</small></span><b>${allExtra?'✓':'−20'}</b>`;
-  $('floor-note').hidden = getBasePoints(round) > 10;
-  $('round-bottom-note').textContent = ended ? 'Your result is saved. Try another daily mystery.' : `A correct solve is always worth at least ${10*multiplier} points on ${puzzle.difficulty}.`;
+  const bonusTotal = Object.values(round.mapHints).reduce((sum,hint)=>sum+(hint.bonus || 0),0);
+  $('floor-note').hidden = getBasePoints(round) - bonusTotal > 10;
+  $('round-bottom-note').textContent = ended ? 'Your result is saved. Try another daily mystery.' : `Exact pins earn +${10*multiplier} before you solve. A correct solve earns at least ${10*multiplier}.`;
   $('answer-panel').hidden = !ended;
   if (ended) renderAnswer(puzzle,round);
   renderScore();
@@ -140,6 +140,7 @@ function renderScore() {
   const completed = rounds.filter(round => round.status !== 'playing').length;
   const solved = rounds.filter(round => round.status === 'solved').length;
   $('daily-score').textContent = total;
+  $('daily-maximum').textContent = '/ ' + DAILY_MAX;
   $('daily-status').textContent = completed===3 ? `${solved} of 3 mysteries solved. See you tomorrow.` : completed ? `${completed} of 3 rounds complete. Keep connecting.` : 'Three chances to make your mark.';
   $('score-breakdown').innerHTML = daily.map((puzzle,index) => {
     const round=rounds[index], ended=round.status!=='playing';
@@ -217,11 +218,11 @@ function openMap(kind,clueIndex) {
   $('map-dialog-title').textContent=birth?'Where were they born?':'Where did they play together?';
   $('map-context').textContent=birth?'Place a pin at the mystery player’s birth town or city.':'Place a pin at a club’s home city. Every verified shared club counts.';
   const multiplier=DIFFICULTY_MULTIPLIERS[puzzle.difficulty];
-  $('map-multiplier').textContent=`Map deductions are base points. This ${puzzle.difficulty} round multiplies the final score by ${multiplier}. Closing before confirmation is free.`;
+  $('map-multiplier').textContent=`Within 5 km earns +${10*multiplier} points on ${puzzle.difficulty} (×${multiplier}). Bonuses count when you solve the player. Closing before confirmation is free.`;
   $('map-dialog').showModal();
   const targets=getHintTargets(puzzle,kind,clueIndex).map(target=>({...target,label:birth?`${target.name}, ${target.country}`:`${target.name} · ${target.city}`}));
   mapView=mountMap($('map-container'),{
-    targets, locationType:birth?'birthplace':'club', initialResult:round.mapHints[key] || null,
+    targets, multiplier, locationType:birth?'birthplace':'club', initialResult:round.mapHints[key] || null,
     onCancel:closeMap,
     onConfirm:result=>{
       if(checkNewDay()||dayKey!==capturedDay||selected!==capturedIndex)return;
@@ -263,9 +264,10 @@ async function shareScore() {
   const lines=rounds.map((round,index)=>{
     const icons=round.guesses.map(guess=>guess.correct?'🟩':'🟥').join('') || (round.status==='failed'?'❌':'⬜');
     const hints=Object.keys(round.mapHints).length;
-    return `${titleCase(daily[index].difficulty)} ×${DIFFICULTY_MULTIPLIERS[daily[index].difficulty]} ${icons} ${getRoundScore(round)}/${MAX[daily[index].difficulty]}${hints?' · 🗺 '+hints:''}${round.extraRevealed?' · +'+round.extraRevealed+' teammates':''}`;
+    const exactHits=Object.values(round.mapHints).filter(hint=>hint.bonus>0).length;
+    return `${titleCase(daily[index].difficulty)} ×${DIFFICULTY_MULTIPLIERS[daily[index].difficulty]} ${icons} ${getRoundScore(round)}/${MAX[daily[index].difficulty]}${hints?' · 🗺 '+hints:''}${exactHits?' · 🎯 '+exactHits:''}${round.extraRevealed?' · +'+round.extraRevealed+' teammates':''}`;
   });
-  const text=`Touchline · ${dayKey}\n${lines.join('\n')}\n${score}/600\nhttps://touchline-daily-ojc.inventiveatoll1.chatgpt.site/`;
+  const text=`Touchline · ${dayKey}\n${lines.join('\n')}\n${score}/${DAILY_MAX}\nhttps://touchline-daily-ojc.inventiveatoll1.chatgpt.site/`;
   try{await navigator.clipboard.writeText(text);$('share-status').textContent='Copied! Your share contains no answers.';}
   catch{
     $('info-title').textContent='Share your score';
@@ -278,11 +280,11 @@ $('share-score').addEventListener('click',shareScore);
 function showInfo() {
   $('info-title').textContent='The rules of the game';
   $('info-content').innerHTML=`<p>Find three mystery footballers each day: <strong>easy ×1, medium ×2, hard ×3</strong>. You have five player guesses for each, and can play them in any order.</p>
-  <h3>Follow the connections</h3><p>Start with three club teammates and a short identifying clue. Search for a player and submit your guess. Spelling and accents aren’t the challenge.</p>
+  <h3>Follow the connections</h3><p>Start with three club teammates. Work out the player whose career connects them. Search for a player and submit your guess. Spelling and accents aren’t the challenge.</p><p>Easy features established players. Medium leans toward cult heroes and supporting players at big clubs. Hard draws on forgotten loans, brief overlaps and unexpected career stops.</p>
   <h3>Spend points on information</h3><table><thead><tr><th>Action</th><th>Base cost</th></tr></thead><tbody><tr><td>Incorrect player guess</td><td>10</td></tr><tr><td>Reveal fourth teammate</td><td>20</td></tr><tr><td>Reveal fifth teammate</td><td>20</td></tr><tr><td>Map a shared club</td><td>0–20</td></tr><tr><td>Map the birthplace</td><td>0–20</td></tr></tbody></table>
-  <p>Each revealed teammate gets one map attempt. You also get one birthplace attempt. Opening or cancelling a map is free; confirming spends the points and reveals the location. Revisiting a revealed map is free. There is no nationality reveal.</p>
-  <h3>Closer pin, cheaper hint</h3><p>Place the pin at a shared club’s home city or the mystery player’s birth town. If a pair shared several clubs, your nearest valid club counts. The location is revealed even if your pin is far away.</p><table><thead><tr><th>Distance</th><th>Base deduction</th></tr></thead><tbody><tr><td>Within 25 km</td><td>0</td></tr><tr><td>100 km</td><td>3</td></tr><tr><td>300 km</td><td>8</td></tr><tr><td>750 km</td><td>14</td></tr><tr><td>1,500 km or more</td><td>20</td></tr></tbody></table><p>Costs increase gradually between those distances. The same scale applies everywhere. Zoom in for accurate placement.</p>
-  <h3>Every solve counts</h3><p>Start with 100 base points. After deductions, a correct solve is always worth at least 10 base points. Then apply the difficulty multiplier: up to <strong>100 + 200 + 300 = 600</strong> daily. An unsolved or revealed answer earns 0.</p>
+  <p>Each revealed teammate gets one map attempt. You also get one birthplace attempt. Opening or cancelling a map is free; confirming applies the score change and reveals the location. Play any maps you want before solving the player: solving ends the round and locks its score. Revisiting a revealed map is free and cannot earn another bonus. There is no nationality reveal.</p>
+  <h3>Pin it precisely</h3><p>Place the pin at a shared club’s home city or the mystery player’s birth town. If a pair shared several clubs, your nearest valid club counts. The location is revealed even if your pin is far away.</p><table><thead><tr><th>Distance</th><th>Base score change</th></tr></thead><tbody><tr><td>Within 5 km · exact</td><td>+10</td></tr><tr><td>Over 5 km, within 25 km</td><td>0</td></tr><tr><td>100 km</td><td>−3</td></tr><tr><td>300 km</td><td>−8</td></tr><tr><td>750 km</td><td>−14</td></tr><tr><td>1,500 km or more</td><td>−20</td></tr></tbody></table><p>Costs increase gradually beyond 25 km. The same scale applies everywhere. “Exact” allows a 5 km radius around the town or city center, so it is achievable on a phone. Zoom in for accurate placement.</p>
+  <h3>Every solve counts</h3><p>Start with 100 base points. Subtract costs, protect a minimum of 10 base points, then add any exact-pin bonuses. Finally apply the difficulty multiplier, including to bonuses: an exact pin earns <strong>+10 on easy, +20 on medium and +30 on hard</strong>. An unsolved or revealed answer earns 0.</p><p>The maximum is <strong>140 + 280 + 420 = ${DAILY_MAX}</strong> daily: solve each player on the first guess and pinpoint the initial three connections and birthplace. Extra teammates still cost 20 base points each; their maps can each earn a 10-base-point bonus.</p>
   <h3>A new matchday at midnight</h3><p>The daily challenge refreshes at <strong>12:00 am America/Chicago</strong>, following Central Standard and Daylight Time. Everyone sees the same dated challenge. Progress stays in this browser, including after refresh.</p>
   <h3>The football records</h3><p>This first edition contains ${puzzles.length} curated puzzles, rotating through each difficulty’s starter bank. Teammate clues use documented overlapping senior club careers; they do not imply a verified shared appearance in every case. Loans and alternate shared clubs are checked. National-team-only connections are excluded.</p><p>Player and career facts are checked against public Wikipedia biographies; the source links appear after each answer. <a href="https://www.wikidata.org/wiki/Wikidata:Licensing" target="_blank" rel="noopener noreferrer">Wikidata structured data</a> is CC0. Map geometry is <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">Natural Earth</a>, through world-atlas. No player photographs are used.</p>`;
   $('info-dialog').showModal();

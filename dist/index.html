@@ -23,8 +23,7 @@
         <section class="play-area" aria-label="Daily mystery players">
           <div id="round-tabs" class="round-tabs" role="tablist" aria-label="Choose a difficulty"></div>
           <div class="round-panel" id="round-panel" role="tabpanel">
-            <div class="round-top"><div><p class="eyebrow" id="round-caption">EASY · ROUND 1</p><h2 id="round-title">Who’s the missing player?</h2></div><div class="available"><strong id="potential">100</strong><span id="potential-label">points available</span><small id="base-points">100 base ×1</small></div></div>
-            <p id="puzzle-context" class="puzzle-context" hidden></p>
+            <div class="round-top"><div><p class="eyebrow" id="round-caption">EASY · ROUND 1</p><h2 id="round-title">Who’s the missing player?</h2></div><div class="available"><strong id="potential">100</strong><span id="potential-label">score if solved</span><small id="base-points">100 base ×1</small></div></div>
             <p id="clue-lead" class="section-label">They were club teammates with…</p>
             <div id="clues" class="clues"></div>
             <section id="guess-section" class="guess-section" aria-label="Guess the mystery player">
@@ -37,16 +36,16 @@
             </section>
             <div id="guess-history" class="guess-history" aria-label="Previous guesses"></div>
             <section id="hint-section" class="hint-section" aria-label="More hints">
-              <div class="hint-heading"><h3>Need another angle?</h3><span>Costs are base points</span></div>
-              <div class="hint-options"><button id="birthplace-hint" class="hint-button"><span class="hint-icon" aria-hidden="true">◎</span><span><strong>Birthplace</strong><small>Pin where they were born</small></span><b>0–20</b></button><button id="extra-teammate" class="hint-button"><span class="hint-icon" aria-hidden="true">＋</span><span><strong>Fourth teammate</strong><small>Another piece of the puzzle</small></span><b>−20</b></button></div>
-              <p id="floor-note" class="floor-note" hidden>Your minimum solve score is protected. Hints won’t lower it further.</p>
+              <div class="hint-heading"><h3>Need another angle?</h3><span>Base points, before ×</span></div>
+              <div class="hint-options"><button id="birthplace-hint" class="hint-button"><span class="hint-icon" aria-hidden="true">◎</span><span><strong>Birthplace</strong><small>Pin where they were born</small></span><b>+10 / −20</b></button><button id="extra-teammate" class="hint-button"><span class="hint-icon" aria-hidden="true">＋</span><span><strong>Fourth teammate</strong><small>Another piece of the puzzle</small></span><b>−20</b></button></div>
+              <p id="floor-note" class="floor-note" hidden>Your 10-base-point minimum is protected. Exact-pin bonuses are added on top.</p>
             </section>
             <section id="answer-panel" class="answer-panel" hidden></section>
             <div class="round-bottom"><span id="round-bottom-note">A correct solve is always worth at least 10 base points.</span><button id="give-up" class="text-button">Reveal answer</button></div>
           </div>
         </section>
         <aside class="daily-sidebar" aria-label="Your daily score">
-          <section class="score-card"><p class="eyebrow">YOUR MATCHDAY</p><div class="total-score"><strong id="daily-score">0</strong><span>/ 600</span></div><p id="daily-status">Three chances to make your mark.</p><div id="score-breakdown" class="score-breakdown"></div><button id="share-score" class="button secondary">Share your score</button><p id="share-status" class="share-status" role="status"></p></section>
+          <section class="score-card"><p class="eyebrow">YOUR MATCHDAY</p><div class="total-score"><strong id="daily-score">0</strong><span id="daily-maximum">/ 840</span></div><p class="bonus-note">Includes exact-pin bonuses</p><p id="daily-status">Three chances to make your mark.</p><div id="score-breakdown" class="score-breakdown"></div><button id="share-score" class="button secondary">Share your score</button><p id="share-status" class="share-status" role="status"></p></section>
           <section class="reset-card"><span class="clock-mark" aria-hidden="true">◷</span><div><p>Next challenge</p><strong id="reset-countdown">--:--:--</strong><small>Midnight Central Time</small></div></section>
           <p class="save-note">Your progress is saved in this browser.<br>Everyone gets the same daily puzzles.</p>
         </aside>

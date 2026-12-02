@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import {
   getDayKey, getNextReset, selectDailyPuzzles, newRound, getBasePoints,
   getRoundScore, guessPlayer, revealTeammate, useMapHint, normalizeName,
-  calculatePenalty, haversine, getRevealedClues, getHintTargets,
+  calculatePenalty, calculateMapBonus, haversine, getRevealedClues, getHintTargets,
+  EXACT_MAP_RADIUS_KM, EXACT_MAP_BONUS, MAX_BASE_POINTS,
 } from '../dist/core.js';
 
 function fixture(difficulty = 'easy', suffix = 'one') {
@@ -178,16 +179,18 @@ test('map hints recompute their own cost and never consume player guesses', () =
   const puzzle = fixture();
   const initial = freezeDeep(newRound(puzzle));
   const hinted = useMapHint(initial, puzzle, 'birthplace', null,
-    { lat: -30, lng: -100, penalty: 0, distanceKm: 0, target: { name: 'Fake' } });
+    { lat: -30, lng: -100, penalty: 0, bonus: 10, distanceKm: 0, target: { name: 'Fake' } });
   assert.equal(hinted.mapHints.birthplace.penalty, 20);
+  assert.equal(hinted.mapHints.birthplace.bonus, 0);
   assert.equal(hinted.mapHints.birthplace.target.name, 'Birth city');
   assert.ok(hinted.mapHints.birthplace.distanceKm > 1500);
   assert.equal(getBasePoints(hinted), 80);
   assert.equal(hinted.guesses.length, 0);
   assert.deepEqual(initial.mapHints, {});
-  const exact = useMapHint(newRound(puzzle), puzzle, 'birth', null, puzzle.answer.birthplace);
+  const exact = useMapHint(newRound(puzzle), puzzle, 'birth', null, { ...puzzle.answer.birthplace, bonus: 0 });
   assert.equal(exact.mapHints.birthplace.penalty, 0);
-  assert.equal(getBasePoints(exact), 100);
+  assert.equal(exact.mapHints.birthplace.bonus, 10);
+  assert.equal(getBasePoints(exact), 110);
 });
 
 test('multiple shared clubs score against and reveal the nearest legitimate target', () => {
@@ -198,6 +201,7 @@ test('multiple shared clubs score against and reveal the nearest legitimate targ
   assert.equal(puzzle.clues[0].clubs[0].name, 'Club 0');
   const hinted = useMapHint(newRound(puzzle), puzzle, 'clue', 0, { lat: -30, lng: 150 });
   assert.equal(hinted.mapHints['clue:0'].penalty, 0);
+  assert.equal(hinted.mapHints['clue:0'].bonus, 10);
   assert.equal(hinted.mapHints['clue:0'].target.name, 'Second legitimate club');
   assert.equal(hinted.mapHints['clue:0'].targetIndex, 1);
 });
@@ -224,7 +228,7 @@ test('all six map hints can be used once, with extra clues gated by reveals', ()
   }
   assert.equal(Object.keys(round.mapHints).length, 6);
   assert.equal(round.guesses.length, 0);
-  assert.equal(getBasePoints(round), 60);
+  assert.equal(getBasePoints(round), 120);
   assert.throws(() => useMapHint(round, puzzle, 'birth', null, puzzle.answer.birthplace), /already been used/);
 });
 
@@ -255,4 +259,89 @@ test('ended rounds reject all further actions and a different puzzle cannot reus
   assert.throws(() => useMapHint(solved, puzzle, 'birthplace', null, { lat: 0, lng: 0 }), /ended/);
   assert.throws(() => guessPlayer(newRound(puzzle), fixture('hard'), 'Someone'), /does not belong/);
   assert.equal(getRoundScore(solved), 100);
+});
+
+test('exact-map bonus includes five kilometres but not the rest of the free-hint zone', () => {
+  assert.equal(EXACT_MAP_RADIUS_KM, 5);
+  assert.equal(EXACT_MAP_BONUS, 10);
+  for (const distance of [0, 4.999, 5]) assert.equal(calculateMapBonus(distance), 10);
+  for (const distance of [5.0001, 10, 25, 25.001, 1500]) assert.equal(calculateMapBonus(distance), 0);
+  for (const distance of [0, 5, 5.0001, 25]) assert.equal(calculatePenalty(distance), 0);
+  for (const distance of [-1, NaN, Infinity, '5']) assert.throws(() => calculateMapBonus(distance), /Invalid/);
+
+  const puzzle = fixture();
+  puzzle.answer.birthplace = { name: 'Equator city', country: 'Example', lat: 0, lng: 0 };
+  for (const [distance, expectedBonus] of [[4.99, 10], [5.01, 0], [24.99, 0], [25.01, 0]]) {
+    const pin = { lat: distance / 6371.0088 * 180 / Math.PI, lng: 0 };
+    const hinted = useMapHint(newRound(puzzle), puzzle, 'birthplace', null, pin);
+    assert.equal(hinted.mapHints.birthplace.bonus, expectedBonus, `${distance} km`);
+    assert.equal(hinted.mapHints.birthplace.penalty, distance > 25 ? 1 : 0, `${distance} km`);
+  }
+});
+
+test('precise-map rewards are multiplied on a solve and forfeited on a failure', () => {
+  for (const [difficulty, multiplier] of [['easy', 1], ['medium', 2], ['hard', 3]]) {
+    const puzzle = fixture(difficulty);
+    const hinted = useMapHint(newRound(puzzle), puzzle, 'birthplace', null, puzzle.answer.birthplace);
+    assert.equal(getRoundScore(hinted), 0);
+    const solved = guessPlayer(hinted, puzzle, puzzle.answer);
+    assert.equal(getRoundScore(solved), 110 * multiplier);
+    assert.equal(getRoundScore(JSON.parse(JSON.stringify(solved))), 110 * multiplier);
+    let failed = hinted;
+    for (let index = 0; index < 5; index += 1) failed = guessPlayer(failed, puzzle, `Wrong ${index}`);
+    assert.equal(failed.status, 'failed');
+    assert.equal(getRoundScore(failed), 0);
+  }
+});
+
+test('a precise pin is rewarded only once and cannot be collected after solving', () => {
+  const puzzle = fixture();
+  const hinted = freezeDeep(useMapHint(newRound(puzzle), puzzle, 'clue', 0, puzzle.clues[0].clubs[0]));
+  assert.equal(getBasePoints(hinted), 110);
+  assert.throws(() => useMapHint(hinted, puzzle, 'clue', 0, puzzle.clues[0].clubs[0]), /already been used/);
+  assert.equal(getBasePoints(hinted), 110);
+  const solved = guessPlayer(hinted, puzzle, puzzle.answer);
+  assert.throws(() => useMapHint(solved, puzzle, 'clue', 1, puzzle.clues[1].clubs[0]), /ended/);
+  assert.equal(getRoundScore(solved), 110);
+});
+
+test('earned bonuses survive the score floor instead of disappearing into deductions', () => {
+  for (const [difficulty, multiplier] of [['easy', 1], ['medium', 2], ['hard', 3]]) {
+    const puzzle = fixture(difficulty);
+    let round = newRound(puzzle);
+    for (let index = 0; index < 4; index += 1) round = guessPlayer(round, puzzle, `Wrong ${index}`);
+    round = revealTeammate(revealTeammate(round, puzzle), puzzle);
+    for (let index = 0; index < 3; index += 1) {
+      round = useMapHint(round, puzzle, 'clue', index, { lat: -50, lng: -150 });
+    }
+    assert.equal(getBasePoints(round), 10);
+    round = useMapHint(round, puzzle, 'birthplace', null, puzzle.answer.birthplace);
+    assert.equal(getBasePoints(round), 20);
+    round = useMapHint(round, puzzle, 'clue', 3, puzzle.clues[3].clubs[0]);
+    assert.equal(getBasePoints(round), 30);
+    round = guessPlayer(round, puzzle, puzzle.answer);
+    assert.equal(getRoundScore(round), 30 * multiplier);
+  }
+});
+
+test('the maximum is 140 base points; buying extra clues cannot increase it', () => {
+  assert.equal(MAX_BASE_POINTS, 140);
+  let dailyScore = 0;
+  for (const [difficulty, multiplier] of [['easy', 1], ['medium', 2], ['hard', 3]]) {
+    const puzzle = fixture(difficulty);
+    let round = useMapHint(newRound(puzzle), puzzle, 'birthplace', null, puzzle.answer.birthplace);
+    for (let index = 0; index < 3; index += 1) {
+      round = useMapHint(round, puzzle, 'clue', index, puzzle.clues[index].clubs[0]);
+    }
+    assert.equal(getBasePoints(round), MAX_BASE_POINTS);
+    const solved = guessPlayer(round, puzzle, puzzle.answer);
+    assert.equal(getRoundScore(solved), MAX_BASE_POINTS * multiplier);
+    dailyScore += getRoundScore(solved);
+    for (let index = 3; index < 5; index += 1) {
+      round = revealTeammate(round, puzzle);
+      round = useMapHint(round, puzzle, 'clue', index, puzzle.clues[index].clubs[0]);
+      assert.equal(getBasePoints(round), MAX_BASE_POINTS - 10 * (index - 2));
+    }
+  }
+  assert.equal(dailyScore, 840);
 });

@@ -47,6 +47,37 @@ const cities = {
   lisbon: ['Lisbon', 'Portugal', 38.72528, -9.15000, 'Lisbon'],
   udine: ['Udine', 'Italy', 46.067, 13.233, 'Udine'],
   fortlauderdale: ['Fort Lauderdale', 'United States', 26.14111, -80.14444, 'Fort Lauderdale, Florida'],
+  sintniklaas: ['Sint-Niklaas', 'Belgium', 51.167, 4.133, 'Sint-Niklaas'],
+  antwerp: ['Antwerp', 'Belgium', 51.21778, 4.40028, 'Antwerp'],
+  nacogdoches: ['Nacogdoches', 'United States', 31.60389, -94.65611, 'Nacogdoches, Texas'],
+  sevres: ['Sèvres', 'France', 48.8239, 2.2117, 'Sèvres'],
+  macclesfield: ['Macclesfield', 'England', 53.25, -2.13, 'Macclesfield'],
+  zagreb: ['Zagreb', 'Croatia', 45.81306, 15.97750, 'Zagreb'],
+  hamburg: ['Hamburg', 'Germany', 53.550, 10.000, 'Hamburg'],
+  gjilan: ['Gjilan', 'Kosovo', 42.46472, 21.46694, 'Gjilan'],
+  carmarthen: ['Carmarthen', 'Wales', 51.85861, -4.31333, 'Carmarthen'],
+  dimona: ['Dimona', 'Israel', 31.067, 35.033, 'Dimona'],
+  berlin: ['Berlin', 'Germany', 52.52000, 13.40500, 'Berlin'],
+  copenhagen: ['Copenhagen', 'Denmark', 55.67611, 12.56833, 'Copenhagen'],
+  paramaribo: ['Paramaribo', 'Suriname', 5.85222, -55.20389, 'Paramaribo'],
+  amsterdam: ['Amsterdam', 'Netherlands', 52.37278, 4.89361, 'Amsterdam'],
+  brussels: ['Anderlecht, Brussels', 'Belgium', 50.833, 4.333, 'Anderlecht'],
+  southampton: ['Southampton', 'England', 50.90250, -1.40417, 'Southampton'],
+  alkmaar: ['Alkmaar', 'Netherlands', 52.633, 4.750, 'Alkmaar'],
+  guangzhou: ['Guangzhou', 'China', 23.13000, 113.26000, 'Guangzhou'],
+  seattle: ['Seattle', 'United States', 47.60389, -122.33000, 'Seattle'],
+  newcastle: ['Newcastle upon Tyne', 'England', 54.97389, -1.61333, 'Newcastle upon Tyne'],
+  stoke: ['Stoke-on-Trent', 'England', 53.0255, -2.1761, 'Stoke-on-Trent'],
+  portsmouth: ['Portsmouth', 'England', 50.80583, -1.08722, 'Portsmouth'],
+  glasgow: ['Glasgow', 'Scotland', 55.86111, -4.25000, 'Glasgow'],
+  chicago: ['Chicago', 'United States', 41.88194, -87.62778, 'Chicago'],
+  swansea: ['Swansea', 'Wales', 51.617, -3.950, 'Swansea'],
+  frankfurt: ['Frankfurt', 'Germany', 50.11056, 8.68222, 'Frankfurt'],
+  sunderland: ['Sunderland', 'England', 54.90444, -1.38111, 'Sunderland'],
+  wolfsburg: ['Wolfsburg', 'Germany', 52.42306, 10.78722, 'Wolfsburg'],
+  gelsenkirchen: ['Gelsenkirchen', 'Germany', 51.51028, 7.09417, 'Gelsenkirchen'],
+  saopaulo: ['São Paulo', 'Brazil', -23.550, -46.633, 'São Paulo'],
+  orlando: ['Orlando', 'United States', 28.54222, -81.37917, 'Orlando, Florida'],
 };
 
 const clubs = {
@@ -81,6 +112,30 @@ const clubs = {
   westham: ['West Ham United', 'london', 'West Ham United F.C.'],
   udinese: ['Udinese', 'udine', 'Udinese Calcio'],
   miami: ['Inter Miami', 'fortlauderdale', 'Inter Miami CF'],
+  ajax: ['Ajax', 'amsterdam', 'AFC Ajax'],
+  anderlecht: ['Anderlecht', 'brussels', 'R.S.C. Anderlecht'],
+  antwerp: ['Royal Antwerp', 'antwerp', 'Royal Antwerp F.C.'],
+  southampton: ['Southampton', 'southampton', 'Southampton F.C.'],
+  az: ['AZ Alkmaar', 'alkmaar', 'AZ Alkmaar'],
+  fulham: ['Fulham', 'london', 'Fulham F.C.'],
+  guangzhou: ['Guangzhou R&F', 'guangzhou', 'Guangzhou City F.C.'],
+  seattle: ['Seattle Sounders', 'seattle', 'Seattle Sounders FC'],
+  newcastle: ['Newcastle United', 'newcastle', 'Newcastle United F.C.'],
+  basaksehir: ['İstanbul Başakşehir', 'istanbul', 'İstanbul Başakşehir F.K.'],
+  stoke: ['Stoke City', 'stoke', 'Stoke City F.C.'],
+  portsmouth: ['Portsmouth', 'portsmouth', 'Portsmouth F.C.'],
+  qpr: ['Queens Park Rangers', 'london', 'Queens Park Rangers F.C.'],
+  rangers: ['Rangers', 'glasgow', 'Rangers F.C.'],
+  hamburg: ['Hamburger SV', 'hamburg', 'Hamburger SV'],
+  schalke: ['Schalke 04', 'gelsenkirchen', 'FC Schalke 04'],
+  chicago: ['Chicago Fire', 'chicago', 'Chicago Fire FC'],
+  swansea: ['Swansea City', 'swansea', 'Swansea City A.F.C.'],
+  frankfurt: ['Eintracht Frankfurt', 'frankfurt', 'Eintracht Frankfurt'],
+  sunderland: ['Sunderland', 'sunderland', 'Sunderland A.F.C.'],
+  wolfsburg: ['Wolfsburg', 'wolfsburg', 'VfL Wolfsburg'],
+  palace: ['Crystal Palace', 'london', 'Crystal Palace F.C.'],
+  saopaulo: ['São Paulo', 'saopaulo', 'São Paulo FC'],
+  orlando: ['Orlando City', 'orlando', 'Orlando City SC'],
 };
 
 const people = {};
@@ -136,6 +191,31 @@ const p = {
   vidic: person('Nemanja Vidić'), dinatale: person('Antonio Di Natale'), ramsey: person('Aaron Ramsey'),
   ozil: person('Mesut Özil'), shevchenko: person('Andriy Shevchenko'), inzaghi: person('Filippo Inzaghi'),
   beckham: person('David Beckham'),
+  vertonghen: person('Jan Vertonghen'), alderweireld: person('Toby Alderweireld'),
+  dembele: person('Mousa Dembélé', 'Mousa Dembélé (Belgian footballer)', ['Mousa Dembele']),
+  dempsey: person('Clint Dempsey'), dembaba: person('Demba Ba'), crouch: person('Peter Crouch'),
+  kranjcar: person('Niko Kranjčar', 'Niko Kranjčar', ['Niko Kranjcar']),
+  choupo: person('Eric Maxim Choupo-Moting', 'Eric Maxim Choupo-Moting', ['Choupo-Moting', 'Eric Choupo Moting']),
+  shaqiri: person('Xherdan Shaqiri'), allen: person('Joe Allen'), benayoun: person('Yossi Benayoun'),
+  boateng: person('Kevin-Prince Boateng', 'Kevin-Prince Boateng', ['Kevin Prince Boateng', 'KPB']),
+  bendtner: person('Nicklas Bendtner', 'Nicklas Bendtner', ['Nicolas Bendtner', 'Lord Bendtner']),
+  davids: person('Edgar Davids'), kane: person('Harry Kane'), thorgan: person('Thorgan Hazard'),
+  darwin: person('Darwin Núñez', 'Darwin Núñez', ['Darwin Nunez']), nainggolan: person('Radja Nainggolan'),
+  romero: person('Sergio Romero'), zahavi: person('Eran Zahavi'),
+  murphy: person('Danny Murphy', 'Danny Murphy (footballer, born 1977)'), martins: person('Obafemi Martins'),
+  friedel: person('Brad Friedel'), zamora: person('Bobby Zamora'), mata: person('Juan Mata'),
+  benarfa: person('Hatem Ben Arfa'), bojan: person('Bojan Krkić', 'Bojan Krkić', ['Bojan', 'Bojan Krkic']),
+  campbell: person('Sol Campbell'), barton: person('Joey Barton'), taarabt: person('Adel Taarabt'),
+  defoe: person('Jermain Defoe'), icardi: person('Mauro Icardi'), bornstein: person('Jonathan Bornstein'),
+  thiago: person('Thiago Alcântara', 'Thiago Alcântara', ['Thiago Alcantara']), bony: person('Wilfried Bony'),
+  balotelli: person('Mario Balotelli'), britton: person('Leon Britton'), afellay: person('Ibrahim Afellay'),
+  arshavin: person('Andrey Arshavin', 'Andrey Arshavin', ['Andrei Arshavin']), cole: person('Carlton Cole'),
+  rebic: person('Ante Rebić', 'Ante Rebić', ['Ante Rebic']), keane: person('Robbie Keane'),
+  sessegnon: person('Stéphane Sessègnon', 'Stéphane Sessègnon', ['Stephane Sessegnon']),
+  zaha: person('Wilfried Zaha'), kluivert: person('Patrick Kluivert'), zidane: person('Zinedine Zidane'),
+  delpiero: person('Alessandro Del Piero'), baptista: person('Julio Baptista', 'Julio Baptista', ['Júlio Baptista']),
+  elia: person('Eljero Elia'), cisse: person('Papiss Cissé', 'Papiss Cissé', ['Papiss Cisse']),
+  eriksen: person('Christian Eriksen'),
 };
 
 function link(playerKey, ...stints) {
@@ -156,11 +236,11 @@ function link(playerKey, ...stints) {
   };
 }
 
-function puzzle(difficulty, key, cityKey, context, clues) {
+function puzzle(difficulty, key, cityKey, clues) {
   const player = people[p[key]];
   const [name, country, lat, lng, title] = cities[cityKey];
   return {
-    id: `${difficulty}-${player.id}`, difficulty, context,
+    id: `${difficulty}-${player.id}`, difficulty,
     answer: { ...player, birthplace: { name, country, lat, lng, sources: [wiki(title)] }, sources: [...player.sources, wiki(title)] },
     clues: clues.map(clue => ({ ...clue, sources: [...player.sources, ...clue.sources] })),
     reviewedAt: '2026-12-02',
@@ -168,95 +248,95 @@ function puzzle(difficulty, key, cityKey, context, clues) {
 }
 
 export const puzzles = [
-  puzzle('easy', 'ronaldo', 'funchal', 'A forward who played for Manchester United in two separate spells.', [
-    link('rooney', ['united', '2004–2009']), link('benzema', ['real', '2009–2018']),
-    link('dybala', ['juventus', '2018–2021']), link('bale', ['real', '2013–2018']), link('marcelo', ['real', '2009–2018']),
-  ]),
-  puzzle('easy', 'messi', 'rosario', 'A forward who spent 2004–2021 in Barcelona’s senior team.', [
-    link('suarez', ['barca', '2014–2020'], ['miami', '2024–2025']), link('mbappe', ['psg', '2021–2023']),
-    link('rakitic', ['barca', '2014–2020']), link('neymar', ['barca', '2013–2017'], ['psg', '2021–2023']),
-    link('iniesta', ['barca', '2004–2018']),
-  ]),
-  puzzle('easy', 'henry', 'lesulis', 'A forward who had a second, loan spell at Arsenal in 2012.', [
-    link('bergkamp', ['arsenal', '1999–2006']), link('messi', ['barca', '2007–2010']),
-    link('trezeguet', ['monaco', '1995–1999']), link('pires', ['arsenal', '2000–2006']), link('cahill', ['redbulls', '2012–2014']),
-  ]),
-  puzzle('easy', 'ibra', 'malmo', 'A striker whose career also included Ajax and LA Galaxy.', [
-    link('pogba', ['united', '2016–2018']), link('messi', ['barca', '2009–2010']), link('cavani', ['psg', '2013–2016']),
-    link('ronaldinho', ['milan', '2010–2011']), link('robinho', ['milan', '2010–2012']),
-  ]),
-  puzzle('easy', 'suarez', 'salto', 'A centre-forward whose senior career also included Groningen and Ajax.', [
-    link('gerrard', ['liverpool', '2011–2014']), link('messi', ['barca', '2014–2020'], ['miami', '2024–2025']),
-    link('griezmann', ['barca', '2019–2020'], ['atletico', '2021–2022']),
-    link('coutinho', ['liverpool', '2013–2014'], ['barca', '2018–2019']), link('koke', ['atletico', '2020–2022']),
-  ]),
-  puzzle('easy', 'lewa', 'warsaw', 'A striker who moved from Borussia Dortmund to Bayern Munich in 2014.', [
-    link('reus', ['dortmund', '2012–2014']), link('muller', ['bayern', '2014–2022']), link('gavi', ['barca', '2022–2025']),
-    link('neuer', ['bayern', '2014–2022']), link('aubameyang', ['dortmund', '2013–2014'], ['barca', '2022']),
-  ]),
-  puzzle('easy', 'salah', 'nagrig', 'A winger whose career included Basel before Chelsea.', [
-    link('dzeko', ['roma', '2015–2017']), link('hazard', ['chelsea', '2014–2015']), link('henderson', ['liverpool', '2017–2023']),
-    link('alisson', ['roma', '2016–2017'], ['liverpool', '2018–2025']), link('mane', ['liverpool', '2017–2022']),
-  ]),
-  puzzle('medium', 'modric', 'zadar', 'A central midfielder who joined Real Madrid from Tottenham in 2012.', [
-    link('bale', ['spurs', '2008–2012'], ['real', '2013–2020; 2021–2022']), link('vdv', ['spurs', '2010–2012']),
-    link('benzema', ['real', '2012–2023']), link('ronaldo', ['real', '2012–2018']), link('marcelo', ['real', '2012–2022']),
-  ]),
-  puzzle('medium', 'etoo', 'douala', 'A striker who played for Mallorca before Barcelona.', [
-    link('lampard', ['chelsea', '2013–2014']), link('sneijder', ['inter', '2009–2011']), link('messi', ['barca', '2004–2009']),
-    link('lukaku', ['everton', '2014–2015']), link('ronaldinho', ['barca', '2004–2008']),
-  ]),
-  puzzle('medium', 'cesc', 'arenys', 'A central midfielder whose senior club career began at Arsenal in 2003.', [
-    link('henry', ['arsenal', '2003–2007']), link('messi', ['barca', '2011–2014']), link('hazard', ['chelsea', '2014–2019']),
-    link('iniesta', ['barca', '2011–2014']), link('giroud', ['chelsea', '2018–2019']),
-  ]),
-  puzzle('medium', 'xabi', 'tolosa', 'A midfielder who retired as a player at Bayern Munich in 2017.', [
-    link('gerrard', ['liverpool', '2004–2009']), link('ronaldo', ['real', '2009–2014']), link('lahm', ['bayern', '2014–2017']),
-    link('torres', ['liverpool', '2007–2009']), link('modric', ['real', '2012–2014']),
-  ]),
-  puzzle('medium', 'silva', 'arguineguin', 'An attacking midfielder who spent a decade at Manchester City, from 2010.', [
-    link('villa', ['valencia', '2006–2010']), link('aguero', ['city', '2011–2020']), link('oyarzabal', ['sociedad', '2020–2023']),
-    link('debruyne', ['city', '2015–2020']), link('yaya', ['city', '2010–2018']),
-  ]),
-  puzzle('medium', 'torres', 'fuenlabrada', 'A striker whose first senior club was Atlético Madrid.', [
-    link('gerrard', ['liverpool', '2007–2011']), link('lampard', ['chelsea', '2011–2014']), link('koke', ['atletico', '2015–2018']),
-    link('griezmann', ['atletico', '2015–2018']), link('honda', ['milan', '2014']),
-  ]),
-  puzzle('medium', 'rvp', 'rotterdam', 'A striker who moved directly from Arsenal to Manchester United in 2012.', [
-    link('bergkamp', ['arsenal', '2004–2006']), link('rooney', ['united', '2012–2015']),
-    link('nani', ['united', '2012–2014'], ['fenerbahce', '2015–2016']), link('kuyt', ['feyenoord', '2003–2004']),
-    link('walcott', ['arsenal', '2006–2012']),
-  ]),
-  puzzle('hard', 'drogba', 'abidjan', 'A striker whose senior career began at Le Mans and ended at Phoenix Rising.', [
+  puzzle('easy', 'drogba', 'abidjan', [
     link('malouda', ['guingamp', '2002–2003'], ['chelsea', '2007–2012']), link('sneijder', ['galatasaray', '2013–2014']),
     link('lampard', ['chelsea', '2004–2012']), link('hazard', ['chelsea', '2014–2015']),
     link('anelka', ['chelsea', '2008–2011'], ['shanghai', '2012']),
   ]),
-  puzzle('hard', 'ronaldinho', 'portoalegre', 'An attacking midfielder and winger whose senior career began at Grêmio.', [
+  puzzle('easy', 'ronaldinho', 'portoalegre', [
     link('pochettino', ['psg', '2001–2003']), link('pato', ['milan', '2008–2011']), link('deco', ['barca', '2004–2008']),
     link('messi', ['barca', '2004–2008']), link('ibra', ['milan', '2010–2011']),
   ]),
-  puzzle('hard', 'robben', 'bedum', 'A winger who began and ended his senior playing career at Groningen.', [
+  puzzle('easy', 'robben', 'bedum', [
     link('terry', ['chelsea', '2004–2007']), link('sneijder', ['real', '2007–2009']), link('ribery', ['bayern', '2009–2019']),
-    link('vanbommel', ['psv', '2002–2004'], ['bayern', '2009–2011']),
-    link('huntelaar', ['psv', '2002'], ['real', '2009']),
+    link('vanbommel', ['psv', '2002–2004'], ['bayern', '2009–2011']), link('huntelaar', ['psv', '2002'], ['real', '2009']),
   ]),
-  puzzle('hard', 'dimaria', 'rosario', 'A winger whose first senior club was Rosario Central.', [
+  puzzle('easy', 'dimaria', 'rosario', [
     link('aimar', ['benfica', '2008–2010']), link('rooney', ['united', '2014–2015']), link('buffon', ['psg', '2018–2019']),
     link('ronaldo', ['real', '2010–2014']), link('messi', ['psg', '2021–2022']),
   ]),
-  puzzle('hard', 'tevez', 'ciudadela', 'A forward who also played for Boca Juniors and Corinthians.', [
-    link('noble', ['westham', '2006–2007']), link('pirlo', ['juventus', '2013–2015']), link('vidic', ['united', '2007–2009']),
-    link('aguero', ['city', '2011–2013']), link('rooney', ['united', '2007–2009']),
+  puzzle('easy', 'tevez', 'ciudadela', [
+    link('noble', ['westham', '2006–2007']), link('dzeko', ['city', '2011–2013']), link('vidic', ['united', '2007–2009']),
+    link('pirlo', ['juventus', '2013–2015']), link('rooney', ['united', '2007–2009']),
   ]),
-  puzzle('hard', 'alexis', 'tocopilla', 'A forward whose senior career began at Cobreloa.', [
+  puzzle('easy', 'alexis', 'tocopilla', [
     link('dinatale', ['udinese', '2008–2011']), link('ramsey', ['arsenal', '2014–2018']),
     link('lukaku', ['united', '2018–2019'], ['inter', '2019–2021']), link('messi', ['barca', '2011–2014']),
     link('ozil', ['arsenal', '2014–2018']),
   ]),
-  puzzle('hard', 'kaka', 'gama', 'An attacking midfielder whose senior career began at São Paulo.', [
+  puzzle('easy', 'kaka', 'gama', [
     link('shevchenko', ['milan', '2003–2006; 2008–2009']), link('ozil', ['real', '2010–2013']),
-    link('robinho', ['milan', '2013–2014']), link('inzaghi', ['milan', '2003–2009']), link('beckham', ['milan', '2009']),
+    link('baptista', ['saopaulo', '2000–2003'], ['orlando', '2016']),
+    link('robinho', ['milan', '2013–2014']), link('beckham', ['milan', '2009']),
+  ]),
+  puzzle('medium', 'vertonghen', 'sintniklaas', [
+    link('suarez', ['ajax', '2007–2011']), link('darwin', ['benfica', '2020–2022']), link('thorgan', ['anderlecht', '2023–2025']),
+    link('kane', ['spurs', '2013–2020']), link('eriksen', ['ajax', '2010–2012'], ['spurs', '2013–2020']),
+  ]),
+  puzzle('medium', 'alderweireld', 'antwerp', [
+    link('suarez', ['ajax', '2008–2011']), link('mane', ['southampton', '2014–2015']), link('nainggolan', ['antwerp', '2022']),
+    link('kane', ['spurs', '2015–2021']), link('koke', ['atletico', '2013–2014']),
+  ]),
+  puzzle('medium', 'dembele', 'antwerp', [
+    link('romero', ['az', '2007–2010']), link('dempsey', ['fulham', '2010–2012'], ['spurs', '2012–2013']),
+    link('zahavi', ['guangzhou', '2019–2020']), link('bale', ['spurs', '2012–2013']), link('vertonghen', ['spurs', '2012–2019']),
+  ]),
+  puzzle('medium', 'dempsey', 'nacogdoches', [
+    link('bale', ['spurs', '2012–2013']), link('murphy', ['fulham', '2007–2012']), link('martins', ['seattle', '2013–2015']),
+    link('friedel', ['spurs', '2012–2013']), link('zamora', ['fulham', '2008–2012']),
+  ]),
+  puzzle('medium', 'dembaba', 'sevres', [
+    link('mata', ['chelsea', '2013–2014']), link('benarfa', ['newcastle', '2011–2013']), link('elia', ['basaksehir', '2019–2020']),
+    link('martins', ['shanghai', '2016; 2018']), link('cisse', ['newcastle', '2012']),
+  ]),
+  puzzle('medium', 'crouch', 'macclesfield', [
+    link('gerrard', ['liverpool', '2005–2008']), link('bojan', ['stoke', '2014–2016; 2018–2019']), link('bale', ['spurs', '2009–2011']),
+    link('modric', ['spurs', '2009–2011']), link('defoe', ['portsmouth', '2008–2009'], ['spurs', '2009–2011']),
+  ]),
+  puzzle('medium', 'kranjcar', 'zagreb', [
+    link('modric', ['spurs', '2009–2012']), link('barton', ['qpr', '2013–2015'], ['rangers', '2016']),
+    link('campbell', ['portsmouth', '2006–2009']), link('taarabt', ['qpr', '2014–2015']),
+    link('defoe', ['portsmouth', '2008–2009'], ['spurs', '2009–2012']),
+  ]),
+  puzzle('hard', 'choupo', 'hamburg', [
+    link('vdv', ['hamburg', '2007–2008']), link('shaqiri', ['stoke', '2017–2018']), link('mbappe', ['psg', '2018–2020']),
+    link('lewa', ['bayern', '2020–2022']), link('huntelaar', ['schalke', '2014–2017']),
+  ]),
+  puzzle('hard', 'shaqiri', 'gjilan', [
+    link('icardi', ['inter', '2015']), link('bornstein', ['chicago', '2022']),
+    link('thiago', ['bayern', '2013–2015'], ['liverpool', '2020–2021']), link('salah', ['liverpool', '2018–2021']),
+    link('crouch', ['stoke', '2015–2018']),
+  ]),
+  puzzle('hard', 'allen', 'carmarthen', [
+    link('bony', ['stoke', '2016–2017']), link('balotelli', ['liverpool', '2014–2015']), link('britton', ['swansea', '2007–2010; 2011–2012']),
+    link('suarez', ['liverpool', '2012–2014']), link('afellay', ['stoke', '2016–2018']),
+  ]),
+  puzzle('hard', 'benayoun', 'dimona', [
+    link('arshavin', ['arsenal', '2011–2012']), link('cole', ['westham', '2006–2007; 2012']), link('drogba', ['chelsea', '2010–2011']),
+    link('torres', ['liverpool', '2007–2010'], ['chelsea', '2011; 2013']), link('gerrard', ['liverpool', '2007–2010']),
+  ]),
+  puzzle('hard', 'boateng', 'berlin', [
+    link('rebic', ['frankfurt', '2017–2018']), link('messi', ['barca', '2019']), link('keane', ['spurs', '2007–2008']),
+    link('ronaldinho', ['milan', '2010–2011']), link('huntelaar', ['schalke', '2013–2015']),
+  ]),
+  puzzle('hard', 'bendtner', 'copenhagen', [
+    link('buffon', ['juventus', '2012–2013']), link('sessegnon', ['sunderland', '2011–2012']), link('debruyne', ['wolfsburg', '2014–2015']),
+    link('arshavin', ['arsenal', '2009–2011']), link('rvp', ['arsenal', '2007–2011']),
+  ]),
+  puzzle('hard', 'davids', 'paramaribo', [
+    link('zaha', ['palace', '2010']), link('keane', ['spurs', '2005–2007']),
+    link('kluivert', ['ajax', '1994–1996'], ['milan', '1997'], ['barca', '2004']),
+    link('zidane', ['juventus', '1998–2001']), link('delpiero', ['juventus', '1998–2003']),
   ]),
 ];
 
@@ -265,13 +345,15 @@ export const puzzles = [
 export const playerOptions = Object.values(people).sort((a, b) => a.name.localeCompare(b.name));
 
 export const dataNotes = {
-  title: 'Curated starter collection',
+  title: 'Curated career connections — edition 2',
   puzzleCount: 21,
   perDifficulty: 7,
+  edition: 2,
+  difficultyRule: 'Easy: recognisable stars with less obvious links. Medium: cult Premier League and good-team regulars. Hard: unusual short spells and specialist career knowledge.',
   reviewedAt: '2026-12-02',
   evidenceBasis: 'documented_senior_club_overlap',
   relationshipRule: 'The mystery player and each clue player had overlapping senior careers at a listed club. Individual shared match appearances have not been exhaustively verified.',
-  coordinateRule: 'Pins use the named place’s representative Wikipedia coordinate, not a stadium, street address or exact birth location. Inter Miami uses its Fort Lauderdale home during the cited 2024–2025 period.',
+  coordinateRule: 'Pins use the named place’s representative Wikipedia coordinate, not a stadium, street address or exact birth location. Birthplace countries use modern geographical labels; Berlin represents the historical West Berlin birthplace.',
   periodRule: 'Years are selected historical overlap periods, not exhaustive career records; loans away are excluded where relevant.',
   rotationRule: 'Seven puzzles per difficulty form a finite, repeating daily rotation.',
   attribution: 'Facts checked against linked English Wikipedia player and place articles. Wikipedia contributors; CC BY-SA 4.0 where applicable.',
