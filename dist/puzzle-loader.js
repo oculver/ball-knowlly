@@ -44,7 +44,7 @@ export function createPuzzleCatalog(bank) {
   return {calendar,getPuzzlesForDay,playerOptions:[...byId.values()],dataNotes:{
     title:'Sourced daily career connections',edition:3,firstDate:bank.firstDate,lastDate:bank.lastDate,
     puzzleCount:bank.stats.scheduledPuzzles,playerCount:bank.stats.distinctAnswers,perDifficulty:bank.stats.perDifficulty,poolSizes:bank.poolSizes || {},
-    relationshipRule:'Documented overlapping senior club careers. Individual shared match appearances have not been exhaustively verified.',
+    relationshipRule:'Documented overlapping senior club or national-team careers. Individual shared match appearances have not been exhaustively verified.',
     rotationRule:'A dated schedule, with at least 365 days between mystery-player appearances and five different teammate hints on return.',
   }};
 }

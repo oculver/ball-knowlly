@@ -14,7 +14,15 @@ python scripts/ingest-wikipedia.py enrich
 python scripts/ingest-wikipedia.py clean-names
 python scripts/build-graph.py
 python scripts/ingest-tests.py
+python scripts/ingest-national.py fetch --max-minutes 90
+python scripts/ingest-national.py graph
 ```
+
+`ingest-national.py` reads senior national-team spells (`nationalyearsN`,
+`nationalteamN`, `nationalcapsN`; youth, Olympic and B teams excluded) and each
+country's capital (Wikidata P36 with coordinates). It is resumable: progress is
+kept in the tracked `data/national-teams.json.gz`, so repeated time-boxed runs
+continue where the last one stopped. `build-graph.py` applies it automatically.
 
 The first command fetches the current `data/player-tiers.json` candidates. The
 discovery command adds the five major European men's league player categories
@@ -27,7 +35,8 @@ title list. Reruns reuse cached replies and preserve resolved identities.
 Player facts retain canonical Wikipedia title, page ID, Wikidata ID where
 available, exact revision ID and both article/revision URLs. Senior spells are
 extracted from numbered `yearsN`, `clubsN`, `capsN` fields only. Youth, national
-team, manager and coach fields are excluded. Loan markers are retained.
+team, manager and coach fields are excluded here; senior national-team spells
+are read separately by `ingest-national.py`. Loan markers are retained.
 
 Wikipedia contributors, CC BY-SA 4.0 where applicable:
 https://creativecommons.org/licenses/by-sa/4.0/

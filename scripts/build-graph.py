@@ -100,6 +100,13 @@ def main():
              'evidenceBasis': 'documented_senior_club_overlap',
              'ambiguityScope': 'All ingested Wikipedia careers, with published archive background; possible graph projects all competitors onto direct-source legal clues and includes uncertain transfers.',
              'players': out_players, 'edges': dict(edges), 'possibleEdges': {k: sorted(v) for k,v in possible.items()}, 'stats': stats}
+    # Senior national-team overlaps (scripts/ingest-national.py) are folded in when present.
+    national_module = ROOT / 'scripts' / 'ingest-national.py'
+    if (RAW / 'national-teams.json').exists() or (ROOT / 'data' / 'national-teams.json.gz').exists():
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('ingest_national', national_module)
+        national = importlib.util.module_from_spec(spec); spec.loader.exec_module(national)
+        national.apply_national(graph, national.load_national())
     temp = RAW / 'graph.json.tmp'; temp.write_text(json.dumps(graph, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     temp.replace(RAW / 'graph.json')
     (RAW / 'graph-report.json').write_text(json.dumps(stats, ensure_ascii=False, indent=2), encoding='utf-8')

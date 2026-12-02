@@ -51,8 +51,8 @@ export function mountMap(container, { targets, onConfirm = () => {}, onCancel = 
   }
   if (![1, 2, 3].includes(multiplier)) throw new TypeError('Map multiplier must be 1, 2, or 3.');
   const birthplace = locationType === 'birthplace';
-  const locationLabel = birthplace ? 'Birthplace' : 'Shared club';
-  const locationPrompt = birthplace ? 'birth town or city' : 'club’s home city';
+  const locationLabel = birthplace ? 'Birthplace' : 'Shared team';
+  const locationPrompt = birthplace ? 'birth town or city' : 'club’s home city or national capital';
   const safeTargets = targets.map(target => ({ lat: target.lat, lng: target.lng, label: String(target.label || locationLabel) }));
   const d3 = globalThis.d3;
   let destroyed = false;

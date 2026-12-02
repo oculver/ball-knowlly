@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { prepareGraph, buildVariants, hydratePuzzle } from '../scripts/build-schedule.mjs';
+import { prepareGraph, buildVariants, hydratePuzzle, NATIONAL_FROM } from '../scripts/build-schedule.mjs';
 
 function tinyGraph() {
   const source = ['https://en.wikipedia.org/wiki/Example'];
@@ -114,4 +114,47 @@ test('hydration preserves all verified alternative clubs, sources and canonical 
   assert.deepEqual(puzzle.clues[0].clubs[1].sources, ['https://en.wikipedia.org/wiki/Another_Club']);
   assert.equal(puzzle.clues[0].evidenceBasis, 'documented_senior_club_overlap');
   assert.throws(() => hydratePuzzle(graph, '2026-12-03', 'hard', ['A', 'UNKNOWN']), /Missing verified edge/);
+});
+
+function nationalGraph() {
+  const graph = tinyGraph();
+  const capital = { id: 'QTEAM:QCAP', name: 'Example national team', city: 'Capital City', country: 'Example',
+    lat: 41, lng: 12, years: '2014, 2015', kind: 'national', sources: ['https://www.wikidata.org/wiki/QCAP'] };
+  graph.edges.A[0].clubs = [...graph.edges.A[0].clubs, capital];
+  graph.players.push({ id: 'N', name: 'International Teammate', difficulty: 'easy', aliases: [], sources: ['https://en.wikipedia.org/wiki/N'] });
+  graph.edges.A.push({ id: 'N', clubs: [capital], evidenceBasis: 'documented_senior_national_team_overlap' });
+  return graph;
+}
+
+test('international teammates use the national capital and are eligible clues', () => {
+  const graph = prepareGraph(nationalGraph());
+  const edge = graph.edges.get('A').find(e => e.id === 'N');
+  assert.ok(edge, 'a national-team-only edge survives graph preparation');
+  assert.equal(edge.clubs[0].city, 'Capital City');
+  assert.ok(graph.possible.get('N').has('A'));
+  const puzzle = hydratePuzzle(graph, NATIONAL_FROM, 'hard', ['A', 'N', 'C1', 'C2', 'C3', 'C4']);
+  assert.deepEqual(puzzle.clues[0].clubs.map(c => c.city), ['Capital City']);
+  assert.equal(puzzle.clues[0].evidenceBasis, 'documented_senior_national_team_overlap');
+});
+
+test('dates published before international teammates keep their original club targets', () => {
+  const graph = prepareGraph(nationalGraph());
+  const before = hydratePuzzle(graph, '2027-06-02', 'hard', ['A', 'C0', 'C1', 'C2', 'C3', 'C4']);
+  assert.deepEqual(before.clues[0].clubs.map(c => c.city), ['City 0']);
+  const after = hydratePuzzle(graph, NATIONAL_FROM, 'hard', ['A', 'C0', 'C1', 'C2', 'C3', 'C4']);
+  assert.deepEqual(after.clues[0].clubs.map(c => c.city), ['City 0', 'Capital City']);
+  assert.throws(() => hydratePuzzle(graph, '2027-06-02', 'hard', ['A', 'N', 'C1', 'C2', 'C3', 'C4']), /No map target/);
+});
+
+test('national-only teammates stay out of the opening three until national coverage is complete', () => {
+  const raw = nationalGraph();
+  // Make most links national-only so an opener would very likely pick one if allowed.
+  for (const edge of raw.edges.A.slice(8)) edge.clubs = edge.clubs.map(c => ({ ...c, kind: 'national' }));
+  const partial = prepareGraph({ ...raw, nationalCoverage: { complete: false } });
+  const nationalOnly = id => partial.edges.get('A').find(e => e.id === id).clubs.every(c => c.kind === 'national');
+  for (const clues of buildVariants('A', partial, 2, 'opener-fixture')) assert.ok(clues.slice(0, 3).every(id => !nationalOnly(id)));
+  const complete = prepareGraph({ ...raw, nationalCoverage: { complete: true } });
+  assert.equal(complete.nationalComplete, true);
+  const openers = buildVariants('A', complete, 2, 'opener-fixture').flatMap(clues => clues.slice(0, 3));
+  assert.ok(openers.some(nationalOnly));
 });

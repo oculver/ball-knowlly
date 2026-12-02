@@ -13,7 +13,7 @@ Open `http://localhost:4173`. The server binds only to loopback. The deployment 
 
 ## Rules
 
-Each day has one easy (×1), medium (×2), and hard (×3) puzzle. A round starts with 100 base points, three teammate clues and five player guesses. Wrong guesses cost 10 base points. Fourth and fifth teammates cost 20 each. Each revealed teammate has one map hint; a separate birthplace map can be used once. There is no nationality reveal.
+Each day has one easy (×1), medium (×2), and hard (×3) puzzle. Teammates can be club or international (senior national-team) teammates; clues aren't labelled. For an international teammate, the map target is the capital city of the country they played for together. A round starts with 100 base points, three teammate clues and five player guesses. Wrong guesses cost 10 base points. Fourth and fifth teammates cost 20 each. Each revealed teammate has one map hint; a separate birthplace map can be used once. There is no nationality reveal.
 
 Map guesses within 10 km earn 10 base points, once per hint. Pins over 10 km and within 40 km have no cost or bonus. Other pins cost 1–20 base points. Every confirmed map reveals the location. Multiple documented shared clubs are accepted; the nearest one is scored. The distance curve interpolates between 40 km/0, 100 km/3, 300 km/8, 750 km/14, and 1,500 km/20. Any miss beyond 40 km costs at least one point.
 
@@ -29,7 +29,7 @@ Challenges use an explicit dated calendar, never a modulo rotation. The release 
 
 The calendar compiler prepares a rolling six-month supply; actual released coverage, reserve-pool counts and payload size are recorded in `data/schedule-report.json` and shown in the game rules. An active Codex check reviews the supply every two months and flags less than 120 days remaining. It reports when replenishment is needed. A finite factual database cannot promise an infinite supply: missing or exhausted dates show an unavailable state, never recycled puzzles. Extend the published ledger before its horizon. New data must preserve every existing dated slot.
 
-See `dist/data-README.md` and `data/raw/README.md` for provenance and evidence limits. The records support overlapping senior club careers, not audited shared match appearances. Easy features established players; medium targets cult heroes and supporting players; hard relies on less familiar careers and unexpected links. Birthplace and shared-club locations are geographic hints, not nationality evidence. Progress stays in the existing v2 browser storage namespace; map scores are reconstructed using the updated rules.
+See `dist/data-README.md` and `data/raw/README.md` for provenance and evidence limits. The records support overlapping senior club or national-team careers, not audited shared match appearances. National-team data comes from `scripts/ingest-national.py` (see `HANDOFF.md`); international clues start on 2027-06-03 so already-scheduled puzzles are unchanged. Easy features established players; medium targets cult heroes and supporting players; hard relies on less familiar careers and unexpected links. Birthplace and shared-club locations are geographic hints, not nationality evidence. Progress stays in the existing v2 browser storage namespace; map scores are reconstructed using the updated rules.
 
 ## Extend the calendar
 

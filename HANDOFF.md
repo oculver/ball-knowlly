@@ -20,6 +20,8 @@ Development moved from Codex to Claude in December 2026. Where this note conflic
 - **Raw data backup:** the full `data/raw/` folder (~694 MB) is copied to `F:\ojculver\Ball Knowlly\raw-data` on the owner's PC. It is only needed for a source refresh (new players or corrected facts), which requires network access to Wikipedia/Wikidata.
 - **Supply check:** the Codex heartbeat is replaced by a scheduled Claude task that runs every two months (2nd of Feb/Apr/Jun/Aug/Oct/Dec). It extends the calendar to keep about eight months of puzzles, runs every check, and pushes to `main` (which deploys). It stops and notifies the owner instead of publishing if any check fails or the pools run short.
 - **Not changed:** the `touchline:v2:` storage keys, package name and generation seed stay as they are (see section 5).
+- **International teammates (December 2026):** clues may now also be senior national-team teammates: both players capped for the same national team with a shared January boundary in their national-team spells (same rule as clubs). Their map target is the capital city of that country (Wikidata P36; several official capitals are all accepted, nearest scored). Clues are not labelled club or international. `scripts/ingest-national.py fetch` reads the infobox `nationalteamN` fields (youth, Olympic and B sides excluded) into the tracked `data/national-teams.json.gz`; `scripts/ingest-national.py graph` adds the edges to `data/graph.json.gz` without changing club targets, and `scripts/build-graph.py` folds them in on a full rebuild. Dates already in the ledger before the change (through 2027-06-02, `NATIONAL_FROM` in `scripts/build-schedule.mjs`) keep exactly their original club-only targets, so the first international clues appear on 2027-06-03.
+- **National-team coverage:** the alternative-answer check needs the national careers of all ~53,000 graph players, but Wikipedia rate-limits cloud IPs to a few requests a minute. The fetch is resumable and time-boxed (`--max-minutes`); progress is recorded in `data/national-teams.json.gz` (`coverage`). Until `coverage.complete` is true, national-only teammates appear only as the bought 4th/5th clue, never in the opening three; the refill task continues the fetch on each run.
 
 ## 1. What the project does and how it is used
 
@@ -89,7 +91,7 @@ The positive floor applies to **correct solves**, not failed/revealed rounds. Bo
 - Hard: less familiar careers and unusual connections, e.g. Eric Maxim Choupo-Moting, Xherdan Shaqiri and Joe Allen.
 - Do not restore identifying career-summary text such as “a striker whose career included…”. The user explicitly removed it because it gave away answers.
 - These are editorial classifications, not an objective ranking model. The source pool is mainly men's professional football with substantial European-league coverage.
-- Generated clues mean documented overlapping senior club careers, **not verified appearances in the same match**. National-team-only, coach/player, youth and reserve-team relationships are excluded. There is no capital-city fallback for national-team clues.
+- Generated clues mean documented overlapping senior club or senior national-team careers, **not verified appearances in the same match**. Coach/player, youth, Olympic and reserve-team relationships are excluded. National-team clues use the country's capital as the map target (added December 2026; see the migration note).
 
 ### Daily reset and persistence
 

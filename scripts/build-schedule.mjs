@@ -8,6 +8,10 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const LEVELS = ['easy', 'medium', 'hard'];
 const START = '2026-12-03';
 const END = '2027-06-02';
+// International (senior national-team) teammates were added after the calendar was
+// published through 2027-06-02. Pairs already scheduled before this date keep
+// exactly their original club targets; national capitals apply from here on.
+export const NATIONAL_FROM = '2027-06-03';
 const DAY = 86400000;
 const epoch = key => Date.parse(key + 'T00:00:00Z') / DAY;
 const dateKey = day => new Date(day * DAY).toISOString().slice(0, 10);
@@ -48,7 +52,8 @@ export function prepareGraph(graph) {
       possible.get(e.id).add(id);
     }
   }
-  return {players,edges,possible};
+  // National-only links may open a puzzle only once every graph player's national career was read.
+  return {players,edges,possible,nationalComplete:graph.nationalCoverage?.complete===true};
 }
 
 function uniqueTriple(ids,answerId,possible) {
@@ -77,9 +82,10 @@ export function buildVariants(answerId, graph, count, seed='touchline-v3', histo
       const available=candidates.filter(c=>!previous.has(c.id) && !previousNames.has(normalize(graph.players.get(c.id)?.name || c.id)));
       let chosen=null;
       const stopCount=new Set(available.flatMap(c=>c.clubs.map(club=>club.id || club.name))).size;
+      const openers=graph.nationalComplete?available:available.filter(c=>c.clubs.some(club=>club.kind!=='national'));
       for(let attempt=0;attempt<2200;attempt++) {
-        const indices=new Set();while(indices.size<Math.min(3,available.length))indices.add(Math.floor(rng()*available.length));
-        const triple=[...indices].map(index=>available[index]);
+        const indices=new Set();while(indices.size<Math.min(3,openers.length))indices.add(Math.floor(rng()*openers.length));
+        const triple=[...indices].map(index=>openers[index]);
         if(triple.length<3 || !uniqueTriple(triple.map(c=>c.id),answerId,graph.possible))continue;
         // Prefer different career stops, but preserve fair era-spanning one-club puzzles.
         if(stopCount>=3 && attempt<1400 && !differentStops(triple))continue;
@@ -98,13 +104,17 @@ export function buildVariants(answerId, graph, count, seed='touchline-v3', histo
   return null;
 }
 
+const withoutNational = clubs => clubs.filter(c=>c.kind!=='national');
+
 export function hydratePuzzle(graph, date, difficulty, row) {
   const [answerId,...clueIds]=row, answer=graph.players.get(answerId);
   if(!answer)throw new Error(`Unknown answer ${answerId}`);
   const clues=clueIds.map(id=>{
     const player=graph.players.get(id), edge=graph.edges.get(answerId)?.find(e=>e.id===id);
     if(!player || !edge)throw new Error(`Missing verified edge ${answerId}/${id}`);
-    return {id,name:player.name,aliases:player.aliases || [],clubs:edge.clubs,sources:player.sources || [],evidenceBasis:'documented_senior_club_overlap'};
+    const clubs=date<NATIONAL_FROM?withoutNational(edge.clubs):edge.clubs;
+    if(!clubs.length)throw new Error(`No map target for ${answerId}/${id} on ${date}`);
+    return {id,name:player.name,aliases:player.aliases || [],clubs,sources:player.sources || [],evidenceBasis:edge.evidenceBasis || 'documented_senior_club_overlap'};
   });
   return {id:`${date}-${difficulty}-${answerId}`,difficulty,answer,clues};
 }
@@ -181,7 +191,8 @@ async function main() {
   // Keep the complete candidate roster in search, but omit unrelated background records.
   const players=[...graph.players.values()].filter(p=>p.difficulty || referencedIds.has(String(p.id))).sort((a,b)=>String(a.id).localeCompare(String(b.id)));
   const playerIndex=new Map(players.map((p,i)=>[String(p.id),i]));
-  const usedLinks=new Map();
+  const usedLinks=new Map(), preNational=new Set();
+  for(const [date,rows] of Object.entries(days))if(date<NATIONAL_FROM)for(const [id,...clues] of rows)clues.forEach(c=>preNational.add(`${id}|${c}`));
   for(const [id,...clues] of Object.values(days).flat()){
     if(!usedLinks.has(id))usedLinks.set(id,new Set());clues.forEach(c=>usedLinks.get(id).add(c));
   }
@@ -190,12 +201,12 @@ async function main() {
     const key=String(club.id || club.name);
     if(!clubIndex.has(key)){
       clubIndex.set(key,clubs.length);
-      const {id,name,city,country,lat,lng}=club;
-      clubs.push({id,name,city,country,lat,lng,sources:id?.startsWith('Q')?[`https://www.wikidata.org/wiki/${id}`]:[]});
+      const {id,name,city,country,lat,lng}=club, qid=String(id || '').split(':')[0];
+      clubs.push({id,name,city,country,lat,lng,sources:qid.startsWith('Q')?[`https://www.wikidata.org/wiki/${qid}`]:[]});
     }
     return [clubIndex.get(key),club.years];
   };
-  const links=Object.fromEntries([...usedLinks].map(([id,clues])=>[playerIndex.get(id),graph.edges.get(id).filter(e=>clues.has(e.id)).map(e=>[playerIndex.get(e.id),e.clubs.map(compactClub)])]));
+  const links=Object.fromEntries([...usedLinks].map(([id,clues])=>[playerIndex.get(id),graph.edges.get(id).filter(e=>clues.has(e.id)).map(e=>[playerIndex.get(e.id),(preNational.has(`${id}|${e.id}`)?withoutNational(e.clubs):e.clubs).map(compactClub)])]));
   const schedule=Object.fromEntries(Object.entries(days).map(([date,rows])=>[date,rows.map(row=>row.map(id=>playerIndex.get(id)))]));
   const slimPlayers=players.map(p=>({id:p.id,name:p.name,aliases:p.aliases || [],sources:p.sources || [],birthplace:p.birthplace}));
   const generatedAt=new Date().toISOString();
