@@ -20,7 +20,7 @@ A finite factual database cannot guarantee infinitely many puzzles. The site dis
 
 ## Career evidence
 
-Eligible clues use senior first-team career records fetched directly from public English Wikipedia biographies. Sources retain their canonical titles, Wikidata identities and revision links. Youth, Olympic, manager/player and reserve-team relationships are excluded. Zero or unknown league appearances do not create eligible connections. From 3 June 2027, clues can also be senior national-team teammates: both players need recorded caps for the same national team and a common calendar-year boundary in their national-team spells.
+Eligible clues use senior first-team career records fetched directly from public English Wikipedia biographies. Sources retain their canonical titles, Wikidata identities and revision links. Youth, Olympic, manager/player and reserve-team relationships are excluded. Zero or unknown league appearances do not create eligible connections. From 4 December 2026, clues can also be senior national-team teammates: both players need recorded caps for the same national team and a common calendar-year boundary in their national-team spells.
 
 Year-only career dates are handled conservatively. Both spells must include a common calendar-year boundary; parent-club boundaries covered by a possible loan-away period are removed. This intentionally excludes some real short overlaps when the source lacks precise dates. Listed years are selected shared boundaries, not exhaustive contract dates.
 
