@@ -1,6 +1,7 @@
 import { playerOptions, getPuzzlesForDay, calendar, dataNotes } from './puzzles.js';
 import { getDayKey, getNextReset, selectDailyPuzzles, newRound, getBasePoints, getRoundScore, guessPlayer, revealTeammate, useMapHint, getHintTargets, getRevealedClues, normalizeName, DIFFICULTY_MULTIPLIERS, MAX_BASE_POINTS, EXACT_MAP_RADIUS_KM, MAP_FREE_RADIUS_KM } from './core.js';
 import { mountMap } from './map.js';
+import { buildScoreShare, buildEmailHref, buildSmsHref } from './share.js';
 
 const $ = id => document.getElementById(id);
 const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[char]);
@@ -10,6 +11,7 @@ const DAILY_MAX = Object.values(MAX).reduce((sum,value) => sum+value,0);
 const STORAGE_PREFIX = 'touchline:v2:';
 let dayKey, daily, rounds, selected = 0, selectedPlayer = null, suggestions = [], suggestionIndex = -1, mapView = null, storageWarned = false;
 let resetAt = getNextReset();
+let nativeSharePending = false;
 const optionsByName = new Map();
 const allOptions = new Map();
 for (const option of playerOptions) {
@@ -87,7 +89,7 @@ function checkNewDay() {
   const current = getDayKey();
   if (current === dayKey) return false;
   closeMap();
-  for (const id of ['info-dialog','confirm-dialog']) if ($(id).open) $(id).close();
+  for (const id of ['info-dialog','confirm-dialog','share-dialog']) if ($(id).open) $(id).close();
   loadDay(current);
   $('player-input').value = '';
   render();
@@ -150,7 +152,7 @@ function renderAnswer(puzzle,round) {
   const sources = [...new Set(puzzle.answer.sources || [])].map(safeSource).filter(Boolean);
   const nextIndex = rounds.findIndex((item,index) => index!==selected && item.status==='playing');
   $('answer-panel').className = 'answer-panel' + (solved?'':' failed');
-  $('answer-panel').innerHTML = `<p class="eyebrow">${solved?'YOU FOUND THE CONNECTION':'THE MYSTERY PLAYER WAS'}</p><h3>${escape(puzzle.answer.name)}</h3><p class="result-points">${getRoundScore(round)} / ${MAX[puzzle.difficulty]} points</p><p class="birth-answer">Born in <strong>${escape(puzzle.answer.birthplace.name)}, ${escape(puzzle.answer.birthplace.country)}</strong>.</p><div class="connection-list">${puzzle.clues.map(clue => `<div><strong>${escape(clue.name)}</strong>${clue.clubs.map(club => `${escape(club.name)} · ${escape(club.city)}${club.years?' · '+escape(club.years):''}`).join('<br>')}</div>`).join('')}</div>${sources.length?`<p class="sources">Verify the career: ${sources.map((url,i)=>`<a href="${url}" target="_blank" rel="noopener noreferrer">${i===0?'Player biography':'Source '+(i+1)}</a>`).join(' · ')}</p>`:''}${nextIndex>=0?`<button type="button" class="button primary" data-round="${nextIndex}">Play ${daily[nextIndex].difficulty}</button>`:'<button type="button" class="button primary" data-share="true">Share your matchday</button>'}`;
+  $('answer-panel').innerHTML = `<p class="eyebrow">${solved?'YOU FOUND THE CONNECTION':'THE MYSTERY PLAYER WAS'}</p><h3>${escape(puzzle.answer.name)}</h3><p class="result-points">${getRoundScore(round)} / ${MAX[puzzle.difficulty]} points</p><p class="birth-answer">Born in <strong>${escape(puzzle.answer.birthplace.name)}, ${escape(puzzle.answer.birthplace.country)}</strong>.</p><div class="connection-list">${puzzle.clues.map(clue => `<div><strong>${escape(clue.name)}</strong>${clue.clubs.map(club => `${escape(club.name)} · ${escape(club.city)}${club.years?' · '+escape(club.years):''}`).join('<br>')}</div>`).join('')}</div>${sources.length?`<p class="sources">Verify the career: ${sources.map((url,i)=>`<a href="${url}" target="_blank" rel="noopener noreferrer">${i===0?'Player biography':'Source '+(i+1)}</a>`).join(' · ')}</p>`:''}${nextIndex>=0?`<button type="button" class="button primary" data-round="${nextIndex}">Play ${daily[nextIndex].difficulty}</button>`:''}`;
   if (round.mapHints.birthplace) $('answer-panel').insertAdjacentHTML('beforeend','<button type="button" class="button secondary" data-birth-review="true">View birthplace map</button>');
 }
 
@@ -261,7 +263,6 @@ $('extra-teammate').addEventListener('click',()=>{
 });
 document.addEventListener('click',event=>{
   const tab=event.target.closest('[data-round]');if(tab)switchRound(Number(tab.dataset.round));
-  if(event.target.closest('[data-share]'))shareScore();
   if(event.target.closest('[data-birth-review]'))openMap('birthplace');
 });
 $('round-tabs').addEventListener('keydown',event=>{
@@ -277,24 +278,63 @@ $('confirm-reveal').addEventListener('click',()=>{
   setRound({...currentRound(),status:'failed'});
 });
 
-async function shareScore() {
-  if(checkNewDay())return;
-  const score=rounds.reduce((sum,round)=>sum+getRoundScore(round),0);
-  const lines=rounds.map((round,index)=>{
-    const icons=round.guesses.map(guess=>guess.correct?'🟩':'🟥').join('') || (round.status==='failed'?'❌':'⬜');
-    const hints=Object.keys(round.mapHints).length;
-    const exactHits=Object.values(round.mapHints).filter(hint=>hint.bonus>0).length;
-    return `${titleCase(daily[index].difficulty)} ×${DIFFICULTY_MULTIPLIERS[daily[index].difficulty]} ${icons} ${getRoundScore(round)}/${MAX[daily[index].difficulty]}${hints?' · 🗺 '+hints:''}${exactHits?' · 🎯 '+exactHits:''}${round.extraRevealed?' · +'+round.extraRevealed+' teammates':''}`;
-  });
-  const text=`Ball Knowlly · ${dayKey}\n${lines.join('\n')}\n${score}/${DAILY_MAX}\nhttps://touchline-daily-ojc.inventiveatoll1.chatgpt.site/`;
-  try{await navigator.clipboard.writeText(text);$('share-status').textContent='Copied! Your share contains no answers.';}
-  catch{
-    $('info-title').textContent='Share your score';
-    $('info-content').innerHTML=`<p>Copy this spoiler-free scorecard:</p><textarea id="share-text" readonly style="width:100%;min-height:230px;background:#081b18;color:#f3f6e9;border:1px solid #496047;border-radius:10px;padding:12px;font:inherit;margin-top:14px">${escape(text)}</textarea>`;
-    $('info-dialog').showModal();$('share-text').select();
-  }
+function currentShare() {
+  if(checkNewDay() || !daily)return null;
+  const payload=buildScoreShare(dayKey,rounds);
+  $('share-text').value=payload.text;
+  $('share-email').href=buildEmailHref(payload);
+  $('share-sms').href=buildSmsHref(payload.text);
+  return payload;
+}
+function shareScore() {
+  if(!currentShare())return;
+  $('share-status').textContent='';
+  $('share-native').hidden=typeof navigator.share!=='function';
+  if(!$('share-dialog').open)$('share-dialog').showModal();
 }
 $('share-score').addEventListener('click',shareScore);
+$('close-share').addEventListener('click',()=>$('share-dialog').close());
+$('share-copy').addEventListener('click',async()=>{
+  const payload=currentShare();if(!payload)return;
+  const sharedDay=dayKey;
+  try {
+    await navigator.clipboard.writeText(payload.text);
+    if($('share-dialog').open && getDayKey()===sharedDay)$('share-status').textContent='Score copied. Paste it into a message to a friend.';
+  } catch {
+    if(!$('share-dialog').open || getDayKey()!==sharedDay)return;
+    $('share-text').focus();$('share-text').select();
+    $('share-status').textContent='Select and copy the scorecard, then paste it into your message.';
+  }
+});
+async function shareWithApps() {
+  if(nativeSharePending)return;
+  const payload=currentShare();if(!payload)return;
+  if(typeof navigator.share!=='function')return;
+  const sharedDay=dayKey;
+  nativeSharePending=true;$('share-native').disabled=true;$('share-status').textContent='';
+  try {
+    // Call directly in the click gesture; the OS chooses the available targets.
+    await navigator.share({title:payload.title,text:payload.text});
+  } catch(error) {
+    if(error?.name!=='AbortError' && $('share-dialog').open && getDayKey()===sharedDay)$('share-status').textContent='Use Email or Copy score to send this scorecard.';
+  } finally {
+    nativeSharePending=false;$('share-native').disabled=false;
+  }
+}
+$('share-native').addEventListener('click',shareWithApps);
+$('share-email').addEventListener('click',event=>{
+  if(!currentShare())event.preventDefault();
+});
+$('share-sms').addEventListener('click',event=>{
+  if(!currentShare()){event.preventDefault();return;}
+  // Apple SMS links do not reliably prefill a body. Its native sheet carries the full scorecard.
+  const appleMobile=/iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints>1);
+  if(appleMobile && typeof navigator.share==='function'){
+    event.preventDefault();shareWithApps();
+  } else {
+    $('share-status').textContent='If your message opens empty, use Copy score and paste it into the message.';
+  }
+});
 
 function showInfo() {
   $('info-title').textContent='The rules of the game';
@@ -314,7 +354,7 @@ $('about-data').addEventListener('click',showInfo);
 $('close-info').addEventListener('click',()=>$('info-dialog').close());
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)clockTick();});
 window.addEventListener('focus',clockTick);
-window.addEventListener('storage',event=>{if(event.key===STORAGE_PREFIX+dayKey){closeMap();if($('confirm-dialog').open)$('confirm-dialog').close();loadDay(dayKey);render();}});
+window.addEventListener('storage',event=>{if(event.key===STORAGE_PREFIX+dayKey){closeMap();for(const id of ['confirm-dialog','share-dialog'])if($(id).open)$(id).close();loadDay(dayKey);render();}});
 
 loadDay(getDayKey());
 render();

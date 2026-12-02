@@ -53,7 +53,7 @@
           </div>
         </section>
         <aside class="daily-sidebar" aria-label="Your daily score">
-          <section class="score-card"><p class="eyebrow">YOUR MATCHDAY</p><div class="total-score"><strong id="daily-score">0</strong><span id="daily-maximum">/ 840</span></div><p class="bonus-note">Includes exact-pin bonuses</p><p id="daily-status">Three chances to make your mark.</p><div id="score-breakdown" class="score-breakdown"></div><button id="share-score" class="button secondary">Share your score</button><p id="share-status" class="share-status" role="status"></p></section>
+          <section class="score-card"><p class="eyebrow">YOUR MATCHDAY</p><div class="total-score"><strong id="daily-score">0</strong><span id="daily-maximum">/ 840</span></div><p class="bonus-note">Includes exact-pin bonuses</p><p id="daily-status">Three chances to make your mark.</p><div id="score-breakdown" class="score-breakdown"></div><button id="share-score" class="button secondary">Share your score</button></section>
           <section class="reset-card"><span class="clock-mark" aria-hidden="true">◷</span><div><p>Next challenge</p><strong id="reset-countdown">--:--:--</strong><small>Midnight Central Time</small></div></section>
           <p class="save-note">Your progress is saved in this browser.<br>Everyone gets the same daily puzzles.</p>
         </aside>
@@ -63,6 +63,17 @@
   </div>
   <dialog id="map-dialog" class="map-dialog" aria-labelledby="map-dialog-title"><div class="dialog-head"><div><p class="eyebrow" id="map-kicker">MAP HINT</p><h2 id="map-dialog-title">Where did they play together?</h2></div><button id="close-map" class="icon-button" aria-label="Close map">×</button></div><p id="map-context" class="map-context"></p><div id="map-container"></div><div class="map-explainer"><span id="map-multiplier"></span><button id="return-to-game" class="button secondary" hidden>Back to the player</button></div></dialog>
   <dialog id="info-dialog" class="info-dialog" aria-labelledby="info-title"><div class="dialog-head"><h2 id="info-title">How to play</h2><button id="close-info" class="icon-button" aria-label="Close">×</button></div><div id="info-content"></div></dialog>
+  <dialog id="share-dialog" class="share-dialog" aria-labelledby="share-title" aria-describedby="share-intro">
+    <div class="dialog-head"><div><p class="eyebrow">YOUR MATCHDAY</p><h2 id="share-title">Send your score</h2></div><button id="close-share" class="icon-button" aria-label="Close sharing">×</button></div>
+    <p id="share-intro">Your round scores, total, and a link for a friend to play.</p>
+    <label for="share-text" class="share-label">Your scorecard</label><textarea id="share-text" class="share-preview" readonly rows="9" spellcheck="false"></textarea>
+    <div class="share-destinations">
+      <a id="share-sms" class="button primary" href="sms:" aria-label="Text a friend your score"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 15a3 3 0 0 1-3 3H9l-5 3V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3z"/><path d="M8 8h8M8 12h6"/></svg>Text a friend</a>
+      <a id="share-email" class="button secondary" href="mailto:" aria-label="Email a friend your score"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email a friend</a>
+    </div>
+    <div class="share-utilities"><button id="share-copy" class="button secondary">Copy score</button><button id="share-native" class="button secondary" hidden>More apps</button></div>
+    <p class="share-help">Choose a friend in your messaging or email app, then send.</p><p id="share-status" class="share-status" role="status"></p>
+  </dialog>
   <dialog id="confirm-dialog" class="info-dialog small-dialog" aria-labelledby="confirm-title"><h2 id="confirm-title">Reveal this mystery player?</h2><p>This ends the round with 0 points. Your other daily puzzles will stay available.</p><div class="confirm-actions"><button id="keep-playing" class="button secondary">Keep playing</button><button id="confirm-reveal" class="button primary">Reveal answer</button></div></dialog>
   <div id="toast" class="toast" role="status" hidden></div>
   <noscript><p class="noscript">Ball Knowlly needs JavaScript to play and save your daily progress.</p></noscript>

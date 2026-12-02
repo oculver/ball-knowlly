@@ -14,3 +14,18 @@
 .creator-credit:hover strong{text-decoration:underline;text-underline-offset:4px}
 .instagram-icon{flex-shrink:0}
 @media(max-width:740px){.site-header{height:100px}.header-right{gap:12px}.creator-credit{gap:6px}}
+.share-dialog{width:520px;max-height:90dvh;overflow:auto}
+.share-dialog>p{font-size:16px;color:var(--muted);line-height:1.6}
+.share-label{display:block;margin:19px 0 8px;font-size:14px;font-weight:600}
+.share-preview{display:block;box-sizing:border-box;width:100%;resize:vertical;min-height:235px;max-height:45dvh;padding:15px;border:1px solid #466347;border-radius:12px;background:#071b16;color:var(--text);font:16px/1.65 var(--font);overflow-wrap:anywhere;white-space:pre-wrap}
+.share-preview:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.share-destinations{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.share-destinations .button{min-height:50px;padding:12px 10px}
+.share-destinations svg{flex-shrink:0}
+.share-utilities{display:flex;gap:10px;margin-top:10px}
+.share-utilities .button{flex:1;min-height:44px}
+.share-dialog>.share-help{margin-top:16px;font-size:13px}
+.share-dialog>.share-status{color:var(--lime);margin-top:10px;font-size:14px}
+.share-status:empty{display:none}
+@media(max-width:380px){.share-dialog{padding:18px}.share-destinations{grid-template-columns:1fr}.share-preview{padding:12px}}
+@media(max-width:380px){.round-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.round-tab{position:relative;min-width:0;gap:5px;padding:6px 4px;font-size:13px}.round-tab .multiplier{padding:1px 4px}.round-tab .tab-done{position:absolute;top:2px;right:4px;font-size:10px}}

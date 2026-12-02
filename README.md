@@ -42,9 +42,14 @@ The publication ledger uses canonical player identities. The browser bundle inte
 
 No account or global leaderboard is implemented. Progress is local to the browser and device. As a static game, puzzle answers exist in the downloaded source; the game is intended for casual play, not secure competition. The clock follows the device's current time, converted to Chicago.
 
+## Sharing
+
+One **Share your score** button in Your Matchday opens a scorecard with each round's earned score, the total and a link for a friend to play. Choose **Text a friend**, **Email a friend**, **Copy score**, or **More apps** when native sharing is available. Unfinished/failed rounds are labeled, and no answers are included. The user's own messaging/email app handles recipient selection and sending. SMS prefill and native targets depend on the device; Copy remains available. See `HANDOFF.md` for compatibility details and validation limits.
+
 ## Files
 
 - `dist/app.js`: interface, saved progress, accessible search, share cards, and daily rollover.
+- `dist/share.js`: shared scorecard formatting and encoded email/SMS links.
 - `dist/core.js`: pure game rules, scoring, dates, and validation.
 - `dist/map.js` and `dist/map.css`: responsive map interaction and reveal.
 - `dist/puzzles.js`, `dist/puzzle-loader.js`, `dist/puzzle-bank.js`: compact published data, search catalogue and daily hydration.
