@@ -1,14 +1,14 @@
 {
   "game": "Ball Knowlly",
-  "generatedAt": "2026-12-02T20:51:33.095Z",
+  "generatedAt": "2026-12-02T23:46:59.306Z",
   "firstDate": "2026-12-02",
   "lastDate": "2027-06-02",
   "puzzleCount": 549,
   "scheduledMysteryPlayers": 549,
   "poolSizes": {
-    "easy": 435,
-    "medium": 437,
-    "hard": 441
+    "easy": 436,
+    "medium": 460,
+    "hard": 490
   },
   "rules": {
     "playerCooldownDays": 365,

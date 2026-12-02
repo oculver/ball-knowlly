@@ -15,6 +15,9 @@ const END = '2027-06-02';
 // from that day and moves nationalFrom earlier. Played dates are never touched.
 export const NATIONAL_FROM = '2027-06-03';
 const REPLAN_MIN_DAYS_AHEAD = 2;
+// International-only teammates are mixed in at random, never more than this many per puzzle.
+export const MAX_NATIONAL_CLUES = 2;
+const nationalOnly = edge => edge.clubs.every(club=>club.kind==='national');
 const DAY = 86400000;
 const epoch = key => Date.parse(key + 'T00:00:00Z') / DAY;
 const dateKey = day => new Date(day * DAY).toISOString().slice(0, 10);
@@ -93,8 +96,12 @@ export function buildVariants(answerId, graph, count, seed='touchline-v3', histo
         // Prefer different career stops, but preserve fair era-spanning one-club puzzles.
         if(stopCount>=3 && attempt<1400 && !differentStops(triple))continue;
         if(attempt<1800 && answer.difficulty==='hard' && triple.filter(known).length<2)continue;
+        const tripleNational=triple.filter(nationalOnly).length;
+        if(tripleNational>MAX_NATIONAL_CLUES)continue;
         const selectedIds=new Set(triple.map(c=>c.id));
-        const extra=shuffled(available.filter(c=>!selectedIds.has(c.id)),rng).sort((a,b)=>Number(known(b))-Number(known(a))).slice(0,2);
+        let room=MAX_NATIONAL_CLUES-tripleNational;
+        const extra=shuffled(available.filter(c=>!selectedIds.has(c.id)),rng).sort((a,b)=>Number(known(b))-Number(known(a)))
+          .filter(c=>!nationalOnly(c) || room-->0).slice(0,2);
         const full=[...triple,...extra], signature=full.map(c=>c.id).sort().join('|');
         if(full.length!==5 || new Set(full.map(c=>normalize(graph.players.get(c.id).name))).size!==5 || seen.has(signature))continue;
         chosen=full.map(c=>c.id);seen.add(signature);break;

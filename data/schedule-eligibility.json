@@ -1,525 +1,489 @@
 {
   "qualified": {
-    "easy": 435,
-    "medium": 437,
-    "hard": 441
+    "easy": 436,
+    "medium": 460,
+    "hard": 490
   },
   "rejected": [
     {
       "id": "Q57183",
       "name": "Matthias Sammer",
       "difficulty": "easy",
-      "neighbors": 7
+      "neighbors": 17
     },
     {
       "id": "Q21484126",
       "name": "Lautaro Martínez",
       "difficulty": "easy",
-      "neighbors": 27
+      "neighbors": 41
     },
     {
       "id": "Q66606355",
       "name": "Pedri",
       "difficulty": "easy",
-      "neighbors": 26
+      "neighbors": 41
     },
     {
       "id": "Q108111889",
       "name": "Gavi",
       "difficulty": "easy",
-      "neighbors": 24
+      "neighbors": 39
     },
     {
       "id": "Q215963",
       "name": "Andoni Zubizarreta",
       "difficulty": "easy",
-      "neighbors": 11
+      "neighbors": 17
     },
     {
       "id": "Q48330",
       "name": "Roberto Mancini",
       "difficulty": "easy",
-      "neighbors": 18
+      "neighbors": 26
     },
     {
       "id": "Q26255578",
       "name": "Diogo Costa",
       "difficulty": "easy",
-      "neighbors": 11
-    },
-    {
-      "id": "Q20090225",
-      "name": "Nicolò Barella",
-      "difficulty": "easy",
-      "neighbors": 26
-    },
-    {
-      "id": "Q16239819",
-      "name": "Ivan Toney",
-      "difficulty": "easy",
-      "neighbors": 8
+      "neighbors": 30
     },
     {
       "id": "Q113704154",
       "name": "Lamine Yamal",
       "difficulty": "easy",
-      "neighbors": 15
+      "neighbors": 23
     },
     {
-      "id": "Q155911",
-      "name": "Thomas Häßler",
+      "id": "Q203451",
+      "name": "Juninho Pernambucano",
       "difficulty": "easy",
-      "neighbors": 11
+      "neighbors": 44
     },
     {
       "id": "Q17515",
       "name": "Diego Maradona",
       "difficulty": "easy",
-      "neighbors": 6
+      "neighbors": 9
     },
     {
       "id": "Q96072055",
       "name": "Jamal Musiala",
       "difficulty": "easy",
-      "neighbors": 22
+      "neighbors": 36
     },
     {
       "id": "Q204825",
       "name": "Bebeto",
       "difficulty": "easy",
-      "neighbors": 2
+      "neighbors": 14
     },
     {
       "id": "Q21621168",
       "name": "Rúben Dias",
       "difficulty": "easy",
-      "neighbors": 28
+      "neighbors": 49
     },
     {
       "id": "Q96396963",
       "name": "Nuno Mendes (2002)",
       "difficulty": "easy",
-      "neighbors": 21
+      "neighbors": 41
     },
     {
       "id": "Q202237",
       "name": "Landon Donovan",
       "difficulty": "easy",
-      "neighbors": 5
+      "neighbors": 12
     },
     {
       "id": "Q213828",
       "name": "Alessandro Costacurta",
       "difficulty": "easy",
-      "neighbors": 42
+      "neighbors": 55
     },
     {
       "id": "Q1756086",
       "name": "Lorenzo Insigne",
       "difficulty": "easy",
-      "neighbors": 25
+      "neighbors": 52
+    },
+    {
+      "id": "Q234532",
+      "name": "Francesco Toldo",
+      "difficulty": "easy",
+      "neighbors": 76
     },
     {
       "id": "Q36386",
       "name": "Lothar Matthäus",
       "difficulty": "easy",
-      "neighbors": 11
+      "neighbors": 23
     },
     {
       "id": "Q44464",
       "name": "Rudi Völler",
       "difficulty": "easy",
-      "neighbors": 7
+      "neighbors": 18
     },
     {
       "id": "Q49704",
       "name": "Sergio Busquets",
       "difficulty": "easy",
-      "neighbors": 55
+      "neighbors": 92
     },
     {
       "id": "Q61460651",
       "name": "Gabriel Martinelli",
       "difficulty": "easy",
-      "neighbors": 32
+      "neighbors": 49
     },
     {
-      "id": "Q159045",
-      "name": "Andreas Brehme",
+      "id": "Q5550103",
+      "name": "Gerard Moreno",
       "difficulty": "easy",
-      "neighbors": 6
+      "neighbors": 49
     },
     {
       "id": "Q16911979",
       "name": "Ollie Watkins",
       "difficulty": "easy",
-      "neighbors": 31
+      "neighbors": 60
     },
     {
       "id": "Q13865408",
       "name": "Joshua Kimmich",
       "difficulty": "easy",
-      "neighbors": 36
+      "neighbors": 56
     },
     {
       "id": "Q348407",
       "name": "Domenico Berardi",
       "difficulty": "easy",
-      "neighbors": 8
+      "neighbors": 22
     },
     {
       "id": "Q66241169",
       "name": "Jude Bellingham",
       "difficulty": "easy",
-      "neighbors": 29
-    },
-    {
-      "id": "Q19903718",
-      "name": "Marcus Thuram",
-      "difficulty": "easy",
-      "neighbors": 12
+      "neighbors": 61
     },
     {
       "id": "Q17158",
       "name": "Carles Puyol",
       "difficulty": "easy",
-      "neighbors": 61
+      "neighbors": 92
     },
     {
       "id": "Q23908113",
       "name": "Unai Simón",
       "difficulty": "easy",
-      "neighbors": 1
+      "neighbors": 28
     },
     {
       "id": "Q483027",
       "name": "Paolo Maldini",
       "difficulty": "easy",
-      "neighbors": 50
+      "neighbors": 68
     },
     {
       "id": "Q170376",
       "name": "Gabriel Batistuta",
       "difficulty": "easy",
-      "neighbors": 14
+      "neighbors": 30
     },
     {
       "id": "Q215890",
       "name": "Dunga",
       "difficulty": "easy",
-      "neighbors": 4
+      "neighbors": 17
     },
     {
       "id": "Q39076401",
       "name": "Reece James",
       "difficulty": "easy",
-      "neighbors": 38
+      "neighbors": 63
     },
     {
       "id": "Q30881092",
       "name": "Lisandro Martínez",
       "difficulty": "easy",
-      "neighbors": 37
+      "neighbors": 51
     },
     {
       "id": "Q348857",
       "name": "Gary Neville",
       "difficulty": "easy",
-      "neighbors": 70
+      "neighbors": 116
     },
     {
       "id": "Q30729096",
       "name": "Phil Foden",
       "difficulty": "easy",
-      "neighbors": 33
+      "neighbors": 62
     },
     {
       "id": "Q26580",
       "name": "Antonio Conte",
       "difficulty": "easy",
-      "neighbors": 35
+      "neighbors": 49
     },
     {
       "id": "Q299391",
       "name": "Tony Adams",
       "difficulty": "easy",
-      "neighbors": 29
+      "neighbors": 67
     },
     {
       "id": "Q28973866",
       "name": "Vinícius Júnior",
       "difficulty": "easy",
-      "neighbors": 30
+      "neighbors": 52
     },
     {
       "id": "Q336916",
       "name": "Abedi Pele",
       "difficulty": "easy",
-      "neighbors": 8
+      "neighbors": 9
     },
     {
       "id": "Q45613",
       "name": "Paul Scholes",
       "difficulty": "easy",
-      "neighbors": 76
+      "neighbors": 112
     },
     {
-      "id": "Q178649",
-      "name": "Romário",
+      "id": "Q483629",
+      "name": "Marco van Basten",
       "difficulty": "easy",
-      "neighbors": 12
-    },
-    {
-      "id": "Q6147586",
-      "name": "Jamie Vardy",
-      "difficulty": "easy",
-      "neighbors": 47
+      "neighbors": 16
     },
     {
       "id": "Q483583",
       "name": "Alan Shearer",
       "difficulty": "easy",
-      "neighbors": 31
+      "neighbors": 68
     },
     {
       "id": "Q192965",
       "name": "Juan Román Riquelme",
       "difficulty": "easy",
-      "neighbors": 12
+      "neighbors": 35
     },
     {
       "id": "Q59306386",
       "name": "Bukayo Saka",
       "difficulty": "easy",
-      "neighbors": 41
+      "neighbors": 71
     },
     {
       "id": "Q94699949",
       "name": "Florian Wirtz",
       "difficulty": "easy",
-      "neighbors": 13
+      "neighbors": 33
     },
     {
       "id": "Q204089",
       "name": "Carlos Valderrama",
       "difficulty": "easy",
-      "neighbors": 4
+      "neighbors": 10
     },
     {
       "id": "Q99760796",
       "name": "Cole Palmer",
       "difficulty": "easy",
-      "neighbors": 33
+      "neighbors": 54
     },
     {
       "id": "Q56332606",
       "name": "Ronald Araújo",
       "difficulty": "easy",
-      "neighbors": 30
+      "neighbors": 47
     },
     {
       "id": "Q44395063",
       "name": "Kaoru Mitoma",
       "difficulty": "easy",
-      "neighbors": 9
+      "neighbors": 13
+    },
+    {
+      "id": "Q127452",
+      "name": "Dani Carvajal",
+      "difficulty": "easy",
+      "neighbors": 77
     },
     {
       "id": "Q189984",
       "name": "Franco Baresi",
       "difficulty": "easy",
-      "neighbors": 21
+      "neighbors": 26
     },
     {
-      "id": "Q295891",
-      "name": "Cláudio Taffarel",
+      "id": "Q207401",
+      "name": "Ledley King",
       "difficulty": "easy",
-      "neighbors": 14
+      "neighbors": 92
+    },
+    {
+      "id": "Q173139",
+      "name": "George Weah",
+      "difficulty": "easy",
+      "neighbors": 26
     },
     {
       "id": "Q42728914",
       "name": "Rodrygo",
       "difficulty": "easy",
-      "neighbors": 27
+      "neighbors": 49
     },
     {
       "id": "Q167281",
       "name": "Antonio Di Natale",
       "difficulty": "easy",
-      "neighbors": 19
+      "neighbors": 59
     },
     {
       "id": "Q20723878",
       "name": "Dayot Upamecano",
       "difficulty": "easy",
-      "neighbors": 26
+      "neighbors": 51
     },
     {
       "id": "Q294718",
       "name": "Roberto Donadoni",
       "difficulty": "easy",
-      "neighbors": 23
-    },
-    {
-      "id": "Q210083",
-      "name": "Enzo Francescoli",
-      "difficulty": "easy",
-      "neighbors": 10
+      "neighbors": 34
     },
     {
       "id": "Q18976",
       "name": "Ole Gunnar Solskjær",
       "difficulty": "easy",
-      "neighbors": 46
+      "neighbors": 50
     },
     {
       "id": "Q131261",
       "name": "Oliver Kahn",
       "difficulty": "easy",
-      "neighbors": 30
+      "neighbors": 41
     },
     {
       "id": "Q10524",
       "name": "Ryan Giggs",
       "difficulty": "easy",
-      "neighbors": 81
+      "neighbors": 88
     },
     {
-      "id": "Q207644",
-      "name": "Cuauhtémoc Blanco",
-      "difficulty": "medium",
-      "neighbors": 8
+      "id": "Q44297797",
+      "name": "Ferran Torres",
+      "difficulty": "easy",
+      "neighbors": 62
     },
     {
       "id": "Q314160",
       "name": "Scott Brown (footballer, born June 1985)",
       "difficulty": "medium",
-      "neighbors": 14
+      "neighbors": 26
     },
     {
       "id": "Q349473",
       "name": "Lucas Radebe",
       "difficulty": "medium",
-      "neighbors": 27
+      "neighbors": 31
+    },
+    {
+      "id": "Q19497",
+      "name": "Oscar (1991)",
+      "difficulty": "medium",
+      "neighbors": 65
+    },
+    {
+      "id": "Q125460",
+      "name": "Simon Mignolet",
+      "difficulty": "medium",
+      "neighbors": 76
     },
     {
       "id": "Q325950",
       "name": "José Mari Bakero",
       "difficulty": "medium",
-      "neighbors": 11
+      "neighbors": 16
     },
     {
       "id": "Q455972",
       "name": "Gary Kelly (1974)",
       "difficulty": "medium",
-      "neighbors": 30
+      "neighbors": 45
     },
     {
-      "id": "Q360782",
-      "name": "Jorge Valdivia",
+      "id": "Q444975",
+      "name": "Stan Collymore",
       "difficulty": "medium",
-      "neighbors": 7
-    },
-    {
-      "id": "Q56183407",
-      "name": "Loïs Openda",
-      "difficulty": "medium",
-      "neighbors": 8
-    },
-    {
-      "id": "Q463979",
-      "name": "Ruben Sosa",
-      "difficulty": "medium",
-      "neighbors": 12
+      "neighbors": 43
     },
     {
       "id": "Q13634114",
       "name": "José María Giménez",
       "difficulty": "medium",
-      "neighbors": 36
+      "neighbors": 62
     },
     {
       "id": "Q276544",
       "name": "Igor Tudor",
       "difficulty": "medium",
-      "neighbors": 28
-    },
-    {
-      "id": "Q16145667",
-      "name": "Miguel Almirón",
-      "difficulty": "medium",
-      "neighbors": 14
+      "neighbors": 42
     },
     {
       "id": "Q527271",
       "name": "Tim Flowers",
       "difficulty": "medium",
-      "neighbors": 14
+      "neighbors": 44
     },
     {
       "id": "Q726234",
       "name": "Chris Woods",
       "difficulty": "medium",
-      "neighbors": 7
-    },
-    {
-      "id": "Q85872272",
-      "name": "Julio Enciso",
-      "difficulty": "medium",
-      "neighbors": 12
-    },
-    {
-      "id": "Q312334",
-      "name": "Jared Borgetti",
-      "difficulty": "medium",
-      "neighbors": 13
+      "neighbors": 23
     },
     {
       "id": "Q327285",
       "name": "Stefan Reuter",
       "difficulty": "medium",
-      "neighbors": 19
+      "neighbors": 28
     },
     {
       "id": "Q14951576",
       "name": "Bruno Petković",
       "difficulty": "medium",
-      "neighbors": 5
+      "neighbors": 18
     },
     {
       "id": "Q216312",
       "name": "José Luis Chilavert",
       "difficulty": "medium",
-      "neighbors": 3
-    },
-    {
-      "id": "Q18207229",
-      "name": "Dominik Livaković",
-      "difficulty": "medium",
-      "neighbors": 9
+      "neighbors": 6
     },
     {
       "id": "Q237494",
       "name": "René Higuita",
       "difficulty": "medium",
-      "neighbors": 5
-    },
-    {
-      "id": "Q284359",
-      "name": "Nihat Kahveci",
-      "difficulty": "medium",
-      "neighbors": 14
+      "neighbors": 9
     },
     {
       "id": "Q343080",
       "name": "Salvador Cabañas",
       "difficulty": "medium",
-      "neighbors": 5
+      "neighbors": 13
     },
     {
       "id": "Q152458",
       "name": "Bernd Schneider",
       "difficulty": "medium",
-      "neighbors": 8
+      "neighbors": 24
+    },
+    {
+      "id": "Q193221",
+      "name": "Gabriel Milito",
+      "difficulty": "medium",
+      "neighbors": 56
     },
     {
       "id": "Q3637942",
@@ -531,25 +495,25 @@
       "id": "Q63676",
       "name": "Arne Friedrich",
       "difficulty": "medium",
-      "neighbors": 11
+      "neighbors": 35
     },
     {
       "id": "Q17505049",
       "name": "Ante Budimir",
       "difficulty": "medium",
-      "neighbors": 2
+      "neighbors": 18
     },
     {
       "id": "Q64748320",
       "name": "Jhon Durán",
       "difficulty": "medium",
-      "neighbors": 25
+      "neighbors": 39
     },
     {
       "id": "Q160106",
       "name": "Sebastian Deisler",
       "difficulty": "medium",
-      "neighbors": 22
+      "neighbors": 29
     },
     {
       "id": "Q342246",
@@ -561,193 +525,163 @@
       "id": "Q361435",
       "name": "Tomas Brolin",
       "difficulty": "medium",
-      "neighbors": 4
-    },
-    {
-      "id": "Q28137504",
-      "name": "Lovro Majer",
-      "difficulty": "medium",
-      "neighbors": 8
+      "neighbors": 5
     },
     {
       "id": "Q57603663",
       "name": "Boulaye Dia",
       "difficulty": "medium",
-      "neighbors": 5
+      "neighbors": 17
     },
     {
       "id": "Q951342",
       "name": "Samuel Kuffour",
       "difficulty": "medium",
-      "neighbors": 20
-    },
-    {
-      "id": "Q352215",
-      "name": "Faryd Mondragón",
-      "difficulty": "medium",
-      "neighbors": 10
+      "neighbors": 28
     },
     {
       "id": "Q317417",
       "name": "Ally McCoist",
       "difficulty": "medium",
-      "neighbors": 9
+      "neighbors": 16
     },
     {
       "id": "Q299488",
       "name": "Rubén Baraja",
       "difficulty": "medium",
-      "neighbors": 25
+      "neighbors": 38
     },
     {
       "id": "Q20740627",
       "name": "Ismaël Bennacer",
       "difficulty": "medium",
-      "neighbors": 19
+      "neighbors": 31
     },
     {
       "id": "Q191138",
       "name": "Shunsuke Nakamura",
       "difficulty": "medium",
-      "neighbors": 7
+      "neighbors": 12
     },
     {
       "id": "Q462105",
       "name": "Brian McClair",
       "difficulty": "medium",
-      "neighbors": 25
+      "neighbors": 32
     },
     {
       "id": "Q38693097",
       "name": "Gleison Bremer",
       "difficulty": "medium",
-      "neighbors": 18
+      "neighbors": 35
     },
     {
       "id": "Q314095",
       "name": "Gordon Strachan",
       "difficulty": "medium",
-      "neighbors": 15
+      "neighbors": 22
     },
     {
       "id": "Q703538",
       "name": "Ray Houghton",
       "difficulty": "medium",
-      "neighbors": 12
+      "neighbors": 17
     },
     {
       "id": "Q456797",
       "name": "Juan Camilo Zúñiga",
       "difficulty": "medium",
-      "neighbors": 20
+      "neighbors": 42
     },
     {
-      "id": "Q152340",
-      "name": "Jan Koller",
+      "id": "Q358075",
+      "name": "Danijel Subašić",
       "difficulty": "medium",
-      "neighbors": 12
+      "neighbors": 48
     },
     {
       "id": "Q342826",
       "name": "John Aldridge",
       "difficulty": "medium",
-      "neighbors": 5
-    },
-    {
-      "id": "Q18719633",
-      "name": "Rafael Santos Borré",
-      "difficulty": "medium",
-      "neighbors": 13
+      "neighbors": 10
     },
     {
       "id": "Q101053044",
       "name": "Piero Hincapié",
       "difficulty": "medium",
-      "neighbors": 17
+      "neighbors": 20
+    },
+    {
+      "id": "Q63228677",
+      "name": "Jacob Ramsey",
+      "difficulty": "medium",
+      "neighbors": 32
     },
     {
       "id": "Q335831",
       "name": "Niall Quinn",
       "difficulty": "medium",
-      "neighbors": 10
+      "neighbors": 26
     },
     {
       "id": "Q310668",
       "name": "Cheick Tioté",
       "difficulty": "medium",
-      "neighbors": 31
+      "neighbors": 49
     },
     {
       "id": "Q465623",
       "name": "Duncan Ferguson",
       "difficulty": "medium",
-      "neighbors": 30
+      "neighbors": 38
     },
     {
       "id": "Q151278",
       "name": "Holger Badstuber",
       "difficulty": "medium",
-      "neighbors": 31
-    },
-    {
-      "id": "Q2268949",
-      "name": "Eduardo Vargas",
-      "difficulty": "medium",
-      "neighbors": 14
-    },
-    {
-      "id": "Q16300824",
-      "name": "Jefferson Lerma",
-      "difficulty": "medium",
-      "neighbors": 12
+      "neighbors": 46
     },
     {
       "id": "Q461541",
       "name": "Paul McStay",
       "difficulty": "medium",
-      "neighbors": 5
+      "neighbors": 13
+    },
+    {
+      "id": "Q356378",
+      "name": "Ian Walker",
+      "difficulty": "medium",
+      "neighbors": 65
     },
     {
       "id": "Q20994432",
       "name": "Yangel Herrera",
       "difficulty": "medium",
-      "neighbors": 8
-    },
-    {
-      "id": "Q502898",
-      "name": "Andrej Kramarić",
-      "difficulty": "medium",
-      "neighbors": 10
+      "neighbors": 13
     },
     {
       "id": "Q29998966",
       "name": "Weston McKennie",
       "difficulty": "medium",
-      "neighbors": 24
+      "neighbors": 27
     },
     {
       "id": "Q61598452",
       "name": "Morgan Rogers",
       "difficulty": "medium",
-      "neighbors": 17
+      "neighbors": 38
     },
     {
       "id": "Q314755",
       "name": "Lauren",
       "difficulty": "medium",
-      "neighbors": 59
+      "neighbors": 65
     },
     {
       "id": "Q184269",
       "name": "Darijo Srna",
       "difficulty": "medium",
-      "neighbors": 11
-    },
-    {
-      "id": "Q17484446",
-      "name": "Ramy Bensebaini",
-      "difficulty": "medium",
-      "neighbors": 14
+      "neighbors": 37
     },
     {
       "id": "Q296992",
@@ -759,55 +693,37 @@
       "id": "Q68607008",
       "name": "Charles De Ketelaere",
       "difficulty": "medium",
-      "neighbors": 7
+      "neighbors": 35
     },
     {
-      "id": "Q295027",
-      "name": "Josip Šimunić",
+      "id": "Q231348",
+      "name": "Iván Córdoba",
       "difficulty": "medium",
-      "neighbors": 14
-    },
-    {
-      "id": "Q87767569",
-      "name": "Willian Pacho",
-      "difficulty": "medium",
-      "neighbors": 13
+      "neighbors": 74
     },
     {
       "id": "Q104877690",
       "name": "Pape Matar Sarr",
       "difficulty": "medium",
-      "neighbors": 14
-    },
-    {
-      "id": "Q218165",
-      "name": "Pauleta",
-      "difficulty": "medium",
-      "neighbors": 11
+      "neighbors": 26
     },
     {
       "id": "Q350851",
       "name": "Julen Guerrero",
       "difficulty": "medium",
-      "neighbors": 4
+      "neighbors": 18
     },
     {
       "id": "Q520644",
       "name": "Kevin Gallacher",
       "difficulty": "medium",
-      "neighbors": 17
+      "neighbors": 28
     },
     {
       "id": "Q21286402",
       "name": "Takehiro Tomiyasu",
       "difficulty": "medium",
-      "neighbors": 23
-    },
-    {
-      "id": "Q17501875",
-      "name": "Nikola Vlašić",
-      "difficulty": "medium",
-      "neighbors": 8
+      "neighbors": 29
     },
     {
       "id": "Q331904",
@@ -819,115 +735,55 @@
       "id": "Q29624459",
       "name": "Scott McTominay",
       "difficulty": "medium",
-      "neighbors": 43
+      "neighbors": 47
     },
     {
       "id": "Q313143",
       "name": "Juan Arango",
       "difficulty": "medium",
-      "neighbors": 8
-    },
-    {
-      "id": "Q312659",
-      "name": "Pierre van Hooijdonk",
-      "difficulty": "medium",
-      "neighbors": 10
-    },
-    {
-      "id": "Q15113616",
-      "name": "André Silva (1995)",
-      "difficulty": "medium",
-      "neighbors": 10
+      "neighbors": 12
     },
     {
       "id": "Q33296979",
       "name": "Santiago Giménez",
       "difficulty": "medium",
-      "neighbors": 1
-    },
-    {
-      "id": "Q222746",
-      "name": "Asamoah Gyan",
-      "difficulty": "medium",
-      "neighbors": 11
-    },
-    {
-      "id": "Q352878",
-      "name": "Chris Waddle",
-      "difficulty": "medium",
-      "neighbors": 9
+      "neighbors": 14
     },
     {
       "id": "Q77305",
       "name": "Guido Buchwald",
       "difficulty": "medium",
-      "neighbors": 5
-    },
-    {
-      "id": "Q508467",
-      "name": "Thomas Helmer",
-      "difficulty": "medium",
-      "neighbors": 11
-    },
-    {
-      "id": "Q703717",
-      "name": "Mark Hateley",
-      "difficulty": "medium",
-      "neighbors": 11
+      "neighbors": 14
     },
     {
       "id": "Q353358",
       "name": "Lee Dixon",
       "difficulty": "medium",
-      "neighbors": 29
-    },
-    {
-      "id": "Q2092409",
-      "name": "Juan Fernando Quintero",
-      "difficulty": "medium",
-      "neighbors": 14
+      "neighbors": 61
     },
     {
       "id": "Q56703599",
       "name": "Daniel Muñoz",
       "difficulty": "medium",
-      "neighbors": 5
+      "neighbors": 19
     },
     {
       "id": "Q354327",
       "name": "Oswaldo Sánchez",
       "difficulty": "medium",
-      "neighbors": 7
+      "neighbors": 18
     },
     {
       "id": "Q27063854",
       "name": "Ezri Konsa",
       "difficulty": "medium",
-      "neighbors": 32
-    },
-    {
-      "id": "Q311641",
-      "name": "Denílson (1977)",
-      "difficulty": "medium",
-      "neighbors": 9
-    },
-    {
-      "id": "Q2655086",
-      "name": "Luis Advíncula",
-      "difficulty": "medium",
-      "neighbors": 7
-    },
-    {
-      "id": "Q310817",
-      "name": "Danny",
-      "difficulty": "medium",
-      "neighbors": 10
+      "neighbors": 53
     },
     {
       "id": "Q351972",
       "name": "João Pinto",
       "difficulty": "medium",
-      "neighbors": 9
+      "neighbors": 15
     },
     {
       "id": "Q309890",
@@ -936,28 +792,16 @@
       "neighbors": 4
     },
     {
-      "id": "Q2053161",
-      "name": "Edwin Cardona",
-      "difficulty": "hard",
-      "neighbors": 12
-    },
-    {
-      "id": "Q1365667",
-      "name": "Jimmy Durmaz",
-      "difficulty": "hard",
-      "neighbors": 12
-    },
-    {
       "id": "Q348925",
       "name": "Víctor Cáceres",
       "difficulty": "hard",
-      "neighbors": 6
+      "neighbors": 16
     },
     {
       "id": "Q17306422",
       "name": "Ramadan Sobhi",
       "difficulty": "hard",
-      "neighbors": 19
+      "neighbors": 24
     },
     {
       "id": "Q26251403",
@@ -972,80 +816,50 @@
       "neighbors": 17
     },
     {
-      "id": "Q10512869",
-      "name": "Lovre Kalinić",
-      "difficulty": "hard",
-      "neighbors": 12
-    },
-    {
       "id": "Q1112164",
       "name": "Ángelo Henríquez",
       "difficulty": "hard",
-      "neighbors": 5
+      "neighbors": 23
     },
     {
       "id": "Q19904159",
       "name": "Sead Hakšabanović",
       "difficulty": "hard",
-      "neighbors": 5
-    },
-    {
-      "id": "Q437212",
-      "name": "Alexander Kačaniklić",
-      "difficulty": "hard",
-      "neighbors": 11
+      "neighbors": 6
     },
     {
       "id": "Q316540",
       "name": "Oussama Assaidi",
       "difficulty": "hard",
-      "neighbors": 20
+      "neighbors": 30
     },
     {
       "id": "Q318905",
       "name": "Krisztián Németh",
       "difficulty": "hard",
-      "neighbors": 2
+      "neighbors": 6
     },
     {
       "id": "Q39161128",
       "name": "Johan Vásquez",
       "difficulty": "hard",
-      "neighbors": 8
+      "neighbors": 20
     },
     {
       "id": "Q591839",
       "name": "Brynjar Gunnarsson",
       "difficulty": "hard",
-      "neighbors": 12
+      "neighbors": 16
     },
     {
-      "id": "Q25367692",
-      "name": "Santiago Bueno",
+      "id": "Q561044",
+      "name": "Ishmael Miller",
       "difficulty": "hard",
-      "neighbors": 7
-    },
-    {
-      "id": "Q375800",
-      "name": "Vedran Runje",
-      "difficulty": "hard",
-      "neighbors": 12
-    },
-    {
-      "id": "Q318416",
-      "name": "Abel Aguilar",
-      "difficulty": "hard",
-      "neighbors": 11
+      "neighbors": 16
     },
     {
       "id": "Q494913",
       "name": "Dalian Atkinson",
-      "difficulty": "hard",
-      "neighbors": 8
-    },
-    {
-      "id": "Q310605",
-      "name": "Ryō Miyaichi",
       "difficulty": "hard",
       "neighbors": 8
     },
@@ -1059,19 +873,7 @@
       "id": "Q17624699",
       "name": "Paulo Díaz",
       "difficulty": "hard",
-      "neighbors": 8
-    },
-    {
-      "id": "Q316854",
-      "name": "Daniel Wass",
-      "difficulty": "hard",
-      "neighbors": 13
-    },
-    {
-      "id": "Q650638",
-      "name": "Modibo Maïga",
-      "difficulty": "hard",
-      "neighbors": 14
+      "neighbors": 26
     },
     {
       "id": "Q16236443",
@@ -1089,31 +891,19 @@
       "id": "Q56247602",
       "name": "Soufiane Rahimi",
       "difficulty": "hard",
-      "neighbors": 0
-    },
-    {
-      "id": "Q27048984",
-      "name": "Henry Onyekuru",
-      "difficulty": "hard",
-      "neighbors": 12
+      "neighbors": 14
     },
     {
       "id": "Q981355",
       "name": "Patrick Mboma",
       "difficulty": "hard",
-      "neighbors": 10
+      "neighbors": 18
     },
     {
       "id": "Q20816441",
       "name": "César Montes",
       "difficulty": "hard",
-      "neighbors": 10
-    },
-    {
-      "id": "Q370348",
-      "name": "Adrián Ramos",
-      "difficulty": "hard",
-      "neighbors": 13
+      "neighbors": 28
     },
     {
       "id": "Q60594",
@@ -1125,13 +915,7 @@
       "id": "Q296961",
       "name": "Roberto Abbondanzieri",
       "difficulty": "hard",
-      "neighbors": 12
-    },
-    {
-      "id": "Q314719",
-      "name": "Humberto Suazo",
-      "difficulty": "hard",
-      "neighbors": 6
+      "neighbors": 31
     },
     {
       "id": "Q317754",
@@ -1143,25 +927,19 @@
       "id": "Q245057",
       "name": "Anders Lindegaard",
       "difficulty": "hard",
-      "neighbors": 47
+      "neighbors": 58
     },
     {
       "id": "Q18921915",
       "name": "Mason Holgate",
       "difficulty": "hard",
-      "neighbors": 40
+      "neighbors": 42
     },
     {
       "id": "Q2265728",
       "name": "Arturo Lupoli",
       "difficulty": "hard",
       "neighbors": 1
-    },
-    {
-      "id": "Q2300455",
-      "name": "Jefferson Montero",
-      "difficulty": "hard",
-      "neighbors": 12
     },
     {
       "id": "Q316726",
@@ -1173,79 +951,49 @@
       "id": "Q20976280",
       "name": "Yeferson Soteldo",
       "difficulty": "hard",
-      "neighbors": 1
+      "neighbors": 5
     },
     {
       "id": "Q3147261",
       "name": "Ian Ferguson",
       "difficulty": "hard",
-      "neighbors": 11
+      "neighbors": 18
     },
     {
       "id": "Q296219",
       "name": "Anders Svensson",
       "difficulty": "hard",
-      "neighbors": 9
+      "neighbors": 31
     },
     {
       "id": "Q315674",
       "name": "Egidio Arévalo",
       "difficulty": "hard",
-      "neighbors": 6
-    },
-    {
-      "id": "Q154623",
-      "name": "Lucas Barrios",
-      "difficulty": "hard",
-      "neighbors": 10
+      "neighbors": 26
     },
     {
       "id": "Q5558146",
       "name": "Gianluca Lapadula",
       "difficulty": "hard",
-      "neighbors": 5
-    },
-    {
-      "id": "Q6792066",
-      "name": "Matz Sels",
-      "difficulty": "hard",
-      "neighbors": 11
-    },
-    {
-      "id": "Q329348",
-      "name": "Behrang Safari",
-      "difficulty": "hard",
-      "neighbors": 11
+      "neighbors": 13
     },
     {
       "id": "Q933643",
       "name": "Charlie Mulgrew",
       "difficulty": "hard",
-      "neighbors": 16
+      "neighbors": 25
     },
     {
       "id": "Q346789",
       "name": "Édison Méndez",
       "difficulty": "hard",
-      "neighbors": 16
+      "neighbors": 25
     },
     {
       "id": "Q31775",
       "name": "Yoan Gouffran",
       "difficulty": "hard",
       "neighbors": 28
-    },
-    {
-      "id": "Q20994329",
-      "name": "Francisco Sierralta",
-      "difficulty": "hard",
-      "neighbors": 14
-    },
-    {
-      "id": "Q3362956",
-      "name": "Papy Djilobodji",
-      "difficulty": "hard",
-      "neighbors": 7
     },
     {
       "id": "Q16029855",
@@ -1257,25 +1005,25 @@
       "id": "Q590862",
       "name": "Brek Shea",
       "difficulty": "hard",
-      "neighbors": 4
+      "neighbors": 10
     },
     {
       "id": "Q365965",
       "name": "Amr Zaki",
       "difficulty": "hard",
-      "neighbors": 11
+      "neighbors": 16
     },
     {
       "id": "Q439914",
       "name": "Esteban Paredes",
       "difficulty": "hard",
-      "neighbors": 5
+      "neighbors": 21
     },
     {
       "id": "Q5938668",
       "name": "Sam Larsson",
       "difficulty": "hard",
-      "neighbors": 7
+      "neighbors": 21
     },
     {
       "id": "Q7612218",
@@ -1287,49 +1035,31 @@
       "id": "Q350377",
       "name": "Madjid Bougherra",
       "difficulty": "hard",
-      "neighbors": 8
-    },
-    {
-      "id": "Q463336",
-      "name": "Szabolcs Huszti",
-      "difficulty": "hard",
-      "neighbors": 11
-    },
-    {
-      "id": "Q5478192",
-      "name": "Renato Tapia",
-      "difficulty": "hard",
-      "neighbors": 14
-    },
-    {
-      "id": "Q2583266",
-      "name": "Jorge Bermúdez",
-      "difficulty": "hard",
-      "neighbors": 9
+      "neighbors": 16
     },
     {
       "id": "Q367851",
       "name": "Fabián Orellana",
       "difficulty": "hard",
-      "neighbors": 11
+      "neighbors": 31
+    },
+    {
+      "id": "Q240492",
+      "name": "Marco Storari",
+      "difficulty": "hard",
+      "neighbors": 31
     },
     {
       "id": "Q38367203",
       "name": "Joseph Paintsil",
       "difficulty": "hard",
-      "neighbors": 5
+      "neighbors": 14
     },
     {
       "id": "Q456834",
       "name": "Oribe Peralta",
       "difficulty": "hard",
-      "neighbors": 3
-    },
-    {
-      "id": "Q313037",
-      "name": "Pontus Wernbloom",
-      "difficulty": "hard",
-      "neighbors": 12
+      "neighbors": 27
     },
     {
       "id": "Q3031122",
@@ -1341,19 +1071,7 @@
       "id": "Q105426667",
       "name": "Bamba Dieng",
       "difficulty": "hard",
-      "neighbors": 9
-    },
-    {
-      "id": "Q342501",
-      "name": "Dame N'Doye",
-      "difficulty": "hard",
-      "neighbors": 14
-    },
-    {
-      "id": "Q129025",
-      "name": "Lucas Andersen",
-      "difficulty": "hard",
-      "neighbors": 12
+      "neighbors": 20
     },
     {
       "id": "Q5041170",
@@ -1365,7 +1083,7 @@
       "id": "Q10552708",
       "name": "Kevin Wimmer",
       "difficulty": "hard",
-      "neighbors": 19
+      "neighbors": 21
     },
     {
       "id": "Q2305686",
@@ -1377,43 +1095,31 @@
       "id": "Q219026",
       "name": "Zoltán Stieber",
       "difficulty": "hard",
-      "neighbors": 7
-    },
-    {
-      "id": "Q310226",
-      "name": "Pablo Barrera",
-      "difficulty": "hard",
-      "neighbors": 14
+      "neighbors": 11
     },
     {
       "id": "Q276178",
       "name": "Leon Osman",
       "difficulty": "hard",
-      "neighbors": 58
+      "neighbors": 81
     },
     {
       "id": "Q291858",
       "name": "Ívar Ingimarsson",
       "difficulty": "hard",
-      "neighbors": 11
+      "neighbors": 16
     },
     {
       "id": "Q468083",
       "name": "Christian Noboa",
       "difficulty": "hard",
-      "neighbors": 5
+      "neighbors": 18
     },
     {
       "id": "Q315305",
       "name": "Dong Fangzhuo",
       "difficulty": "hard",
       "neighbors": 25
-    },
-    {
-      "id": "Q375295",
-      "name": "Alexey Smertin",
-      "difficulty": "hard",
-      "neighbors": 13
     },
     {
       "id": "Q195324",
@@ -1431,79 +1137,43 @@
       "id": "Q178599",
       "name": "Jorge Fucile",
       "difficulty": "hard",
-      "neighbors": 24
+      "neighbors": 42
     },
     {
       "id": "Q703748",
       "name": "Richard Morales",
       "difficulty": "hard",
-      "neighbors": 4
-    },
-    {
-      "id": "Q918473",
-      "name": "Emmanuel Emenike",
-      "difficulty": "hard",
       "neighbors": 12
-    },
-    {
-      "id": "Q648744",
-      "name": "Christian Cueva",
-      "difficulty": "hard",
-      "neighbors": 8
-    },
-    {
-      "id": "Q443684",
-      "name": "Modeste Mbami",
-      "difficulty": "hard",
-      "neighbors": 12
-    },
-    {
-      "id": "Q20994107",
-      "name": "Maxi Gómez",
-      "difficulty": "hard",
-      "neighbors": 9
     },
     {
       "id": "Q444323",
       "name": "Goran Vlaović",
       "difficulty": "hard",
-      "neighbors": 11
+      "neighbors": 19
     },
     {
       "id": "Q56678276",
       "name": "Silas Katompa Mvumpa",
       "difficulty": "hard",
-      "neighbors": 2
-    },
-    {
-      "id": "Q31803",
-      "name": "Lamine Sané",
-      "difficulty": "hard",
-      "neighbors": 9
+      "neighbors": 7
     },
     {
       "id": "Q371788",
       "name": "Ji Dong-won",
       "difficulty": "hard",
-      "neighbors": 16
+      "neighbors": 21
     },
     {
-      "id": "Q309680",
-      "name": "Sebastián Eguren",
+      "id": "Q714116",
+      "name": "Thorgan Hazard",
       "difficulty": "hard",
-      "neighbors": 12
-    },
-    {
-      "id": "Q15729123",
-      "name": "Paul Onuachu",
-      "difficulty": "hard",
-      "neighbors": 12
+      "neighbors": 52
     },
     {
       "id": "Q2562953",
       "name": "Walter Ayoví",
       "difficulty": "hard",
-      "neighbors": 7
+      "neighbors": 17
     },
     {
       "id": "Q13467456",
@@ -1536,10 +1206,10 @@
       "neighbors": 3
     },
     {
-      "id": "Q1756556",
-      "name": "Koen Casteels",
+      "id": "Q2252579",
+      "name": "Alberto Fontana",
       "difficulty": "hard",
-      "neighbors": 13
+      "neighbors": 30
     },
     {
       "id": "Q2070240",
@@ -1551,7 +1221,7 @@
       "id": "Q314126",
       "name": "Jan Laštůvka",
       "difficulty": "hard",
-      "neighbors": 10
+      "neighbors": 12
     },
     {
       "id": "Q19996370",
@@ -1563,31 +1233,19 @@
       "id": "Q293267",
       "name": "Óscar Córdoba",
       "difficulty": "hard",
-      "neighbors": 6
-    },
-    {
-      "id": "Q209847",
-      "name": "Jhon Córdoba",
-      "difficulty": "hard",
-      "neighbors": 10
+      "neighbors": 18
     },
     {
       "id": "Q57242266",
       "name": "Julián Araujo",
       "difficulty": "hard",
-      "neighbors": 3
+      "neighbors": 16
     },
     {
       "id": "Q56257819",
       "name": "Zakaria Aboukhlal",
       "difficulty": "hard",
-      "neighbors": 3
-    },
-    {
-      "id": "Q359804",
-      "name": "Darío Silva",
-      "difficulty": "hard",
-      "neighbors": 11
+      "neighbors": 18
     },
     {
       "id": "Q7328779",
@@ -1599,7 +1257,7 @@
       "id": "Q556595",
       "name": "Youssouf Mulumbu",
       "difficulty": "hard",
-      "neighbors": 28
+      "neighbors": 36
     },
     {
       "id": "Q310043",
@@ -1611,31 +1269,25 @@
       "id": "Q250494",
       "name": "Ákos Buzsáky",
       "difficulty": "hard",
-      "neighbors": 7
+      "neighbors": 12
     },
     {
       "id": "Q311091",
       "name": "Omar Bravo",
       "difficulty": "hard",
-      "neighbors": 6
+      "neighbors": 21
     },
     {
       "id": "Q265331",
       "name": "Nicklas Pedersen",
       "difficulty": "hard",
-      "neighbors": 3
+      "neighbors": 18
     },
     {
       "id": "Q644235",
       "name": "Wellington Silva (1993)",
       "difficulty": "hard",
       "neighbors": 8
-    },
-    {
-      "id": "Q248057",
-      "name": "Marco Fabián",
-      "difficulty": "hard",
-      "neighbors": 11
     },
     {
       "id": "Q1181147",
@@ -1647,7 +1299,7 @@
       "id": "Q77412",
       "name": "Lars Hirschfeld",
       "difficulty": "hard",
-      "neighbors": 6
+      "neighbors": 8
     },
     {
       "id": "Q7822898",
@@ -1665,37 +1317,25 @@
       "id": "Q45935395",
       "name": "Pape Gueye",
       "difficulty": "hard",
-      "neighbors": 18
-    },
-    {
-      "id": "Q217095",
-      "name": "Justo Villar",
-      "difficulty": "hard",
-      "neighbors": 10
+      "neighbors": 27
     },
     {
       "id": "Q313361",
       "name": "Carlos Tenorio",
       "difficulty": "hard",
-      "neighbors": 2
+      "neighbors": 11
     },
     {
       "id": "Q310665",
       "name": "Rasmus Elm",
       "difficulty": "hard",
-      "neighbors": 8
+      "neighbors": 27
     },
     {
       "id": "Q1341836",
       "name": "Alexander Farnerud",
       "difficulty": "hard",
-      "neighbors": 6
-    },
-    {
-      "id": "Q144161",
-      "name": "Julius Aghahowa",
-      "difficulty": "hard",
-      "neighbors": 14
+      "neighbors": 24
     },
     {
       "id": "Q357286",
@@ -1719,19 +1359,13 @@
       "id": "Q72921909",
       "name": "Neco Williams",
       "difficulty": "hard",
-      "neighbors": 29
-    },
-    {
-      "id": "Q14946556",
-      "name": "Kristoffer Olsson",
-      "difficulty": "hard",
-      "neighbors": 6
+      "neighbors": 33
     },
     {
       "id": "Q369056",
       "name": "Teófilo Gutiérrez",
       "difficulty": "hard",
-      "neighbors": 6
+      "neighbors": 29
     },
     {
       "id": "Q17712925",
@@ -1740,40 +1374,28 @@
       "neighbors": 4
     },
     {
-      "id": "Q310703",
-      "name": "Jakob Poulsen",
-      "difficulty": "hard",
-      "neighbors": 13
-    },
-    {
       "id": "Q311813",
       "name": "Rolando Bianchi",
       "difficulty": "hard",
       "neighbors": 5
     },
     {
-      "id": "Q314734",
-      "name": "Anthony Annan",
-      "difficulty": "hard",
-      "neighbors": 11
-    },
-    {
       "id": "Q530450",
       "name": "José de Jesús Corona",
       "difficulty": "hard",
-      "neighbors": 7
+      "neighbors": 31
     },
     {
       "id": "Q24034870",
       "name": "Jorge Sánchez",
       "difficulty": "hard",
-      "neighbors": 9
+      "neighbors": 20
     },
     {
       "id": "Q65261290",
       "name": "Terem Moffi",
       "difficulty": "hard",
-      "neighbors": 3
+      "neighbors": 18
     },
     {
       "id": "Q10557710",
@@ -1785,7 +1407,7 @@
       "id": "Q2546187",
       "name": "Gary Teale",
       "difficulty": "hard",
-      "neighbors": 12
+      "neighbors": 20
     },
     {
       "id": "Q519664",
@@ -1797,19 +1419,19 @@
       "id": "Q437457",
       "name": "Nicolas Lombaerts",
       "difficulty": "hard",
-      "neighbors": 8
+      "neighbors": 38
     },
     {
       "id": "Q3147256",
       "name": "Ian Durrant",
       "difficulty": "hard",
-      "neighbors": 9
+      "neighbors": 16
     },
     {
       "id": "Q2072675",
       "name": "Josef Martínez",
       "difficulty": "hard",
-      "neighbors": 3
+      "neighbors": 10
     },
     {
       "id": "Q1320256",
@@ -1821,13 +1443,13 @@
       "id": "Q108109586",
       "name": "Azzedine Ounahi",
       "difficulty": "hard",
-      "neighbors": 7
+      "neighbors": 18
     },
     {
       "id": "Q96182871",
       "name": "Christos Tzolis",
       "difficulty": "hard",
-      "neighbors": 4
+      "neighbors": 5
     },
     {
       "id": "Q2701593",
@@ -1836,76 +1458,52 @@
       "neighbors": 11
     },
     {
-      "id": "Q376323",
-      "name": "Didier Ya Konan",
-      "difficulty": "hard",
-      "neighbors": 6
-    },
-    {
       "id": "Q1319161",
       "name": "Simeon Jackson",
       "difficulty": "hard",
-      "neighbors": 10
+      "neighbors": 12
     },
     {
       "id": "Q110160871",
       "name": "Ramón Sosa",
       "difficulty": "hard",
-      "neighbors": 10
+      "neighbors": 14
     },
     {
       "id": "Q26405549",
       "name": "Dylan Bronn",
       "difficulty": "hard",
-      "neighbors": 7
+      "neighbors": 10
     },
     {
       "id": "Q296225",
       "name": "Chinedu Obasi",
       "difficulty": "hard",
-      "neighbors": 16
-    },
-    {
-      "id": "Q470729",
-      "name": "Tony Cascarino",
-      "difficulty": "hard",
-      "neighbors": 10
-    },
-    {
-      "id": "Q60842120",
-      "name": "Gonzalo Plata",
-      "difficulty": "hard",
-      "neighbors": 13
+      "neighbors": 29
     },
     {
       "id": "Q15718503",
       "name": "Muamer Tanković",
       "difficulty": "hard",
-      "neighbors": 16
+      "neighbors": 36
     },
     {
       "id": "Q30032829",
       "name": "Josh Sargent",
       "difficulty": "hard",
-      "neighbors": 9
+      "neighbors": 12
     },
     {
       "id": "Q18921825",
       "name": "Érick Gutiérrez",
       "difficulty": "hard",
-      "neighbors": 8
+      "neighbors": 26
     },
     {
       "id": "Q247730",
       "name": "Abdul Razak",
       "difficulty": "hard",
-      "neighbors": 0
-    },
-    {
-      "id": "Q368416",
-      "name": "Carl Medjani",
-      "difficulty": "hard",
-      "neighbors": 8
+      "neighbors": 13
     },
     {
       "id": "Q208673",
@@ -1914,46 +1512,34 @@
       "neighbors": 31
     },
     {
-      "id": "Q30349597",
-      "name": "Youcef Atal",
-      "difficulty": "hard",
-      "neighbors": 10
-    },
-    {
       "id": "Q23044658",
       "name": "Mathias Normann",
       "difficulty": "hard",
-      "neighbors": 6
+      "neighbors": 7
     },
     {
       "id": "Q647799",
       "name": "Tamás Priskin",
       "difficulty": "hard",
-      "neighbors": 5
+      "neighbors": 10
     },
     {
       "id": "Q1362010",
       "name": "Geoff Cameron",
       "difficulty": "hard",
-      "neighbors": 26
+      "neighbors": 33
     },
     {
       "id": "Q2602881",
       "name": "Gylfi Einarsson",
       "difficulty": "hard",
-      "neighbors": 8
-    },
-    {
-      "id": "Q80937",
-      "name": "Hámilton Ricard",
-      "difficulty": "hard",
-      "neighbors": 12
+      "neighbors": 14
     },
     {
       "id": "Q18126412",
       "name": "Krystian Bielik",
       "difficulty": "hard",
-      "neighbors": 5
+      "neighbors": 6
     },
     {
       "id": "Q370507",
@@ -1965,37 +1551,37 @@
       "id": "Q313147",
       "name": "Agustín Delgado",
       "difficulty": "hard",
-      "neighbors": 7
+      "neighbors": 16
     },
     {
       "id": "Q22004047",
       "name": "Habib Diallo",
       "difficulty": "hard",
-      "neighbors": 6
+      "neighbors": 23
     },
     {
       "id": "Q96755704",
       "name": "Hannibal Mejbri",
       "difficulty": "hard",
-      "neighbors": 4
-    },
-    {
-      "id": "Q6077213",
-      "name": "Isaac Kiese Thelin",
-      "difficulty": "hard",
-      "neighbors": 9
+      "neighbors": 6
     },
     {
       "id": "Q2268270",
       "name": "Moussa Konaté",
       "difficulty": "hard",
-      "neighbors": 7
+      "neighbors": 30
     },
     {
       "id": "Q928931",
       "name": "Sadio Diallo",
       "difficulty": "hard",
-      "neighbors": 10
+      "neighbors": 11
+    },
+    {
+      "id": "Q458998",
+      "name": "Freddie Sears",
+      "difficulty": "hard",
+      "neighbors": 21
     },
     {
       "id": "Q456417",
@@ -2007,31 +1593,31 @@
       "id": "Q17635038",
       "name": "Isaac Success",
       "difficulty": "hard",
-      "neighbors": 14
+      "neighbors": 28
     },
     {
       "id": "Q159130",
       "name": "Jack Collison",
       "difficulty": "hard",
-      "neighbors": 27
+      "neighbors": 35
     },
     {
       "id": "Q456482",
       "name": "Youssef El-Arabi",
       "difficulty": "hard",
-      "neighbors": 8
+      "neighbors": 27
     },
     {
       "id": "Q211596",
       "name": "Zoran Tošić",
       "difficulty": "hard",
-      "neighbors": 7
+      "neighbors": 15
     },
     {
       "id": "Q201394",
       "name": "Ján Mucha",
       "difficulty": "hard",
-      "neighbors": 1
+      "neighbors": 3
     },
     {
       "id": "Q387740",
@@ -2043,7 +1629,7 @@
       "id": "Q213129",
       "name": "John Paintsil",
       "difficulty": "hard",
-      "neighbors": 32
+      "neighbors": 45
     },
     {
       "id": "Q3934876",
@@ -2052,22 +1638,16 @@
       "neighbors": 15
     },
     {
-      "id": "Q440277",
-      "name": "Carlos Zambrano",
-      "difficulty": "hard",
-      "neighbors": 13
-    },
-    {
-      "id": "Q311657",
-      "name": "Achille Emaná",
-      "difficulty": "hard",
-      "neighbors": 6
-    },
-    {
       "id": "Q53280628",
       "name": "Ozan Kabak",
       "difficulty": "hard",
-      "neighbors": 12
+      "neighbors": 14
+    },
+    {
+      "id": "Q464567",
+      "name": "Roberto Bonano",
+      "difficulty": "hard",
+      "neighbors": 34
     },
     {
       "id": "Q606743",
@@ -2091,7 +1671,7 @@
       "id": "Q29052531",
       "name": "Yordan Osorio",
       "difficulty": "hard",
-      "neighbors": 7
+      "neighbors": 11
     },
     {
       "id": "Q299450",
@@ -2106,18 +1686,6 @@
       "neighbors": 9
     },
     {
-      "id": "Q1989585",
-      "name": "Mauricio Pinilla",
-      "difficulty": "hard",
-      "neighbors": 11
-    },
-    {
-      "id": "Q15984451",
-      "name": "Achraf Lazaar",
-      "difficulty": "hard",
-      "neighbors": 13
-    },
-    {
       "id": "Q1848545",
       "name": "Nicklas Helenius",
       "difficulty": "hard",
@@ -2127,19 +1695,13 @@
       "id": "Q210928",
       "name": "Park Chu-young",
       "difficulty": "hard",
-      "neighbors": 8
+      "neighbors": 11
     },
     {
       "id": "Q4841803",
       "name": "Baghdad Bounedjah",
       "difficulty": "hard",
-      "neighbors": 6
-    },
-    {
-      "id": "Q152067",
-      "name": "Oscar Hiljemark",
-      "difficulty": "hard",
-      "neighbors": 10
+      "neighbors": 19
     }
   ]
 }

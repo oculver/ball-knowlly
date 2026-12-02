@@ -20,9 +20,9 @@
   },
   "throughDate": "2027-06-02",
   "poolSizes": {
-    "easy": 435,
-    "medium": 437,
-    "hard": 441
+    "easy": 436,
+    "medium": 460,
+    "hard": 490
   },
-  "bundleBytes": 1002147
+  "bundleBytes": 1031933
 }

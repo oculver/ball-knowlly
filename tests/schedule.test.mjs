@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { prepareGraph, buildVariants, hydratePuzzle, NATIONAL_FROM } from '../scripts/build-schedule.mjs';
+import { prepareGraph, buildVariants, hydratePuzzle, NATIONAL_FROM, MAX_NATIONAL_CLUES } from '../scripts/build-schedule.mjs';
 
 function tinyGraph() {
   const source = ['https://en.wikipedia.org/wiki/Example'];
@@ -157,4 +157,12 @@ test('national-only teammates stay out of the opening three until national cover
   assert.equal(complete.nationalComplete, true);
   const openers = buildVariants('A', complete, 2, 'opener-fixture').flatMap(clues => clues.slice(0, 3));
   assert.ok(openers.some(nationalOnly));
+});
+
+test('no puzzle has more than the maximum number of international-only teammates', () => {
+  const raw = nationalGraph();
+  for (const edge of raw.edges.A.slice(9)) edge.clubs = edge.clubs.map(c => ({ ...c, kind: 'national' }));
+  const graph = prepareGraph({ ...raw, nationalCoverage: { complete: true } });
+  const nationalOnly = id => graph.edges.get('A').find(e => e.id === id).clubs.every(c => c.kind === 'national');
+  for (const clues of buildVariants('A', graph, 2, 'cap-fixture')) assert.ok(clues.filter(nationalOnly).length <= MAX_NATIONAL_CLUES);
 });

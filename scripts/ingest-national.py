@@ -34,14 +34,16 @@ wiki = importlib.util.module_from_spec(spec); spec.loader.exec_module(wiki)
 
 EVIDENCE = 'documented_senior_national_team_overlap'
 # Youth, Olympic, B, amateur, futsal/beach and representative-XI sides are not senior national teams.
-NOT_SENIOR = re.compile(r'\bU-?\d{2}\b|under-?\s?\d{2}|olympic|\bB\b|amateur|youth|futsal|beach|\bXI\b|universiade|'
+NOT_SENIOR = re.compile(r'\bU-?\d{2}\b|under-?\s?\d{2}|olympic|\bB\b|amateur|youth|futsal|beach|minifootball|indoor|deaf|blind|amputee|cerebral|paralympic|women|\bXI\b|universiade|'
                         r'student|military|reserve|semi-pro|non-league|league representative|\bC\b|\bA\'|\bA team\b', re.I)
 # Teams without FIFA/national status (regional selections) are excluded.
 REGIONAL = {'Catalonia', 'Basque Country', 'Galicia', 'Andalusia', 'Corsica', 'Brittany', 'Padania', 'Occitania',
             'Northern Cyprus', 'Kurdistan Region', 'Iraqi Kurdistan', 'Tibet', 'Sápmi', 'Western Armenia', 'Provence',
             'Canary Islands', 'Asturias', 'Aragon', 'Valencian Community', 'Castile and León', 'Extremadura',
-            'Ellan Vannin', 'Isle of Man', 'Jersey', 'Guernsey', 'Monaco', 'Vatican City', 'Greenland', 'Zanzibar',
+            'Sardinia', 'Sicily', 'Ellan Vannin', 'Isle of Man', 'Jersey', 'Guernsey', 'Monaco', 'Vatican City', 'Greenland', 'Zanzibar',
             'County of Nice', 'Székely Land', 'Felvidék', 'Abkhazia', 'South Ossetia', 'Artsakh', 'Cascadia'}
+# De facto seats people will reasonably pin, accepted alongside the official capital.
+EXTRA_CAPITALS = {'Q983': ['Q3818']}  # Equatorial Guinea: Malabo (official capital moved to Ciudad de la Paz)
 LAST, GAP = 0.0, 2.0
 
 def query(params, endpoint=wiki.API):
@@ -75,6 +77,11 @@ def query(params, endpoint=wiki.API):
             print('Retry', attempt + 1, type(error).__name__, str(error)[:80], 'wait', delay, flush=True)
             time.sleep(delay)
     raise RuntimeError('Too many failed requests: ' + url)
+
+def label(entity):
+    # Many place names now live only under Wikidata's language-neutral 'mul' label.
+    labels = entity.get('labels', {})
+    return (labels.get('en') or labels.get('mul') or {}).get('value')
 
 def load_graph():
     raw = RAW / 'graph.json'
@@ -133,7 +140,9 @@ def fetch(args):
     # and --max-minutes stops reading player pages in time to save what was read.
     prior = load_national() if (RAW / 'national-teams.json').exists() or SNAPSHOT.exists() else {}
     fetched = set(prior.get('fetchedPlayers', []))
-    players = {pid: spells for pid, spells in prior.get('players', {}).items()}
+    # Re-apply the senior-team filter so saved spells follow the current rules.
+    senior = lambda sp: not NOT_SENIOR.search(sp['teamTitle']) and not NOT_SENIOR.search(sp.get('teamName', ''))
+    players = {pid: kept for pid, spells in prior.get('players', {}).items() if (kept := [sp for sp in spells if senior(sp)])}
     direct = lambda p: p.get('difficulty') is not None or p['id'] in graph['edges']
     eligible = [p for p in graph['players'] if p.get('wikipediaTitle')]
     todo = sorted((p for p in eligible if p['id'] not in fetched and (direct(p) or not args.direct_only)), key=lambda p: not direct(p))
@@ -160,7 +169,7 @@ def fetch(args):
         ids = sorted({i for i in ids if i}); out = {}
         for batch in wiki.batches(ids):
             out.update(query({'action': 'wbgetentities', 'ids': '|'.join(batch), 'props': 'labels|claims',
-                              'languages': 'en'}, wiki.WDAPI).get('entities', {}))
+                              'languages': 'en|mul'}, wiki.WDAPI).get('entities', {}))
         return out
     team_entities = entities(qid(team_pages[t]) for t in team_titles if t in team_pages)
     country_ids = {}
@@ -179,18 +188,19 @@ def fetch(args):
     team_capitals = {}
     for team, ids in country_ids.items():
         chosen = next(((c, capitals(country_entities.get(c, {}))) for c in ids if capitals(country_entities.get(c, {}))), (None, []))
+        if chosen[0]: chosen = (chosen[0], list(dict.fromkeys(chosen[1] + EXTRA_CAPITALS.get(chosen[0], []))))
         team_capitals[team] = chosen
     capital_entities = entities(c for _, caps in team_capitals.values() for c in caps)
     teams, unresolved = {}, []
     for team, (cq, caps) in sorted(team_capitals.items()):
-        country = wiki.label(country_entities.get(cq, {})) or countries[team]
+        country = label(country_entities.get(cq, {})) or countries[team]
         if countries[team] in REGIONAL or country in REGIONAL: unresolved.append({'team': team, 'reason': 'regional'}); continue
         targets = []
         for cap in caps:
             entity = capital_entities.get(cap, {})
             coords = [v for v in wiki.values(entity, 'P625') if v.get('globe', '').endswith('/Q2')]
-            if coords and wiki.label(entity):
-                targets.append({'id': cap, 'name': wiki.label(entity), 'lat': coords[0]['latitude'], 'lng': coords[0]['longitude'],
+            if coords and label(entity):
+                targets.append({'id': cap, 'name': label(entity), 'lat': coords[0]['latitude'], 'lng': coords[0]['longitude'],
                                 'sources': ['https://www.wikidata.org/wiki/' + cq, 'https://www.wikidata.org/wiki/' + cap]})
         if not targets: unresolved.append({'team': team, 'country': country, 'reason': 'no capital with coordinates'}); continue
         team_page = next((p for p in team_pages.values() if p['title'] == team), {})
