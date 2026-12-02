@@ -1,6 +1,6 @@
 # Ball Knowlly: sourced daily connections
 
-Created by [@wustllegends](https://www.instagram.com/wustllegends/).
+Created by [@wustl_legends](https://www.instagram.com/wustl_legends/).
 
 The game uses a rolling six-month published calendar backed by a larger editorial player pool. Actual coverage and pool sizes are in [schedule-status.json](./schedule-status.json). An automatic supply check runs every two months; it reports when the calendar needs extending.
 
