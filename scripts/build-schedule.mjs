@@ -9,9 +9,12 @@ const LEVELS = ['easy', 'medium', 'hard'];
 const START = '2026-12-03';
 const END = '2027-06-02';
 // International (senior national-team) teammates were added after the calendar was
-// published through 2027-06-02. Pairs already scheduled before this date keep
-// exactly their original club targets; national capitals apply from here on.
+// published through 2027-06-02. Pairs scheduled before the ledger's nationalFrom
+// date keep exactly their original club targets; national capitals apply from it on.
+// TOUCHLINE_REPLAN_FROM (owner-approved, December 2026) regenerates unplayed dates
+// from that day and moves nationalFrom earlier. Played dates are never touched.
 export const NATIONAL_FROM = '2027-06-03';
+const REPLAN_MIN_DAYS_AHEAD = 2;
 const DAY = 86400000;
 const epoch = key => Date.parse(key + 'T00:00:00Z') / DAY;
 const dateKey = day => new Date(day * DAY).toISOString().slice(0, 10);
@@ -106,13 +109,13 @@ export function buildVariants(answerId, graph, count, seed='touchline-v3', histo
 
 const withoutNational = clubs => clubs.filter(c=>c.kind!=='national');
 
-export function hydratePuzzle(graph, date, difficulty, row) {
+export function hydratePuzzle(graph, date, difficulty, row, nationalFrom=NATIONAL_FROM) {
   const [answerId,...clueIds]=row, answer=graph.players.get(answerId);
   if(!answer)throw new Error(`Unknown answer ${answerId}`);
   const clues=clueIds.map(id=>{
     const player=graph.players.get(id), edge=graph.edges.get(answerId)?.find(e=>e.id===id);
     if(!player || !edge)throw new Error(`Missing verified edge ${answerId}/${id}`);
-    const clubs=date<NATIONAL_FROM?withoutNational(edge.clubs):edge.clubs;
+    const clubs=date<nationalFrom?withoutNational(edge.clubs):edge.clubs;
     if(!clubs.length)throw new Error(`No map target for ${answerId}/${id} on ${date}`);
     return {id,name:player.name,aliases:player.aliases || [],clubs,sources:player.sources || [],evidenceBasis:edge.evidenceBasis || 'documented_senior_club_overlap'};
   });
@@ -160,6 +163,17 @@ async function main() {
   try{previousLedger=JSON.parse(await fs.readFile(ledgerPath,'utf8'));}catch(error){if(error.code!=='ENOENT')throw error;}
   if(previousLedger && Object.keys(previousLedger.days).some(date=>date>through))throw new Error('Cannot shorten an already published calendar.');
   const days=previousLedger?.days || {};
+  let nationalFrom=previousLedger?.nationalFrom || NATIONAL_FROM;
+  const replanFrom=process.env.TOUCHLINE_REPLAN_FROM;
+  if(replanFrom) {
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(replanFrom))throw new Error('TOUCHLINE_REPLAN_FROM must be YYYY-MM-DD.');
+    const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Chicago'}).format(new Date());
+    if(epoch(replanFrom)-epoch(today)<REPLAN_MIN_DAYS_AHEAD)throw new Error(`Refusing to replan ${replanFrom}: it must be at least ${REPLAN_MIN_DAYS_AHEAD} days after today (${today}, Chicago).`);
+    const removed=Object.keys(days).filter(date=>date>=replanFrom);
+    for(const date of removed)delete days[date];
+    if(replanFrom<nationalFrom)nationalFrom=replanFrom;
+    console.log(`replanned from ${replanFrom}: ${removed.length} unplayed dates regenerated`);
+  }
   const history=new Map(launch.puzzles.map(p=>[p.answer.id,{day:epoch(launch.date),previous:p.clues.map(c=>c.id),seen:new Set([p.clues.map(c=>c.id).sort().join('|')])}]));
   for(let offset=0;offset<totalDays;offset++) {
     const key=dateKey(epoch(START)+offset);
@@ -176,11 +190,11 @@ async function main() {
       history.set(id,{day:epoch(key),previous:clues,seen});
     }
   }
-  const ledger={schemaVersion:1,startDate:START,throughDate:through,pools,days};
+  const ledger={schemaVersion:1,startDate:START,throughDate:through,nationalFrom,pools,days};
   const calendar={schemaVersion:1,days:{[launch.date]:Object.fromEntries(launch.puzzles.map(p=>[p.difficulty,p.id]))}};
   const hydrated=[...launch.puzzles];
   for(const [date,rows] of Object.entries(days).sort(([a],[b])=>a.localeCompare(b))) {
-    const daily=rows.map((row,i)=>hydratePuzzle(graph,date,LEVELS[i],row));
+    const daily=rows.map((row,i)=>hydratePuzzle(graph,date,LEVELS[i],row,nationalFrom));
     hydrated.push(...daily);
     calendar.days[date]=Object.fromEntries(daily.map(p=>[p.difficulty,p.id]));
   }
@@ -192,7 +206,7 @@ async function main() {
   const players=[...graph.players.values()].filter(p=>p.difficulty || referencedIds.has(String(p.id))).sort((a,b)=>String(a.id).localeCompare(String(b.id)));
   const playerIndex=new Map(players.map((p,i)=>[String(p.id),i]));
   const usedLinks=new Map(), preNational=new Set();
-  for(const [date,rows] of Object.entries(days))if(date<NATIONAL_FROM)for(const [id,...clues] of rows)clues.forEach(c=>preNational.add(`${id}|${c}`));
+  for(const [date,rows] of Object.entries(days))if(date<nationalFrom)for(const [id,...clues] of rows)clues.forEach(c=>preNational.add(`${id}|${c}`));
   for(const [id,...clues] of Object.values(days).flat()){
     if(!usedLinks.has(id))usedLinks.set(id,new Set());clues.forEach(c=>usedLinks.get(id).add(c));
   }
